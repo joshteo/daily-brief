@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-30",
+  "edition": "Monday 30 November 2026",
+  "updated": "6:40am NZDT",
+  "summary": [
+    "Christopher Luxon met Opportunity leader Qiulae Wong in Auckland on Sunday in what his office called a constructive meeting, as National tries to bring a fourth party into government.",
+    "Nvidia is on track for its worst month since April 2022, down about 26% in November even after a small Friday gain, with the US jobs report due this Friday.",
+    "Petrol 91 has dropped to about $3.09 a litre, 42 cents cheaper than a month ago, and Auckland's weather clears from Wednesday after a wet Tuesday."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "13,911.36", "change_pct": -0.5, "note": "Friday 27 Nov close · lowest since 3 Nov, second weekly loss in a row (-1.4%)"},
+      {"name": "S&P 500", "value": "7,297.49", "change_pct": 1.6, "note": "Friday 27 Nov US close (shortened post-Thanksgiving session)"},
+      {"name": "Nasdaq", "value": "24,129.50", "change_pct": 2.31, "note": "Friday 27 Nov US close · chip stocks led the rebound"},
+      {"name": "Dow Jones", "value": "50,774.94", "change_pct": 1.18, "note": "Friday 27 Nov US close · up 592 points"},
+      {"name": "ASX 200", "value": "8,833.6", "change_pct": 0.8, "note": "Friday 27 Nov close · up 2.8% for the week, its best week since August"},
+      {"name": "NZD/USD", "value": "0.5466", "change_pct": -0.07, "note": "Friday 27 Nov (Trading Economics) · still near a 17-year low hit earlier in the week"}
+    ],
+    "stories": [
+      {
+        "headline": "Nvidia heads for its worst month in more than four years",
+        "summary": "Nvidia closed Friday at US$150.49, up 0.8%, but that still leaves it down about 26% for November from US$204.64 at the end of October. A close on Monday (US time) anywhere between roughly US$139 and US$165 would make it the chipmaker's worst month since April 2022.",
+        "why": "Nvidia is one of the biggest holdings in global and US index funds, so its slide has been a drag on most KiwiSaver growth funds this month.",
+        "source": {"name": "The Motley Fool", "url": "https://www.fool.com/investing/2026/11/28/nvidia-is-headed-for-its-worst-month-since-april-2022-history-says-what-the-stock-usually-did-next/"}
+      },
+      {
+        "headline": "US jobs report headlines a busy week for markets",
+        "summary": "After a holiday week in which the S&P 500, Nasdaq and Dow all rallied, investors now face US factory and services surveys, job openings data and Friday's November employment report. Salesforce, Snowflake, Marvell and Dollar General are among the companies reporting results this week.",
+        "why": "A strong or weak US jobs number can swing interest-rate expectations and the NZ dollar, which affects what you pay for imported gear and supplies.",
+        "source": {"name": "Six Sigma Research", "url": "https://sixsigmaresearch.com/p/preview-of-the-week-ahead-wc-november-6ef"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Luxon meets Wong as coalition talks get under way",
+      "summary": "Prime Minister Christopher Luxon met Opportunity leader Qiulae Wong in Auckland on Sunday, and his spokesperson described the meeting as constructive. Over the weekend National's chief of staff also met his counterparts from ACT and NZ First.",
+      "why": "Who ends up in government shapes tax, spending and small-business rules for the next three years.",
+      "source": {"name": "Stuff", "url": "https://www.stuff.co.nz/politics/361065163/constructive-meeting-coalition-talks-underway-so-whos-met-who"}
+    },
+    {
+      "headline": "Final seat count leaves National needing three partners",
+      "summary": "Official results on Friday gave National 40 seats, ACT 13, NZ First 12 and newcomer Opportunity 7, so all four parties are needed for a governing majority. Analysts quoted by Reuters say policy differences could push the talks into next year.",
+      "why": "A long wait for a government means a long wait for clarity on policies that affect students, renters and small businesses.",
+      "source": {"name": "ThePrint (Reuters)", "url": "https://theprint.in/world/new-zealand-pm-luxon-holds-constructive-coalition-talks-with-opportunitys-wong/3112194/"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Zelensky says Ukraine is ready for a ceasefire on current front lines",
+      "summary": "Volodymyr Zelensky told Al Jazeera that Ukraine would accept a ceasefire along the existing front line to open the way for diplomacy, calling it a very big compromise, while Moscow still demands more Ukrainian territory in Donbas. Both sides traded heavy drone attacks over the weekend that killed at least four people, as US-mediated peace efforts continue.",
+      "why": "Any move toward peace in Ukraine could ease global energy and food prices, which feed into NZ inflation and interest rates.",
+      "source": {"name": "Kyiv Independent", "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"}
+    },
+    {
+      "headline": "Spain votes in a snap general election",
+      "summary": "Spaniards are voting in an early election (it is still Sunday in Spain) pitting Prime Minister Pedro Sánchez's Socialists against Alberto Núñez Feijóo's conservative Popular Party, with the far-right Vox party hoping for gains. A party or bloc needs 176 of the 350 seats to govern, and the count is due to start around 9am NZ time today.",
+      "why": "Like New Zealand, Spain may face drawn-out coalition talks, a reminder of how MMP-style results can slow decisions for businesses.",
+      "source": {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "2.75%", "note": "Held 28 Oct · next decision 9 Dec"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · 11-year high"},
+      {"label": "Petrol 91", "value": "$3.09/L", "note": "Gaspy national average via FuelWatch, 28 Nov"}
+    ],
+    "stories": [
+      {
+        "headline": "Fuel prices keep falling, with 91 now under $3.10",
+        "summary": "Gaspy data on 28 November put 91 at an average of $3.089 a litre, down 42 cents in four weeks, while diesel averaged $2.845, down 35 cents. Premium 95 and 98 have dropped by a similar 42 cents.",
+        "why": "Every job you drive to costs less in fuel right now, which helps your margins heading into the busy summer season.",
+        "source": {"name": "NZ Fuel Watch", "url": "https://www.fuelwatch.nz/"}
+      },
+      {
+        "headline": "Banks still expect the OCR to rise on 9 December",
+        "summary": "Most major banks expect the Reserve Bank to lift the Official Cash Rate from 2.75% at its 9 December decision, with ANZ and ASB picking three hikes to 3.5% by March and Westpac seeing a 4% peak in 2027. Westpac has cautioned a December move is not guaranteed.",
+        "why": "Higher rates would make any loan for a work vehicle or equipment more expensive, so it's worth locking in finance costs before you commit.",
+        "source": {"name": "MPA NZ", "url": "https://www.mpamag.com/nz/specialty/residential/split-rbnz-holds-ocr-at-275-but-economists-still-tip-december-hike/595213"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Meta can now add your website's discounts to your ads automatically",
+      "summary": "Meta's Detected offers feature scans your website and past ads for deals and can show them on your current ads, and it is switched on by default under Offer merchandising in Commerce Manager. Expired promo codes or members-only deals could end up in front of the public unless you turn it off.",
+      "why": "If you ran a Black Friday special for Coastal Clear Windows, check your Meta settings so an old discount doesn't keep showing on your ads.",
+      "source": {"name": "AdsUploader", "url": "https://adsuploader.com/blog/meta-ads-updates"}
+    },
+    {
+      "headline": "Google turns on AI Max by default for new Search campaigns",
+      "summary": "Google Ads Editor 2.14 now switches on AI Max, automatic ad text and final URL expansion by default when you build a new Search campaign. Google has also capped the Smart Bidding learning period at seven days.",
+      "why": "Before launching a summer gutter-cleaning campaign, review these defaults so Google doesn't send clicks to the wrong page or write ad copy you haven't approved.",
+      "source": {"name": "Business Daduk", "url": "https://businessdaduk.com/2026/11/21/seo-ppc-digital-marketing-news-13-november-to-20-november-2026/"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today has afternoon showers, so get outdoor work done in the morning. Tuesday is the washout with heavy rain, so skip ladder and gutter jobs. Wednesday to Saturday look dry and are ideal for window and gutter work, warming to 22°C by Friday. Temperatures and rainfall from yr.no; rain chances are rough estimates from forecast rainfall.",
+    "days": [
+      {"day": "Mon", "high": 21, "low": 14, "rain": 50},
+      {"day": "Tue", "high": 19, "low": 15, "rain": 90},
+      {"day": "Wed", "high": 18, "low": 14, "rain": 5},
+      {"day": "Thu", "high": 19, "low": 14, "rain": 10},
+      {"day": "Fri", "high": 22, "low": 16, "rain": 5},
+      {"day": "Sat", "high": 22, "low": 16, "rain": 5}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$150.49", "direction": "up", "note": "Friday 27 Nov close, up 0.8%; still down about 26% for November"},
+    {"name": "Mainfreight", "value": "$71.50", "direction": "down", "note": "Friday 27 Nov close, down 0.6% (Trading Economics)"},
+    {"name": "NZD/USD", "value": "54.66c", "direction": "flat", "note": "Friday, down 0.07%; near a 17-year low as coalition talks begin"},
+    {"name": "Petrol 91", "value": "$3.09/L", "direction": "down", "note": "Gaspy average, 28 Nov; down 42c over 28 days"}
+  ],
+  "term": {
+    "term": "Drawdown",
+    "definition": "The fall in an investment's value from its most recent peak to its lowest point, usually shown as a percentage. It tells you how much you could have lost if you bought at the top, and how far the price has to climb to get back.",
+    "example": "Nvidia is in a drawdown of about 26% this month, sliding from US$204.64 at the end of October to US$150.49 on Friday."
+  }
+}
