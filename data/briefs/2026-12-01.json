@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-01",
+  "edition": "Tuesday 1 December 2026",
+  "updated": "6:45am NZDT",
+  "summary": [
+    "NZ business confidence climbed to +57 in ANZ's November survey, its highest since February, while firms' cost pressures are easing ahead of the Reserve Bank's 9 December rate decision.",
+    "Spain's conservative Popular Party won the most seats in Sunday's snap election and, with the far-right Vox, holds a majority, ending Pedro Sánchez's eight years in power.",
+    "The NZX 50 ended November up about 1.1%, its first monthly gain in three months, and Auckland dries out from Wednesday after a wet Tuesday."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "13,947.19", "change_pct": 0.3, "note": "Monday 30 Nov close · up about 1.1% for November, first monthly gain in three months"},
+      {"name": "S&P 500", "value": "7,297.49", "change_pct": 1.6, "note": "Friday 27 Nov US close · Monday's session still trading at 6am NZT, up about 0.4% at midday"},
+      {"name": "Nasdaq", "value": "24,129.50", "change_pct": 2.3, "note": "Friday 27 Nov US close · up about 1% at midday Monday"},
+      {"name": "Dow Jones", "value": "50,774.94", "change_pct": 1.2, "note": "Friday 27 Nov US close · roughly flat at midday Monday"},
+      {"name": "ASX 200", "value": "8,929.0", "change_pct": 1.08, "note": "Monday 30 Nov close · two-week high, tech up 3.1% on the day"},
+      {"name": "NZD/USD", "value": "0.5459", "change_pct": -0.49, "note": "5pm NZT Monday 30 Nov (The Bottom Line) · down from 0.5486"}
+    ],
+    "stories": [
+      {
+        "headline": "NZX 50 snaps a two-month losing streak",
+        "summary": "The NZX 50 rose 0.3% to 13,947.19 on Monday, leaving it up about 1.1% for November after falls in September and October. Hallenstein Glasson, Mercury and Auckland Airport led the day's gains, while Meridian Energy fell 3.6%.",
+        "why": "A better month for NZ shares helps any KiwiSaver or NZ share fund you hold, after a rough spring.",
+        "source": {"name": "The Bottom Line", "url": "https://www.thebottomline.co.nz/heavyweights-buoy-nzx-50-in-november-snapping-two-monthly-declines/"}
+      },
+      {
+        "headline": "Morgan Stanley swaps Nvidia for Broadcom as its top chip pick",
+        "summary": "Morgan Stanley has replaced Nvidia with Broadcom as its preferred chip stock, as Nvidia heads for a November loss of more than a quarter after the ousting and reinstatement of CEO Jensen Huang. US shares were higher in Monday trading, with chip stocks bouncing after their worst week since 2001.",
+        "why": "Nvidia is a top holding in most global index funds, so its swings flow straight into KiwiSaver growth fund balances.",
+        "source": {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Policy gaps emerge as four-party talks continue",
+      "summary": "Reports summarised in Monday's political briefings say Opportunity would not accept ACT and NZ First promises to abolish the Waitangi Tribunal and the Climate Change Commission, or ACT's proposed referendum on the Māori seats. ACT's David Seymour wants a single agreement covering all four parties, while commentators suggest Opportunity could instead support a government from the crossbenches.",
+      "why": "The shape of the final deal will decide which policies on tax, regulation and spending actually make it into law over the next three years.",
+      "source": {"name": "Democracy Project", "url": "https://www.democracyproject.org.nz/p/news-briefing-30-november-2026"}
+    },
+    {
+      "headline": "Electoral Commission says a fresh election would take 14 weeks or more",
+      "summary": "The Electoral Commission has estimated it would need at least 14 weeks to run another election if coalition talks were to fail. Applications for judicial recounts close on 2 December, with Labour's Wairarapa margin at 81 votes.",
+      "why": "A second election would extend the period of policy uncertainty for businesses and students well into 2027.",
+      "source": {"name": "Democracy Project", "url": "https://www.democracyproject.org.nz/p/news-briefing-30-november-2026"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Spain's conservatives win election and can govern with Vox",
+      "summary": "Alberto Núñez Feijóo's Popular Party won the most seats in Sunday's snap election, and together with the far-right Vox party it holds more than the 176 seats needed for a majority in Congress. Pedro Sánchez has accepted defeat, and it is still unclear whether Vox will take cabinet posts or back a PP government from outside.",
+      "why": "A shift in a major EU economy can move European markets and trade policy, which matters for NZ exporters trading under the NZ-EU free trade deal.",
+      "source": {"name": "Pollar (Spanish press)", "url": "https://pollar.news/en/event/pp-vox-bloc-wins-186-seats"}
+    },
+    {
+      "headline": "US plans new tariffs of up to 40% on 14 trading partners",
+      "summary": "The Trump administration has announced plans for new tariffs of up to 40% on 14 partners including China, India, Japan and the EU, using the Trade Act of 1974 after the Supreme Court struck down earlier broad tariffs. They could take effect as soon as late January after a comment period.",
+      "why": "New US trade barriers can slow growth in NZ's biggest export markets and push up prices for imported goods and equipment.",
+      "source": {"name": "Havana Times (Democracy Now)", "url": "https://havanatimes.org/news/international-news-briefs-for-monday-november-30-2026/"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "2.75%", "note": "Next review 9 Dec · ANZ and Westpac tip a rise to 3%"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · 11-year high"},
+      {"label": "Petrol 91", "value": "$3.07/L", "note": "Gaspy national average via FuelWatch, 29 Nov"}
+    ],
+    "stories": [
+      {
+        "headline": "Business confidence hits its highest level since February",
+        "summary": "ANZ's November survey of about 1,500 firms put business confidence at +57, up four points, with expected own activity also up four to +50 and services firms the most upbeat. A net 49% of firms plan to raise prices, down three points, and ANZ says cost pressures are no longer red-hot.",
+        "why": "Businesses feeling confident tend to spend more on property upkeep, which is good news for demand for commercial window and gutter work.",
+        "source": {"name": "interest.co.nz", "url": "https://www.interest.co.nz/business/141277/nz-business-confidence-rises-highest-level-february-ahead-reserve-bank%E2%80%99s-final-ocr"}
+      },
+      {
+        "headline": "Petrol 91 slips to about $3.07 a litre",
+        "summary": "Gaspy data for 29 November put 91 at an average of $3.07 a litre nationally, 34.5 cents lower than four weeks earlier. Diesel averaged $2.83, down 23 cents over the same period.",
+        "why": "Lower fuel costs make each drive to a job cheaper, helping your margins as the summer season picks up.",
+        "source": {"name": "NZ Fuel Watch", "url": "https://www.fuelwatch.nz/"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Microsoft Ads campaigns can now run on Pinterest, including in NZ",
+      "summary": "Pinterest and Microsoft Advertising announced a partnership on 23 November letting eligible Microsoft Ads customers extend their campaigns into Pinterest's ad space. The rollout starts in North America, Australia and New Zealand.",
+      "why": "Pinterest is where people plan home makeovers, so a small test budget could put Coastal Clear Windows in front of homeowners already thinking about their homes.",
+      "source": {"name": "Ignite Visibility", "url": "https://ignitevisibility.com/digital-marketing-news/"}
+    },
+    {
+      "headline": "Google's November core update has finished rolling out",
+      "summary": "Google's November 2026 core search update ran from 10 to 24 November, and Google suggests waiting a week before comparing traffic with a pre-update baseline. A December core update has also been flagged.",
+      "why": "If your website's Google traffic or enquiries shifted this month, compare this week's numbers to early November before changing anything on your site.",
+      "source": {"name": "Ignite Visibility", "url": "https://ignitevisibility.com/digital-marketing-news/"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today is the washout, with heavy rain in the morning and showers in the afternoon, so skip ladder and gutter jobs. Wednesday to Friday are dry and ideal for window and gutter work, and the weekend looks mostly fine and warmer at 22–23°C with only a little rain. Temperatures and rainfall from yr.no; rain chances are rough estimates from forecast rainfall.",
+    "days": [
+      {"day": "Tue", "high": 18, "low": 14, "rain": 90},
+      {"day": "Wed", "high": 18, "low": 13, "rain": 5},
+      {"day": "Thu", "high": 20, "low": 14, "rain": 10},
+      {"day": "Fri", "high": 21, "low": 15, "rain": 5},
+      {"day": "Sat", "high": 22, "low": 16, "rain": 20},
+      {"day": "Sun", "high": 23, "low": 17, "rain": 20}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$150.49", "direction": "up", "note": "Friday 27 Nov close, up 0.8%; Monday's close not in yet, and Morgan Stanley has dropped it as its top chip pick"},
+    {"name": "Mainfreight", "value": "$71.70", "direction": "up", "note": "Monday 30 Nov, up 0.3% (NZX); interim dividend of 85c, ex-date 10 Dec"},
+    {"name": "NZD/USD", "value": "54.59c", "direction": "down", "note": "5pm Monday, down from 54.86c; still close to a 17-year low"},
+    {"name": "Petrol 91", "value": "$3.07/L", "direction": "down", "note": "Gaspy average, 29 Nov; down 34.5c over 28 days"}
+  ],
+  "term": {
+    "term": "Net balance",
+    "definition": "A way surveys summarise answers: the percentage of people saying 'better' minus the percentage saying 'worse'. A positive number means more optimists than pessimists, but it doesn't tell you how much better things will be.",
+    "example": "ANZ's business confidence reading of +57 is a net balance: 57 percentage points more firms expect the economy to improve than expect it to get worse."
+  }
+}
