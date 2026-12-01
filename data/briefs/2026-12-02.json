@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-02",
+  "edition": "Wednesday 2 December 2026",
+  "updated": "6:40am NZDT",
+  "summary": [
+    "Iran says three oil tankers hit naval mines trying to leave the Strait of Hormuz, and warns of wider escalation if the US restarts the war, putting oil and petrol prices at risk again.",
+    "The NZX 50 rose 0.6% to 14,032 on the first day of summer, after Wall Street rebounded on Monday with the Nasdaq up 1.45% and chip stocks leading.",
+    "Coalition talks continue, with iwi leaders urging NZ First to talk to Labour, while Auckland is set for a dry, warm run of days ideal for outdoor work."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,032.31", "change_pct": 0.61, "note": "Tuesday 1 Dec close · up 85.12 points, 37 gainers vs 9 decliners"},
+      {"name": "S&P 500", "value": "7,344.73", "change_pct": 0.65, "note": "Monday 30 Nov US close · down 3.1% for November; up about 0.8% in Tuesday trading at 6am NZT"},
+      {"name": "Nasdaq", "value": "24,479.21", "change_pct": 1.45, "note": "Monday 30 Nov US close · down 3.8% for November; tech leading again Tuesday"},
+      {"name": "Dow Jones", "value": "50,823.73", "change_pct": 0.10, "note": "Monday 30 Nov US close · down 1.8% for November"},
+      {"name": "ASX 200", "value": "8,998.2", "change_pct": 0.78, "note": "Tuesday 1 Dec close · fourth straight gain, energy stocks led"},
+      {"name": "NZD/USD", "value": "0.5439", "change_pct": -0.37, "note": "5pm NZT Tuesday 1 Dec (The Bottom Line) · down from 0.5459"}
+    ],
+    "stories": [
+      {
+        "headline": "NZX 50 starts summer back above 14,000",
+        "summary": "The NZX 50 rose 0.6% to 14,032.31 on Tuesday, with Vulcan Steel up 6.9%, dual-listed Westpac up 4.4% and Ebos up 3.2%. Stride Property, Auckland Airport and Ryman Healthcare were the main decliners, and turnover was a quieter $214 million after Monday's index rebalancing.",
+        "why": "A broad rise in NZ shares lifts KiwiSaver and NZ share fund balances, and markets are already pricing in next week's expected OCR hike.",
+        "source": {"name": "The Bottom Line", "url": "https://www.thebottomline.co.nz/nzx-50-starts-summer-with-a-spring-in-its-step/"}
+      },
+      {
+        "headline": "Wall Street rebounds after its worst November in years",
+        "summary": "The S&P 500 rose 0.65% and the Nasdaq 1.45% on Monday, though both ended November down more than 3% as markets now expect the Fed to raise rates at its 8–9 December meeting. Nvidia was up more than 3% in Tuesday trading after reports Washington may consider a stake in the company and new product announcements.",
+        "why": "US tech shares are the biggest part of most global funds, so this rebound feeds straight into KiwiSaver growth fund returns.",
+        "source": {"name": "Zacks via Yahoo Finance", "url": "https://uk.finance.yahoo.com/news/stock-market-news-dec-1-075900786.html"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Iwi leaders urge NZ First to open talks with Labour",
+      "summary": "The National Iwi Chairs Forum has called on NZ First to begin formal coalition negotiations with Labour rather than the parties of the outgoing government. Reports say senior NZ First figures were not aware of the approach, and NZ First leader Winston Peters has so far said little publicly about which way he is leaning.",
+      "why": "Which side NZ First backs will decide the direction of tax, spending and business policy for the next three years.",
+      "source": {"name": "Stuff", "url": "https://www.stuff.co.nz/politics/361065950/iwi-leaders-call-labour-nz-first-enter-coalition-negotiations"}
+    },
+    {
+      "headline": "Parties differ on how to structure centre-right talks",
+      "summary": "Political reporting summarised on Tuesday says ACT's David Seymour wants a single four-party negotiation, while Opportunity's Qiulae Wong would rather start with National, leaving Christopher Luxon to broker between them. Commentators note a government only needs more yes than no votes on confidence, so abstentions could decide the outcome.",
+      "why": "The longer talks run, the longer businesses and students wait for certainty on policies like tax, student support and regulation.",
+      "source": {"name": "Democracy Project", "url": "https://www.democracyproject.org.nz/p/news-briefing-1-december-2026"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Tankers hit mines near the Strait of Hormuz",
+      "summary": "Iran's Revolutionary Guard navy says three oil tankers struck naval mines while leaving the Strait of Hormuz by a route Iran does not allow, with one catching fire off Oman. A senior Iranian security official warned of severe economic consequences if the US restarts the war, while US and European officials reportedly urged Israel not to strike Iran.",
+      "why": "About a fifth of the world's oil passes through Hormuz, so trouble there can quickly push NZ petrol prices back up.",
+      "source": {"name": "Just Security", "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"}
+    },
+    {
+      "headline": "Kim Jong-un makes first state visit to China",
+      "summary": "North Korean leader Kim Jong-un began his first-ever state visit to China on 1 December and was welcomed by Xi Jinping at the Great Hall of the People in Beijing. The agenda has not been made public.",
+      "why": "Closer China–North Korea ties shape security in Asia, home to most of NZ's biggest export markets.",
+      "source": {"name": "Just Security", "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "2.75%", "note": "Next review 9 Dec · Westpac expects a hike to 3%"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · 11-year high"},
+      {"label": "Petrol 91", "value": "$3.04/L", "note": "Gaspy national average via FuelWatch, 1 Dec"}
+    ],
+    "stories": [
+      {
+        "headline": "Financial hardship accounts hit highest level since mid-2020",
+        "summary": "Credit bureau Centrix says rising arrears on personal loans and credit cards have pushed the number of accounts in financial hardship to their highest level since mid-2020. It comes as unemployment sits at an 11-year high and the Reserve Bank is expected to start raising rates next week.",
+        "why": "Stretched households often cut back on discretionary jobs like window cleaning, so watch for slower bookings and late payments, and keep your own credit card balance in check.",
+        "source": {"name": "interest.co.nz", "url": "https://www.interest.co.nz/personal-finance/141276/personal-loans-and-credit-cards-push-financial-hardship-accounts-highest"}
+      },
+      {
+        "headline": "Petrol 91 drops to about $3.04 a litre",
+        "summary": "Gaspy data for 1 December put 91 at a national average of $3.04 a litre, 46.5 cents lower than four weeks earlier. Diesel averaged $2.80, down 33.7 cents, though fresh tension around the Strait of Hormuz is a risk to further falls.",
+        "why": "Cheaper fuel trims the cost of every job you drive to, so it's a good time to lock in summer bookings across a wider area.",
+        "source": {"name": "NZ Fuel Watch", "url": "https://www.fuelwatch.nz/"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "DIY and cosy Christmas content is trending on TikTok",
+      "summary": "TikTok's holiday trend data shows #cozychristmas up more than 170%, #pinkchristmas up over 210% and #diychristmas up over 80%. Marketers are being encouraged to tie seasonal posts to these themes while interest peaks.",
+      "why": "A quick 'get your home Christmas-ready' clip of sparkling windows and clear gutters rides a trend people are already searching for, at no ad cost.",
+      "source": {"name": "Ignite Visibility", "url": "https://ignitevisibility.com/digital-marketing-news/"}
+    },
+    {
+      "headline": "Google Ads sets a $5 daily minimum for Demand Gen campaigns",
+      "summary": "Google Ads now requires at least $5 a day for Demand Gen campaigns, which show ads across YouTube, Discover and Gmail, and is slowly rolling out a refreshed Performance Max asset group section. Promotional credit wait times have also been extended to 42 days.",
+      "why": "If you test Google ads for Coastal Clear Windows, budget at least $150 a month for Demand Gen and expect to wait six weeks for any new-account credit.",
+      "source": {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/recap-11-30-2026-42642.html"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "A dry, settled spell: Wednesday to Saturday are ideal for window and gutter work, with Wednesday a little breezy for ladders. Sunday and Monday turn cloudier with a small chance of a shower, so book exterior jobs earlier in the week. Temperatures from yr.no; rain chances are rough estimates from yr.no rainfall and the UK Met Office.",
+    "days": [
+      {"day": "Wed", "high": 19, "low": 14, "rain": 5},
+      {"day": "Thu", "high": 21, "low": 15, "rain": 5},
+      {"day": "Fri", "high": 22, "low": 16, "rain": 5},
+      {"day": "Sat", "high": 23, "low": 17, "rain": 10},
+      {"day": "Sun", "high": 25, "low": 17, "rain": 30},
+      {"day": "Mon", "high": 24, "low": 18, "rain": 30}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$157.63", "direction": "up", "note": "Tuesday 1 Dec, up 3.3% at 11:25am ET (still trading); boosted by talk of a US government stake and new product news"},
+    {"name": "Mainfreight", "value": "n/a", "direction": "flat", "note": "Tuesday's NZX close not found this morning; not among the day's big movers"},
+    {"name": "NZD/USD", "value": "54.39c", "direction": "down", "note": "5pm Tuesday, down from 54.59c; still near a 17-year low"},
+    {"name": "Petrol 91", "value": "$3.04/L", "direction": "down", "note": "Gaspy average, 1 Dec; down 46.5c over 28 days"}
+  ],
+  "term": {
+    "term": "Hawkish",
+    "definition": "Describes a central bank (or its officials) leaning towards higher interest rates to fight inflation. The opposite is 'dovish', which leans towards lower rates to support growth and jobs.",
+    "example": "Markets now expect both the US Fed and the Reserve Bank of New Zealand to raise rates this month, a hawkish turn that helps explain why shares fell in November."
+  }
+}
