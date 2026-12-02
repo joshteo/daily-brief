@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-03",
+  "edition": "Thursday 3 December 2026",
+  "updated": "6:17am NZDT",
+  "summary": [
+    "Warren Buffett, the investor who built Berkshire Hathaway into a US$1.2 trillion company, has died aged 96, Berkshire announced overnight NZ time on Wednesday.",
+    "The NZX 50 slipped 0.55% to 13,956 as healthcare stocks fell, while Wall Street extended its rebound on Tuesday with the Nasdaq up 1.3% before chip stocks turned lower after Nvidia boss Jensen Huang's grilling by US lawmakers.",
+    "Labour has kept its rule-out of working with NZ First, and Auckland looks dry and mild from Thursday to Saturday, ideal for outdoor jobs before a breezier, showery Sunday and Monday."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "13,955.74", "change_pct": -0.55, "note": "Wednesday 2 Dec close · down 76.57 points; 73 stocks rose, 54 fell"},
+      {"name": "S&P 500", "value": "7,404.20", "change_pct": 0.81, "note": "Tuesday 1 Dec US close · futures pointed flat for Wednesday as money rotated out of chips"},
+      {"name": "Nasdaq", "value": "24,800.05", "change_pct": 1.31, "note": "Tuesday 1 Dec US close · Nasdaq 100 futures down about 1% early Wednesday"},
+      {"name": "Dow Jones", "value": "50,935.33", "change_pct": 0.22, "note": "Tuesday 1 Dec US close · up 111.60 points, sixth straight gain"},
+      {"name": "ASX 200", "value": "9,066.1", "change_pct": 0.75, "note": "Wednesday 2 Dec close · back above 9,000, energy up 4.3%"},
+      {"name": "NZD/USD", "value": "0.5431", "change_pct": 0.22, "note": "Wednesday 2 Dec (Trading Economics) · just above a 17-year low near 0.541"}
+    ],
+    "stories": [
+      {
+        "headline": "NZX 50 dips back below 14,000",
+        "summary": "The NZX 50 fell 0.55% to 13,955.74 on Wednesday after touching 14,069 in the morning, with Fisher & Paykel Healthcare down about 2% and Summerset down 3.3%. Meridian Energy approved a $367 million, 84 MW wind farm at Mt Munro near Eketahuna, due to be fully running by the end of 2029.",
+        "why": "NZ share funds and KiwiSaver balances wobble day to day, and markets still expect the Reserve Bank to lift the OCR to 3% next Wednesday.",
+        "source": {"name": "Yahoo Finance (MT Newswires)", "url": "https://au.finance.yahoo.com/news/zealand-shares-end-lower-meridian-043322141.html"}
+      },
+      {
+        "headline": "Wall Street gains, then chips slip after Huang's grilling",
+        "summary": "The S&P 500 rose 0.8% and the Nasdaq 1.3% on Tuesday, with Nvidia up 2.7%, but chip stocks fell before Wednesday's open after US lawmakers questioned CEO Jensen Huang behind closed doors about chips reaching China. Huang testifies publicly to the Senate Banking Committee on Thursday US time, and the US 10-year bond yield is back above 5%.",
+        "why": "Nvidia and other chipmakers are big weights in global growth funds, so this hearing could move your KiwiSaver this week.",
+        "source": {"name": "Analytics Insight", "url": "https://www.analyticsinsight.net/stocks/us-stock-market-today-nasdaq-sp-500-futures-fall-as-nvidia-drops-after-huang-hearing"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Labour keeps its rule-out of NZ First after caucus meeting",
+      "summary": "After a three-hour caucus on Tuesday, Labour kept its pre-election position of not working with NZ First, despite the National Iwi Chairs Forum urging the two parties to consider an alternative government. Chris Hipkins stays on as leader for now and says he will consider his future once a government is formed.",
+      "why": "With Labour ruling out NZ First, the next government is most likely to come from the centre-right parties, which shapes tax, student and business policy.",
+      "source": {"name": "Express", "url": "https://gayexpress.co.nz/2026/12/hipkins-cites-attacks-on-rainbow-communities-as-labour-rules-out-nz-first-coalition/"}
+    },
+    {
+      "headline": "NZ First and ACT hold talks as centre-right bloc sits one seat short",
+      "summary": "NZ First leader Winston Peters and ACT leader David Seymour met in Wellington, with Peters saying NZ First is working with its partners on a plan for stable government. National, ACT and NZ First hold 65 of 130 seats, one short of a majority, which leaves Opportunity's seven MPs in a pivotal position.",
+      "why": "How long these talks take decides when businesses and students get certainty on the new government's settings.",
+      "source": {"name": "Democracy Project", "url": "https://www.democracyproject.org.nz/p/news-briefing-2-december-2026"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Warren Buffett dies at 96",
+      "summary": "Berkshire Hathaway announced that Warren Buffett, its chairman emeritus, died on Tuesday US time aged 96. Over six decades he compounded Berkshire's returns at nearly 20% a year, handing the CEO role to Greg Abel at the end of 2025 and giving more than US$76 billion in shares to charity.",
+      "why": "Buffett's ideas on patience, value and compounding are core material for any finance student and a solid guide for your own investing.",
+      "source": {"name": "Stock Titan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"}
+    },
+    {
+      "headline": "Russian strikes hit Kyiv as Ukraine peace talks resume",
+      "summary": "Russian missile and drone attacks on Tuesday killed six people in Ukraine and damaged the British ambassador's residence in Kyiv, prompting the UK to summon Russia's envoy. The strikes come as peace talks restart after a nine-month pause, and Estonia has closed its border with Russia for at least six months.",
+      "why": "Progress or setbacks in the war move energy and grain prices, which flow through to NZ fuel and grocery costs.",
+      "source": {"name": "10 Things Global News", "url": "https://www.10things.news/p/10-things-global-news-2nd-december-de3"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "2.75%", "note": "Next review 9 Dec · ASB and Westpac expect a hike to 3%"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · ASB tips 4.3% for Dec quarter"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · 11-year high"},
+      {"label": "Petrol 91", "value": "$3.01/L", "note": "Gaspy national average via FuelWatch, 2 Dec"}
+    ],
+    "stories": [
+      {
+        "headline": "ASB tips inflation to hit 4.3% and three OCR hikes",
+        "summary": "ASB's latest Inflation Watch expects annual inflation to rise from 3.7% to 4.3% in the December quarter, with fuel making up about two-thirds of the increase. It forecasts quarter-point OCR hikes in December, March and June, taking the cash rate from 2.75% to 3.5%, before inflation settles near 2% by late 2027.",
+        "why": "Higher rates mean pricier business loans and car finance but better savings returns, and rising costs are a reason to review your own job prices.",
+        "source": {"name": "B2B News", "url": "https://b2bnews.co.nz/news/asb-tips-4-point-3-percent-inflation-and-three-ocr-hikes-to-3-point-5-percent/"}
+      },
+      {
+        "headline": "Petrol 91 eases to about $3.01 a litre",
+        "summary": "Gaspy data for 2 December puts 91 at a national average of $3.011 a litre, 37.2 cents lower than four weeks ago, with diesel at $2.779. Brent crude is still around US$95 a barrel amid Middle East tensions, so further falls are not guaranteed.",
+        "why": "Fuel is one of your biggest running costs, so filling up while prices are lower helps protect margins on summer jobs.",
+        "source": {"name": "NZ Fuel Watch", "url": "https://www.fuelwatch.nz/"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google Business Profile direction requests up 23% this year",
+      "summary": "Metricool's analysis of 317 million posts from 2.2 million accounts found Google Business Profile direction requests rose 23% in 2026, and the average business appeared in front of 22% more people. It also found Instagram carousels drew 3.4 times more interactions than single-image posts.",
+      "why": "Local customers increasingly find trades through Google profiles, so fresh before-and-after photos and reviews on Coastal Clear Windows' profile are cheap, high-value marketing.",
+      "source": {"name": "Yahoo Finance (PR Newswire)", "url": "https://finance.yahoo.com/media-advertising/articles/metricool-analyzes-317-million-social-150000181.html"}
+    },
+    {
+      "headline": "Google Ads introduces a standard AI disclosure label",
+      "summary": "Google Ads has started showing a new label on ads that were created or edited with AI, replacing older wording such as 'made with AI'. The change was spotted on 2 December.",
+      "why": "If you use AI tools to write or design ads, expect the label to appear, so real photos of your own work may come across as more trustworthy.",
+      "source": {"name": "Search Engine Roundtable", "url": "https://www.seroundtable.com/recap-12-02-2026-42659.html"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Thursday to Saturday look dry and mild with light westerlies, the best days for window and gutter work. Sunday turns gusty (up to about 45 km/h) and Monday brings a chance of drizzle, so keep ladder work to the first half of the stretch; Tuesday looks fine again but breezy. Temperatures from the UK Met Office, cross-checked with WeatherBug; rain chances are rough estimates.",
+    "days": [
+      {"day": "Thu", "high": 21, "low": 16, "rain": 5},
+      {"day": "Fri", "high": 22, "low": 17, "rain": 5},
+      {"day": "Sat", "high": 22, "low": 17, "rain": 10},
+      {"day": "Sun", "high": 23, "low": 18, "rain": 20},
+      {"day": "Mon", "high": 23, "low": 17, "rain": 30},
+      {"day": "Tue", "high": 22, "low": 15, "rain": 10}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$156.67", "direction": "up", "note": "Tuesday 1 Dec close, up 2.7%; fell about 2.4% before Wednesday's open after Huang's closed-door hearing"},
+    {"name": "Mainfreight", "value": "$72.12", "direction": "flat", "note": "Wednesday 2 Dec (Forsyth Barr, delayed quote), unchanged on the day"},
+    {"name": "NZD/USD", "value": "54.31c", "direction": "up", "note": "Wednesday 2 Dec, up about 0.2%; still just above a 17-year low"},
+    {"name": "Petrol 91", "value": "$3.01/L", "direction": "down", "note": "Gaspy average, 2 Dec; down 37.2c over 28 days"}
+  ],
+  "term": {
+    "term": "Compounding",
+    "definition": "Earning returns on your past returns, not just on the money you first put in. Over long periods it makes growth speed up, which is why starting early matters so much.",
+    "example": "Warren Buffett grew Berkshire Hathaway at nearly 20% a year for six decades; at that rate, $1,000 roughly doubles every four years and becomes tens of millions over 60 years."
+  }
+}
