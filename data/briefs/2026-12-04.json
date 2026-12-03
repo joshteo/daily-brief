@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-04",
+  "edition": "Friday 4 December 2026",
+  "updated": "6:20am NZDT",
+  "summary": [
+    "Wall Street fell on Thursday as bitcoin plunged about 11% to near US$53,000 after the US National Security Agency urged an encryption upgrade, while Nvidia slid 3% as CEO Jensen Huang faced the Senate.",
+    "The NZX 50 bounced 0.75% back above 14,000 on Thursday, helped by Fonterra's 86% jump in first-quarter profit, but the Kiwi dollar slipped to about 54 US cents, its weakest since 2009.",
+    "Coalition talks continue, with National seeking judicial recounts in two seats, and Auckland looks dry and settled today and Saturday, the best window for outdoor jobs before drizzle chances rise early next week."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,059.71", "change_pct": 0.75, "note": "Thursday 3 Dec close · up 103.97 points, rallied in the closing match"},
+      {"name": "S&P 500", "value": "7,401.26", "change_pct": -0.04, "note": "Wednesday 2 Dec US close · down about 0.7% early Thursday as crypto sold off"},
+      {"name": "Nasdaq", "value": "24,689.01", "change_pct": -0.45, "note": "Wednesday 2 Dec US close · tech and communication stocks lagged"},
+      {"name": "Dow Jones", "value": "51,257.32", "change_pct": 0.63, "note": "Wednesday 2 Dec US close · up 321.99 points, Amgen led"},
+      {"name": "ASX 200", "value": "9,121.6", "change_pct": 0.61, "note": "Thursday 3 Dec close · fourth straight gain; miners up, health care down 3.9%"},
+      {"name": "NZD/USD", "value": "0.5396", "change_pct": -0.61, "note": "Thursday 3 Dec (Trading Economics) · lowest since early 2009"}
+    ],
+    "stories": [
+      {
+        "headline": "NZX 50 climbs back above 14,000 as Fonterra shines",
+        "summary": "The NZX 50 rose 0.75% to 14,059.71 on Thursday, with ANZ, Fisher & Paykel Healthcare and Contact Energy among the gainers. Fonterra shares rose about 3% after the co-op reported an 86% jump in first-quarter net profit on strong protein prices and better foodservice margins.",
+        "why": "Fonterra's results flow through to farm incomes and the wider NZ economy, and a firmer NZX lifts KiwiSaver balances.",
+        "source": {"name": "KhanList (BusinessDesk)", "url": "https://khanlist.com/story/nz-sharemarket-up-07-as-fonterra-starts-financial-year-e895a031"}
+      },
+      {
+        "headline": "Bitcoin plunges and Wall Street dips on encryption fears",
+        "summary": "Bitcoin fell about 11% to near US$53,000, its lowest since August 2024, after the US National Security Agency urged agencies and firms to upgrade their encryption, dragging crypto stocks such as Coinbase down 12-15% before the open. US indices fell around 0.6-0.9% early Thursday, and Nvidia slid about 3% as Jensen Huang told senators the company did not divert chips to China.",
+        "why": "It's a live lesson in how fast speculative assets can fall, and Nvidia's swings move the global funds in your KiwiSaver.",
+        "source": {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Seymour says coalition deal could land before Christmas",
+      "summary": "ACT leader David Seymour said talks between National, ACT and NZ First could wrap up before Christmas, after meeting Winston Peters and Shane Jones in Wellington. Christopher Luxon has described his own talks as constructive, while Labour has kept its stance of not working with NZ First.",
+      "why": "A deal before Christmas would give businesses and students earlier certainty on tax, study and economic settings for 2027.",
+      "source": {"name": "News Minimalist (NZ Herald)", "url": "https://www.newsminimalist.com/articles/act-leader-says-coalition-talks-could-wrap-by-christmas-6197cb14"}
+    },
+    {
+      "headline": "National seeks judicial recounts in Hamilton East and Wairarapa",
+      "summary": "National has lodged applications for judicial recounts in the Hamilton East and Wairarapa electorates, which go to the District Court, where a judge can amend the official result if errors are found. Debate also continues over whether a second election would be needed, with National's Mark Mitchell and Labour's Ginny Andersen both arguing against one.",
+      "why": "In a parliament this tight, even one electorate changing hands could shift which parties can form a government.",
+      "source": {"name": "Daily Telegraph NZ", "url": "https://dailytelegraph.co.nz/news/election-news-roundup-3-dec/"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Russian strikes hit German embassy in Kyiv as NATO meets",
+      "summary": "Russian attacks damaged the German embassy in Kyiv a day after the British ambassador's residence was hit, with Ukraine reporting at least 25 deaths nationwide. NATO foreign ministers met in Brussels, where US Secretary of State Marco Rubio warned the war risks spreading.",
+      "why": "Escalation in Europe keeps energy prices high, which feeds into NZ fuel costs and inflation.",
+      "source": {"name": "10 Things Global News", "url": "https://www.10things.news/p/10-things-global-news-3rd-december-48b"}
+    },
+    {
+      "headline": "Tanker explodes near Hormuz as Iran vows to break blockade",
+      "summary": "Iran's Revolutionary Guard navy said an oil tanker exploded after hitting a sea mine while leaving the Strait of Hormuz, as Iran pledged to break a US naval blockade. At least 33 commercial vessels were attacked in the strait during November, keeping oil near US$90-95 a barrel.",
+      "why": "Hormuz is a key oil route, so trouble there can quickly reverse the recent fall in NZ pump prices.",
+      "source": {"name": "Just Security", "url": "https://www.justsecurity.org/166729/early-edition-december-3-2026/"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "2.75%", "note": "Decision Wed 9 Dec · Westpac tips a hike to 3%"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · below the RBNZ's 3.9% forecast"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · 11-year high"},
+      {"label": "Petrol 91", "value": "$2.94/L", "note": "Gaspy national average via FuelWatch, 3 Dec"}
+    ],
+    "stories": [
+      {
+        "headline": "Westpac expects OCR hike to 3% next Wednesday",
+        "summary": "Westpac expects the Reserve Bank to lift the OCR a quarter point to 3% on 9 December, possibly on a split vote, as it moves rates back toward a neutral level of about 3-3.5%. It sees roughly even odds of another hike in February or March, with the RBNZ's own track likely implying at least 3.25% in 2027.",
+        "why": "A hike pushes up loan and car-finance rates but lifts savings returns, so it's worth budgeting for higher borrowing costs if you plan to buy gear or a van.",
+        "source": {"name": "ActionForex (Westpac)", "url": "https://www.actionforex.com/contributors/fundamental-analysis/662132-preview-of-rbnz-december-2026-monetary-policy-statement-edging-closer-to-neutral/"}
+      },
+      {
+        "headline": "Petrol 91 falls below $3 a litre",
+        "summary": "The national average for 91 was $2.942 a litre on 3 December, down 51.6 cents over 28 days, with diesel at $2.726, according to Gaspy data. Brent crude was still around US$95 a barrel on Thursday, so the slide could stall.",
+        "why": "Cheaper fuel directly lowers the cost of driving between jobs, so it's a good time to fill up and lock in better margins.",
+        "source": {"name": "NZ Fuel Watch", "url": "https://www.fuelwatch.nz/"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Emergent launches AI agent to run Google Ads for small firms",
+      "summary": "Emergent has launched an Ads Agent, built with Google, that reads a business's website, proposes a plan and creates ads for Search, YouTube, Maps and more, with the owner approving the budget first. Eligible new advertisers who spend $500 on a first campaign get a $500 Google Ads credit, though launch markets are India, North America, the UK and Europe.",
+        "why": "Tools like this make Google Ads easier for a one-person business, but keep a close eye on spend and lead quality if you try something similar.",
+      "source": {"name": "Digest AI (Unite.AI)", "url": "https://digestai.news/story/emergent-adds-ads-agent-to-automate-google-ads-campaigns-for-small-bus"}
+    },
+    {
+      "headline": "Google Ads adds 'featured actions' and a $5 Demand Gen minimum",
+      "summary": "Google Ads published help pages for 'featured actions', which show a communication bar on your website when visitors arrive from a search ad, and for new verification rules for agencies managing accounts. Demand Gen campaigns now carry a US$5 daily minimum budget.",
+      "why": "A quick call or quote bar for people clicking your ads could turn more searches into bookings for Coastal Clear Windows.",
+      "source": {"name": "Search Engine Roundtable", "url": "https://seroundtable.com/recap-12-01-2026-42653.html"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Friday and Saturday look dry with sunny intervals and moderate westerlies, the best days for window and gutter work. Sunday to Tuesday turn cloudier with drizzle chances building (Tuesday wettest) and gusts near 45-50 km/h, so keep ladder work short; Wednesday is cooler and brighter. Temperatures from the UK Met Office, rain chances blended with WeatherNZ, so treat them as rough.",
+    "days": [
+      {"day": "Fri", "high": 21, "low": 17, "rain": 5},
+      {"day": "Sat", "high": 22, "low": 18, "rain": 5},
+      {"day": "Sun", "high": 23, "low": 18, "rain": 20},
+      {"day": "Mon", "high": 24, "low": 18, "rain": 30},
+      {"day": "Tue", "high": 23, "low": 14, "rain": 40},
+      {"day": "Wed", "high": 20, "low": 15, "rain": 20}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$146.76", "direction": "down", "note": "Early Thursday 3 Dec, down 3.3% as Huang testified to the Senate; about US$151.72 at Wednesday's close"},
+    {"name": "Mainfreight", "value": "$72.12", "direction": "flat", "note": "Latest available quote, Wednesday 2 Dec (Forsyth Barr, delayed), unchanged on the day"},
+    {"name": "NZD/USD", "value": "53.96c", "direction": "down", "note": "Thursday 3 Dec, down about 0.6% to its lowest since early 2009"},
+    {"name": "Petrol 91", "value": "$2.94/L", "direction": "down", "note": "Gaspy average, 3 Dec; down 51.6c over 28 days"}
+  ],
+  "term": {
+    "term": "Analyst downgrade",
+    "definition": "When a broker's research analyst lowers their rating on a stock, for example from 'Overweight' to 'Neutral', often with a lower price target. It signals they now expect weaker returns, and big holders sometimes sell in response.",
+    "example": "Australian biotech CSL fell about 8% on Thursday after JPMorgan downgraded it to Neutral, dragging the whole ASX health care sector down nearly 4%."
+  }
+}
