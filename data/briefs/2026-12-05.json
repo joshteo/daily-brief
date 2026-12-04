@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-05",
+  "edition": "Saturday 5 December 2026",
+  "updated": "6:20am NZDT",
+  "summary": [
+    "Iran's Revolutionary Guard says three tankers struck mines and caught fire in the Strait of Hormuz, while US payrolls unexpectedly fell by 6,000 in November against forecasts of a gain of about 80,000.",
+    "The NZX 50 rose 0.46% to 14,125.04 on Friday to finish the week up about 1.5%, but the Kiwi dollar slid to around 53.7 US cents, a fresh 17-year low.",
+    "Coalition talks between National, Opportunity, NZ First and ACT have shown little visible progress, and Saturday looks like Auckland's driest day for outdoor work before showers move in from Sunday afternoon."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,125.04", "change_pct": 0.46, "note": "Friday 4 Dec close · up 65.33 points, late surge in the closing match; up about 1.5% for the week"},
+      {"name": "S&P 500", "value": "7,405.98", "change_pct": 0.06, "note": "Thursday 3 Dec US close · chip stocks jumped 3.9%; Friday's session still open"},
+      {"name": "Nasdaq", "value": "24,773.02", "change_pct": 0.34, "note": "Thursday 3 Dec US close · AMD up 7%, Micron up 6%"},
+      {"name": "Dow Jones", "value": "51,156.87", "change_pct": -0.2, "note": "Thursday 3 Dec US close · down 100.45 points, ending a seven-day winning streak"},
+      {"name": "ASX 200", "value": "9,161.9", "change_pct": 0.44, "note": "Friday 4 Dec close · up 3.72% for the week; health care led"},
+      {"name": "NZD/USD", "value": "0.5370", "change_pct": -0.41, "note": "Friday 4 Dec (FinScans/FXStreet) · 17-year low as the US dollar hit a 21-month high"}
+    ],
+    "stories": [
+      {
+        "headline": "NZX 50 ends the week up 1.5% after late Friday surge",
+        "summary": "The NZX 50 rose 65.33 points, or 0.46%, to 14,125.04 on Friday, with most of the gain coming in the closing match. That leaves the index up about 1.5% for the week and almost 4% for the year.",
+        "why": "A steady NZX lifts KiwiSaver balances, and the closing-match surge is a good example of how much trading happens in the last minutes of the day.",
+        "source": {"name": "KhanList (NZ Herald / BusinessDesk)", "url": "https://khanlist.com/story/nz-sharemarket-finishes-week-with-15-increase-up-almost-4-067804d0"}
+      },
+      {
+        "headline": "Chip stocks surge as Dow's winning streak ends",
+        "summary": "Wall Street finished mixed on Thursday, with the S&P 500 up 0.06% and the Nasdaq up 0.34% as the semiconductor index jumped 3.9%, led by AMD and Micron. The Dow fell 0.2% as Salesforce dropped almost 5%, while Nvidia slipped 0.8% to US$150.49 during Jensen Huang's Senate testimony.",
+        "why": "Big tech and chip stocks make up a large share of the global funds in most KiwiSaver schemes, so their swings show up in your balance.",
+        "source": {"name": "N Globe News", "url": "https://www.nglobenews.com/en/article/us-stocks-close-dec3-mixed-dow-streak-ends-2026-12-03"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Coalition talks show little visible progress after first week",
+      "summary": "National, Opportunity, NZ First and ACT are in talks, with leaders holding brief meetings this week, including Christopher Luxon and Winston Peters on Wednesday, but no public update on progress. National confirmed it will seek recounts in Wairarapa and Hamilton East, which delays the return of the writ, and RNZ's analysis suggests uncertainty could run into the new year.",
+      "why": "The longer talks run, the longer businesses and students wait for certainty on tax, study support and economic settings for 2027.",
+      "source": {"name": "1News (RNZ)", "url": "https://www.1news.co.nz/2026/12/04/what-we-learnt-in-the-first-week-of-coalition-talks/"}
+    },
+    {
+      "headline": "Poll finds 48% would support another election",
+      "summary": "A Horizon Research poll found 48% of New Zealanders would support another election, with 32% seeing the last result as completely legitimate. Commentator Matthew Hooton reported the Electoral Commission could run a snap election in about six weeks, though no decision has been made and official split-vote figures are not due until 18 December.",
+      "why": "A second election would extend the period of political uncertainty that can make businesses and consumers hold back on spending.",
+      "source": {"name": "Democracy Project", "url": "https://www.democracyproject.org.nz/p/news-briefing-4-december-2026"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Iran says three tankers hit mines in Strait of Hormuz",
+      "summary": "Iran's Revolutionary Guard navy said three tankers trying to transit the Strait of Hormuz struck mines, causing fires and explosions, and two others turned back; the claims could not be independently verified. Oil is still moving through the strait under US military protection and via bypass pipelines, with Brent near US$93 a barrel.",
+      "why": "Hormuz carries a large share of the world's oil, so more trouble there could quickly push NZ pump prices back up.",
+      "source": {"name": "KSAT (AP)", "url": "https://www.ksat.com/news/world/2026/12/04/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"}
+    },
+    {
+      "headline": "US employers shed 6,000 jobs in November",
+      "summary": "US nonfarm payrolls fell by 6,000 in November, well short of forecasts for a gain of about 80,000, though the unemployment rate dipped to 4.0%. The report came as the US dollar sat near a 21-month high.",
+      "why": "Weak US jobs data shifts expectations for US interest rates, which drives the Kiwi dollar and the cost of anything you import, from gear to fuel.",
+      "source": {"name": "Babypips", "url": "https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "2.75%", "note": "Decision Wed 9 Dec · Westpac expects a hike to 3%"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · NZIER expects above 4% in Dec quarter"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · 11-year high"},
+      {"label": "Petrol 91", "value": "$2.99/L", "note": "Gaspy national average via FuelWatch, 4 Dec"}
+    ],
+    "stories": [
+      {
+        "headline": "Westpac sticks with call for OCR hike to 3% on Wednesday",
+        "summary": "Westpac expects the Reserve Bank to lift the OCR from 2.75% to 3% on 9 December and says the bigger debate is how far rates go in 2027, with inflation still high but the job market weak. NZIER separately forecasts two more quarter-point hikes in 2027, taking the OCR to 3.25%.",
+        "why": "Higher rates mean pricier loans and car finance for business gear, but better returns on any savings you hold.",
+        "source": {"name": "Westpac IQ", "url": "https://www.westpaciq.com.au/economics/2026/12/hawks-doves-and-kiwis-dec-2026"}
+      },
+      {
+        "headline": "Petrol 91 edges back to $2.99 a litre",
+        "summary": "The national average for 91 was $2.993 a litre on 4 December, still down 41.7 cents over 28 days, with diesel at $2.767. The 28-day fall is smaller than earlier in the week, suggesting the slide in pump prices is slowing.",
+        "why": "Fuel is one of your biggest running costs between jobs, so the easing slide is a sign to fill up sooner rather than wait for further drops.",
+        "source": {"name": "NZ Fuel Watch", "url": "https://www.fuelwatch.nz/"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google Ads: call-only ads end in February, PMax now grabs site images",
+      "summary": "Google plans to stop serving call-only ads in February 2027, so ad groups using them will need responsive search ads with call assets instead. From 4 December, new Performance Max campaigns also pull images from your landing pages by default, and advertisers are responsible for the rights to those images.",
+      "why": "If Coastal Clear Windows runs call-focused ads, switching to search ads with a call button before February avoids your ads going dark, and check your site photos before launching PMax.",
+      "source": {"name": "CMe Media", "url": "https://cmemedia.com/digital-marketing-changes-december-2026/"}
+    },
+    {
+      "headline": "Brands test Christmas 'microdramas' as ad campaigns",
+      "summary": "Digiday counts 13 brands, including Crocs, Superdrug and Anthropologie, running short episodic video series as Christmas campaigns. A five-to-seven-episode pilot can cost roughly US$12,000-15,000, and YouTube says microdrama viewing on TV screens more than doubled in the first half of the year.",
+      "why": "You can borrow the idea cheaply: a short series of before-and-after clips from real jobs can build a following on TikTok or Reels.",
+      "source": {"name": "Digiday", "url": "https://digiday.com/marketing/future-of-marketing-briefing-brands-are-using-christmas-to-pilot-microdramas/"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Saturday is the pick for window and gutter work: mostly dry with sunny breaks and a moderate westerly. Sunday morning is usable before afternoon showers, Monday afternoon looks wettest, Tuesday brings a chance of showers, and Wednesday is cooler, mostly sunny and good for outdoor jobs before showers return Thursday. Blended from Yr and The Weather Network, so treat as rough.",
+    "days": [
+      {"day": "Sat", "high": 23, "low": 17, "rain": 20},
+      {"day": "Sun", "high": 23, "low": 17, "rain": 60},
+      {"day": "Mon", "high": 24, "low": 15, "rain": 80},
+      {"day": "Tue", "high": 24, "low": 14, "rain": 40},
+      {"day": "Wed", "high": 20, "low": 14, "rain": 15},
+      {"day": "Thu", "high": 25, "low": 16, "rain": 70}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$150.49", "direction": "down", "note": "Thursday 3 Dec close, down 0.8% as Jensen Huang testified to the Senate; chip peers rallied"},
+    {"name": "Mainfreight", "value": "$71.82", "direction": "down", "note": "Latest delayed quote (Forsyth Barr, 4 Dec timestamp), down 0.81% from $72.41"},
+    {"name": "NZD/USD", "value": "53.70c", "direction": "down", "note": "Friday 4 Dec, down 0.41% to a 17-year low as the US dollar firmed"},
+    {"name": "Petrol 91", "value": "$2.99/L", "direction": "up", "note": "Gaspy average, 4 Dec; a little above the 3 Dec reading but down 41.7c over 28 days"}
+  ],
+  "term": {
+    "term": "Closing auction",
+    "definition": "A short period at the end of the trading day when an exchange collects buy and sell orders without matching them straight away, then matches them all at once at a single closing price. Many big investors, such as index funds, trade here, so it can move prices noticeably in the final minutes.",
+    "example": "On Friday most of the NZX 50's 0.46% gain came in the closing match, the NZX's version of a closing auction."
+  }
+}
