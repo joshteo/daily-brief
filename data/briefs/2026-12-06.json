@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-06",
+  "edition": "Sunday 6 December 2026",
+  "updated": "6:15am NZDT",
+  "summary": [
+    "Wall Street sold off on Friday: the Nasdaq fell 2.37% and Nvidia dropped 7.8% after confirming it will miss its quarterly SEC filing deadline, on top of a report that OpenAI's revenue is running about 20% below target.",
+    "A US F-16 went down near the Strait of Hormuz on Friday and its pilot was rescued, while Russia hit Kyiv and a key Dnipro River dam at Kaniv with ballistic missiles overnight.",
+    "Coalition talks are still at staff level, with Opportunity saying it was ready to meet National every day this week, and new polls show around half of voters would back a fresh election; Wednesday is the pick for outdoor work before rain from Thursday."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,125.04", "change_pct": 0.46, "note": "Friday 4 Dec close · up about 1.5% for the week; next session Monday 7 Dec"},
+      {"name": "S&P 500", "value": "7,297.07", "change_pct": -1.47, "note": "Friday 4 Dec US close · down 108.91 points, biggest drop since 20 Nov; VIX up 17% to 21.67"},
+      {"name": "Nasdaq", "value": "24,186.78", "change_pct": -2.37, "note": "Friday 4 Dec US close · down 586.24 points as AI and chip stocks slid"},
+      {"name": "Dow Jones", "value": "50,760.79", "change_pct": -0.77, "note": "Friday 4 Dec US close · down 396.08 points"},
+      {"name": "ASX 200", "value": "9,161.9", "change_pct": 0.44, "note": "Friday 4 Dec close · seventh straight gain, up 3.72% for the week"},
+      {"name": "NZD/USD", "value": "below 0.5400", "change_pct": null, "note": "Friday 4 Dec (FinScans) · touched a 0.5360 low, a 17-year low; down more than 1.5% for the week"}
+    ],
+    "stories": [
+      {
+        "headline": "Nvidia sinks 7.8% and drags Wall Street lower",
+        "summary": "The S&P 500 fell 1.47% and the Nasdaq 2.37% on Friday after Nvidia confirmed it will miss its deadline to file its quarterly report with the SEC, wiping about US$270 billion off its value. A Wall Street Journal report that OpenAI's annualised revenue is about 20% below its internal target added to doubts about AI spending, and AMD and Broadcom also fell about 8%.",
+        "why": "Big US tech stocks are a large slice of most KiwiSaver growth funds, so a week like this can show up as a dip in your balance.",
+        "source": {"name": "N Globe News", "url": "https://nglobenews.com/en/article/us-stocks-close-dec4-ai-selloff-wipes-week-gains-2026-12-04"}
+      },
+      {
+        "headline": "ASX 200 notches seventh straight gain",
+        "summary": "Australia's ASX 200 rose 0.44% to 9,161.9 on Friday, its seventh gain in a row, finishing the week up 3.72%. The rally happened before Wall Street's Friday sell-off, so Monday's open across the Tasman and in NZ could feel some of that pressure.",
+        "why": "The ASX and NZX often move together on Monday mornings after a big US move, which is useful context if you hold Aussie or NZ shares.",
+        "source": {"name": "Swingfolio", "url": "https://swingfolio.com/daily/2026-12-04/afternoon"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Talks still at staff level as Opportunity says it was ready daily",
+      "summary": "National negotiator Todd McClay told RNZ there had been almost a dozen meetings this week and talks were going well, though RNZ reported no senior negotiating teams had yet met. Opportunity said its staff met National when National was available and that it had been ready to meet every day, while NZ First has not yet met Opportunity at any level.",
+      "why": "The pace of talks decides when NZ gets a government able to set 2027 tax, student support and business policy.",
+      "source": {"name": "The Good Oil (RNZ reporting)", "url": "https://goodoil.news/a-dozen-meetings-and-not-one-that-counts/"}
+    },
+    {
+      "headline": "Three polls show strong support for a fresh election",
+      "summary": "A Taxpayers' Union-Curia poll found 49% of respondents would prefer a new election to the National-led option at 36%, while a Stuff/Ideally poll put support for a new election at 38% among three choices. Judicial recounts are under way in Wairarapa and Hamilton East, and the Electoral Commission says it could be ready for a second election within several weeks if one is called.",
+      "why": "A second election would extend the uncertainty that can make customers and businesses delay spending, including on home services.",
+      "source": {"name": "Democracy Project", "url": "https://www.democracyproject.org.nz/p/news-briefing-5-december-2026"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "US F-16 goes down near the Strait of Hormuz",
+      "summary": "A US F-16 crashed near the Strait of Hormuz on Friday and the pilot was rescued by a US drone boat. A US official told CBS the jet is believed to have been hit by a surface-to-air missile, though President Trump said the cause is still unclear.",
+      "why": "Any escalation around Hormuz can push up global oil prices, which flows through to what you pay for fuel between jobs.",
+      "source": {"name": "The National", "url": "https://www.thenationalnews.com/news/mena/2026/12/05/f-16-pilot-hormuz-iran-trump/"}
+    },
+    {
+      "headline": "Russian missiles hit Kyiv and a key Dnipro dam",
+      "summary": "Russian ballistic missiles struck Kyiv and the town of Kaniv overnight, killing at least four people and damaging a Dnipro River dam that is the town's only road crossing. President Zelenskyy said Ukraine lacks interceptors for ballistic missiles and asked partners for more Patriot systems, while US-led peace efforts remain stalled.",
+      "why": "The war keeps energy and grain markets jittery, which feeds into global inflation and the interest rates NZ pays.",
+      "source": {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "2.75%", "note": "Decision Wed 9 Dec · Westpac and TD Securities expect a hike to 3%"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · NZIER expects above 4% in Dec quarter"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · 11-year high"},
+      {"label": "Petrol 91", "value": "$2.99/L", "note": "Gaspy national average via FuelWatch, 4 Dec · down 41.7c over 28 days"}
+    ],
+    "stories": [
+      {
+        "headline": "TD Securities: OCR hike likely Wednesday, but 2027 may be gentler",
+        "summary": "TD Securities expects the Reserve Bank to lift the OCR by a quarter-point to 3% on Wednesday and says a split vote is possible. It forecasts December-quarter inflation around 4.2%, but thinks market bets on the OCR reaching 3.75% by end-2027 are too aggressive given subdued wage growth.",
+        "why": "Wednesday's call sets the tone for loan, car finance and savings rates heading into the busy summer season.",
+        "source": {"name": "TMGM (TD Securities)", "url": "https://www.tmgm.com/en/analysis/market-news/article/rbnz-rate-hike-likely-but-2027-path-may-disappoint-markets-td-securities-202612041732"}
+      },
+      {
+        "headline": "Weak Kiwi dollar heads into the summer at a 17-year low",
+        "summary": "The NZ dollar slipped below 54 US cents on Friday, touching 0.5360 and finishing the week down more than 1.5%. The US dollar has risen for six straight weeks, and TD notes the NZD trade-weighted index is well below the Reserve Bank's projection.",
+        "why": "A cheap Kiwi makes imported gear like ladders, water-fed poles and cleaning products dearer, so it's worth stocking up before suppliers reprice.",
+        "source": {"name": "FinScans", "url": "https://finscans.com/news/2026/12/04/nzdusd-slips-below-05400-as-weekly-losses-exceed-150"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Meta now adds promotions to ads by default",
+      "summary": "Meta's ad creation now defaults to showing promotions it picks itself, including codes from your ad copy and offers it finds on your website, and you can't set an ad to show no promotion. Advertisers can stop it pulling site offers by unticking Detected offers in Commerce Manager.",
+      "why": "If an old \"first clean 20% off\" offer is still on your site, Meta could show it in Coastal Clear ads, so check those settings before running summer promos.",
+      "source": {"name": "AdsUploader", "url": "https://adsuploader.com/blog/meta-ads-updates"}
+    },
+    {
+      "headline": "Google search ads can now appear in AI Overviews on exact and phrase match",
+      "summary": "Google's help documentation now says exact and phrase match keywords are eligible to show ads in AI Overviews and AI Mode when a search shows clear commercial intent. It means advertisers using tightly targeted keywords can now reach people searching through Google's AI features.",
+      "why": "Searches like \"gutter cleaning Auckland\" are high intent, so your existing tightly targeted keywords may start showing up in Google's AI answers too.",
+      "source": {"name": "Search Engine Roundtable", "url": "https://seroundtable.com/recap-12-04-2026-42684.html"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Wednesday is the pick for window and gutter work: cooler, mostly dry and partly cloudy. Today (Sunday) is fine until light rain in the evening, Monday clears after a wet morning, and Tuesday is fair until afternoon showers. Thursday and Friday look wet. Temperatures from Yr; rain chances are estimated from Yr's forecast rainfall, so treat as rough.",
+    "days": [
+      {"day": "Sun", "high": 24, "low": 17, "rain": 40},
+      {"day": "Mon", "high": 23, "low": 17, "rain": 60},
+      {"day": "Tue", "high": 26, "low": 15, "rain": 50},
+      {"day": "Wed", "high": 21, "low": 13, "rain": 10},
+      {"day": "Thu", "high": 25, "low": 17, "rain": 80},
+      {"day": "Fri", "high": 24, "low": 18, "rain": 85}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$138.81", "direction": "down", "note": "Friday 4 Dec close, down 7.81% after confirming it will miss its SEC 10-Q deadline"},
+    {"name": "Mainfreight", "value": "$72.14", "direction": "down", "note": "Friday 4 Dec close (MarketScreener), down 0.37%"},
+    {"name": "NZD/USD", "value": "below 54c", "direction": "down", "note": "Friday 4 Dec, touched 53.60c, a 17-year low; down more than 1.5% for the week"},
+    {"name": "Petrol 91", "value": "$2.99/L", "direction": "flat", "note": "Gaspy average, 4 Dec; no newer reading, down 41.7c over 28 days"}
+  ],
+  "term": {
+    "term": "Volatility index (VIX)",
+    "definition": "A number that measures how much big swings investors expect in the US share market over the next 30 days, worked out from S&P 500 option prices. It is often called the 'fear gauge': below about 15 means calm markets, above 20 means investors are nervous.",
+    "example": "On Friday the VIX jumped 17% to 21.67 as Nvidia and other AI stocks sold off, pushing it into 'nervous' territory."
+  }
+}
