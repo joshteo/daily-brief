@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-07",
+  "edition": "Monday 7 December 2026",
+  "updated": "6:40am NZDT",
+  "summary": [
+    "It's RBNZ week: Westpac and most economists expect the OCR to rise from 2.75% to 3% on Wednesday, and markets also expect the US Fed to hike next week.",
+    "Judicial recounts confirmed Labour kept Wairarapa (by 71 votes) and Hamilton East (by 189), clearing the way for the election writ to be returned today while coalition talks grind on.",
+    "Overseas, Israel says it killed the head of Hamas's military wing in a Gaza City strike, and a truck fire in a Chinese highway tunnel killed 26; Wednesday is the safest bet for outdoor work this week."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,125.04", "change_pct": 0.46, "note": "Friday 4 Dec close · late rally, up 1.5% for the week; next session today"},
+      {"name": "S&P 500", "value": "7,297.07", "change_pct": -1.47, "note": "Friday 4 Dec US close · down 108.91 points, roughly flat for the week"},
+      {"name": "Nasdaq", "value": "24,186.78", "change_pct": -2.37, "note": "Friday 4 Dec US close · down 586.24 points, still up 0.2% for the week"},
+      {"name": "Dow Jones", "value": "50,760.79", "change_pct": -0.77, "note": "Friday 4 Dec US close · down 396.08 points"},
+      {"name": "ASX 200", "value": "9,161.9", "change_pct": 0.44, "note": "Friday 4 Dec close · seventh straight gain"},
+      {"name": "NZD/USD", "value": "0.5385", "change_pct": -0.68, "note": "RBNZ reference rate, Friday 4 Dec · down from 0.5422 Thursday, weakest since early 2009"}
+    ],
+    "stories": [
+      {
+        "headline": "Nvidia's filing delay leaves a cloud over AI stocks heading into the week",
+        "summary": "Nvidia closed Friday at US$138.81, down 7.81%, after reports it would miss the deadline for its quarterly 10-Q filing while it reviews risk disclosures. The drop came on top of a Wall Street Journal report that OpenAI, a big buyer of Nvidia-powered computing, is behind its revenue targets.",
+        "why": "How Nvidia's filing saga plays out this week will steer US tech shares, which make up a big chunk of most KiwiSaver growth funds.",
+        "source": {"name": "The Motley Fool", "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/"}
+      },
+      {
+        "headline": "NZX 50 finishes the week up 1.5% before rate-hike week",
+        "summary": "The NZX 50 closed Friday at 14,125.04 after a late rally in the last 45 minutes, leaving it up about 1.5% for the week and almost 4% for the year. Traders expect both the Reserve Bank and the US Federal Reserve to lift rates by a quarter-point at meetings this week.",
+        "why": "NZ shares open today after Friday's Wall Street sell-off, so expect a shaky start with two rate decisions ahead.",
+        "source": {"name": "Khanlist (NZ market close)", "url": "https://khanlist.com/story/nz-sharemarket-finishes-week-with-15-increase-up-almost-4-067804d0"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Recounts confirm Labour holds Wairarapa and Hamilton East",
+      "summary": "District Court judges confirmed Kieran McAnulty kept Wairarapa by 71 votes and Georgie Dansey held Hamilton East by 189 after recounts National had requested. With the recounts done, the writ formally returning the election result is expected to be returned on 7 December.",
+      "why": "Returning the writ starts the clock on the new Parliament and on ministers' warrants, which shapes when a new government can be sworn in.",
+      "source": {"name": "The Brief", "url": "https://www.thebrief.news/en/standard/article/50587/labour-holds-wairarapa-and-hamilton-east-after-recounts"}
+    },
+    {
+      "headline": "Coalition talks enter a second week with little public progress",
+      "summary": "In the first week, Christopher Luxon met Winston Peters on Wednesday and David Seymour met Peters briefly on Tuesday, while chiefs of staff met in Wellington, but none of the four parties has announced a deal. 1News reports the uncertainty could run into the new year and that businesses are holding back spending while no government is in place.",
+      "why": "A drawn-out formation can make households put off discretionary spending like home services, so it's worth watching your summer bookings.",
+      "source": {"name": "1News", "url": "https://www.1news.co.nz/2026/12/04/what-we-learnt-in-the-first-week-of-coalition-talks/"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Israel says it killed the head of Hamas's military wing",
+      "summary": "Israel's prime minister and defence minister said forces killed Nafez Sabih, whom they described as the head of Hamas's military wing, in a strike on an apartment building in Gaza City on Sunday. A hospital source said at least four people were killed, and Hamas had not commented at the time of reporting.",
+      "why": "Flare-ups in the Middle East feed into oil prices, which flow through to NZ fuel costs and inflation.",
+      "source": {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"}
+    },
+    {
+      "headline": "Truck fire in Chinese highway tunnel kills 26",
+      "summary": "A semitrailer caught fire late on Friday in the Jikeng tunnel on an expressway in Fujian province, and flames spread to other vehicles, including a bus trapped behind it. Chinese state media said 26 people died and the truck driver, who detached his cab and drove away, has been arrested.",
+      "why": "It's a stark reminder of why load and vehicle safety matter when you're carrying ladders, chemicals and gear between jobs.",
+      "source": {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "2.75%", "note": "Decision Wed 9 Dec · Westpac expects a hike to 3%"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · Dec quarter figure expected above 4%"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · 11-year high"},
+      {"label": "Petrol 91", "value": "$2.98/L", "note": "Gaspy national average via FuelWatch, 5 Dec · down 43.6c over 28 days"}
+    ],
+    "stories": [
+      {
+        "headline": "Westpac: Wednesday's OCR hike is a lock, 2027 is the real debate",
+        "summary": "Westpac expects the Reserve Bank to lift the OCR to 3% on Wednesday and says the bigger question is how far rates go in 2027. It notes fuel prices have fallen about 50c a litre since early October, which should pull headline inflation down sharply next year, but a weak kiwi could argue for more hikes.",
+        "why": "The tone of Wednesday's statement will move fixed loan and term deposit rates, including any finance you take on for vans or gear.",
+        "source": {"name": "Westpac IQ", "url": "https://www.westpaciq.com.au/economics/2026/12/hawks-doves-and-kiwis-dec-2026"}
+      },
+      {
+        "headline": "Banks tip a Kiwi dollar recovery, but not before Christmas",
+        "summary": "MUFG and Commonwealth Bank both see NZD/USD climbing back to about 0.59 during 2027, after it slid to its weakest level since early 2009 this week. Westpac economists warn it will be very hard to form a government before Christmas, keeping near-term pressure on the currency.",
+        "why": "A weak dollar keeps imported cleaning gear and fuel pricier for now, so it may pay to delay big equipment buys if they can wait until next year.",
+        "source": {"name": "Pound Sterling Live", "url": "https://www.poundsterlinglive.com/nzd/23992-new-zealand-dollar-recovery-forecast-2027"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "New Google Performance Max campaigns now grab images from your site by default",
+      "summary": "From 4 December, new Performance Max campaigns have image extraction switched on automatically, letting Google's AI pull pictures from your landing pages to use in ads across its channels. Existing campaigns aren't affected, and advertisers can switch the setting off.",
+      "why": "Before launching a summer PMax campaign for Coastal Clear, check your site for old offers or blurry before-and-after shots you wouldn't want in an ad.",
+      "source": {"name": "CME Media", "url": "https://cmemedia.com/digital-marketing-changes-december-2026/"}
+    },
+    {
+      "headline": "Google's December core update is due any day",
+      "summary": "Google has pre-announced a December 2026 core update aimed at better ranking content for longer, more complex searches and improving personalised results. It hadn't started rolling out as of the weekend, and recent core updates have each taken 12 to 14 days.",
+      "why": "Note your website's current Google rankings and enquiry numbers now, so you can tell whether the update moves your local search traffic.",
+      "source": {"name": "Rank Math", "url": "https://rankmath.com/google-update/december-2026-core-update/"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Wednesday is the safest pick for window and gutter work, with clear spells and a cooler 23°C. Today and Tuesday are mostly cloudy with patchy rain, Thursday is warm with a chance of showers, and Friday and Saturday look wet. Forecast from meteoblue; rain chances are estimated from forecast rainfall and models disagree on Wednesday and Thursday, so treat as rough.",
+    "days": [
+      {"day": "Mon", "high": 24, "low": 17, "rain": 30},
+      {"day": "Tue", "high": 24, "low": 16, "rain": 50},
+      {"day": "Wed", "high": 23, "low": 13, "rain": 30},
+      {"day": "Thu", "high": 26, "low": 15, "rain": 45},
+      {"day": "Fri", "high": 25, "low": 19, "rain": 75},
+      {"day": "Sat", "high": 23, "low": 16, "rain": 70}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$138.81", "direction": "down", "note": "Friday 4 Dec close, down 7.81% on its 10-Q filing delay; US trading resumes tonight NZ time"},
+    {"name": "Mainfreight", "value": "$72.14", "direction": "down", "note": "Friday 4 Dec close, down 0.37%; 15c special dividend goes ex on 10 Dec"},
+    {"name": "NZD/USD", "value": "53.85c", "direction": "down", "note": "RBNZ reference rate Friday 4 Dec, weakest since early 2009"},
+    {"name": "Petrol 91", "value": "$2.98/L", "direction": "down", "note": "Gaspy average, 5 Dec; down 43.6c over 28 days"}
+  ],
+  "term": {
+    "term": "Neutral interest rate",
+    "definition": "The interest rate level that neither speeds the economy up nor slows it down. Below neutral, borrowing is cheap enough to encourage spending; above it, rates start actively cooling the economy and prices.",
+    "example": "Westpac puts NZ's neutral OCR around 3% to 3.5%, so Wednesday's expected hike to 3% would take rates to roughly 'neutral', and going higher would mean the Reserve Bank is deliberately putting the brakes on."
+  }
+}
