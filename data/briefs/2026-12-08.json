@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-08",
+  "edition": "Tuesday 8 December 2026",
+  "updated": "6:45am NZDT",
+  "summary": [
+    "The writ for the 2026 election has been returned, so the new Parliament must sit by 14 January, but coalition talks are still without a deal and Opportunity and NZ First reportedly haven't met yet.",
+    "Markets are nervy ahead of tomorrow's RBNZ call: about 90% of Westpac's clients expect the OCR to rise to 3%, the kiwi is stuck near US53.7c, and the NZX 50 fell 0.7% yesterday after Friday's Wall Street slide, and chip stocks are dragging US shares lower again overnight.",
+    "Overseas, Gadi Eisenkot says he has formed a government to replace Netanyahu, and a Houthi drone hit a Riyadh skyscraper; today and Sunday look best for outdoor work, with Friday wet."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,024.27", "change_pct": -0.71, "note": "Monday 7 Dec close · down 100.77 points after opening sharply lower on Wall Street weakness"},
+      {"name": "S&P 500", "value": "7,297.07", "change_pct": -1.47, "note": "Friday 4 Dec US close · Monday's session still trading, about 0.7% lower mid-morning"},
+      {"name": "Nasdaq", "value": "24,186.78", "change_pct": -2.37, "note": "Friday 4 Dec US close · down about 1.2% mid-morning Monday as chip stocks slide"},
+      {"name": "Dow Jones", "value": "50,760.79", "change_pct": -0.77, "note": "Friday 4 Dec US close · down about 0.3% mid-morning Monday"},
+      {"name": "ASX 200", "value": "9,142.1", "change_pct": -0.22, "note": "Monday 7 Dec close · down 19.8 points, snapping a winning streak as banks and retailers fell"},
+      {"name": "NZD/USD", "value": "0.5370", "change_pct": null, "note": "Monday 7 Dec trading (FinScans) · near its lowest since March 2009, down in 7 of the last 8 sessions"}
+    ],
+    "stories": [
+      {
+        "headline": "Chip stocks lead Wall Street lower again as Nvidia slides further",
+        "summary": "Nvidia was down about 5% in Monday morning US trading at around US$131, after Citigroup cut its price target to US$190 citing governance concerns and its delayed quarterly filing. AMD, Intel and Micron also fell, with traders bracing for an expected Fed rate hike on Wednesday US time.",
+        "why": "Big US tech names make up a large slice of most KiwiSaver growth funds, so a chip sell-off shows up in your balance.",
+        "source": {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"}
+      },
+      {
+        "headline": "NZX 50 starts the week down 0.7%, but a gold miner jumps 25%",
+        "summary": "The NZX 50 closed Monday at 14,024.27, down 100.77 points, with decliners outnumbering gainers 95 to 49 after Friday's Wall Street sell-off. Santana Minerals rose 25% to 94c after its Central Otago gold project won fast-track approval.",
+        "why": "It shows how quickly overnight US moves flow into NZ shares, and how a single regulatory approval can re-rate a small company.",
+        "source": {"name": "Khanlist (BusinessDesk market close)", "url": "https://khanlist.com/story/nz-sharemarket-starts-week-down-07-market-close-7f25dc70"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Election writ returned, starting the clock on the new Parliament",
+      "summary": "The Electoral Commission returned the writ to the Clerk of the House on 7 December, four days later than planned because of the Wairarapa and Hamilton East recounts. Parliament must now meet by 14 January, and National, ACT and NZ First's combined 65 seats leave them one short of a majority without Opportunity.",
+      "why": "The 14 January deadline effectively sets the latest date for a new government to be in place, which matters for policy certainty heading into 2027.",
+      "source": {"name": "1News", "url": "https://1news.co.nz/2026/12/07/clock-starts-on-new-term-with-parliament-required-to-sit-by-january-18"}
+    },
+    {
+      "headline": "Parties still split on how coalition talks should run",
+      "summary": "As of the weekend, Christopher Luxon had formally met Opportunity's Qiulae Wong and Winston Peters once each, while Opportunity and NZ First had not met at any level, according to reporting compiled by the Democracy Project. Opportunity reportedly wants to settle terms with National first, while David Seymour favours a multi-party approach and says hundreds of policies have been worked through at staff level.",
+      "why": "Until a deal is done, a caretaker government stays in place and big policy changes affecting small businesses are on hold.",
+      "source": {"name": "The Democracy Project", "url": "https://www.democracyproject.org.nz/p/news-briefing-7-december-2026"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Eisenkot says he has formed a government to replace Netanyahu",
+      "summary": "Former Israeli military chief Gadi Eisenkot told President Isaac Herzog on Sunday that he has formed a minority government, built around the 47 seats held by his Yashar party and allies after an inconclusive October election. A Knesset confidence vote is expected within days, and passing it would end Benjamin Netanyahu's premiership.",
+      "why": "A change of leadership in Israel could shift the Middle East outlook that drives oil prices and, in turn, NZ fuel costs.",
+      "source": {"name": "The New Arab", "url": "https://www.newarab.com/news/israels-eisenkot-announces-new-government-set-unseat-netanyahu"}
+    },
+    {
+      "headline": "Houthi drone strikes Riyadh's landmark Faisaliah Tower",
+      "summary": "A drone launched by Yemen's Houthis hit the Faisaliah Tower in Riyadh on Sunday, causing minor damage and no reported injuries, after the group threatened Saudi landmarks and Aramco's headquarters. The Saudi-led coalition has signalled more military action against Houthi targets in Yemen.",
+      "why": "Attacks near Saudi oil infrastructure can quickly lift crude prices and undo some of the recent relief at NZ petrol pumps.",
+      "source": {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "2.75%", "note": "Decision tomorrow, Wed 9 Dec · ~90% of Westpac clients expect a hike to 3%"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · next release January"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · 11-year high"},
+      {"label": "Petrol 91", "value": "$2.98/L", "note": "Gaspy national average via FuelWatch, 6 Dec · down 34c over 28 days"}
+    ],
+    "stories": [
+      {
+        "headline": "Nine in ten of Westpac's clients expect an OCR hike tomorrow",
+        "summary": "Westpac's December client survey found about 90% expect the Reserve Bank to lift the OCR by a quarter-point on Wednesday, with two-thirds tipping a split committee vote. BNZ expects fixed mortgage rates to rise another 0.2 to 0.5 percentage points by March, and the NZIER Shadow Board also backed a hike.",
+        "why": "Higher fixed rates make any loan for a van or equipment pricier, so lock in finance sooner rather than later if you need it.",
+        "source": {"name": "NZ Adviser (MPA)", "url": "https://www.mpamag.com/nz/specialty/residential/westpac-survey-90-of-clients-tip-ocr-hike-as-split-vote-expected/600023"}
+      },
+      {
+        "headline": "Kiwi dollar stuck near 17-year low ahead of Fed and RBNZ",
+        "summary": "NZD/USD slipped to about 0.5370 on Monday, close to its lowest since March 2009, as investors bought US dollars before this week's Fed meeting and Thursday's US inflation data. Analysts said recoveries are likely to be sold into unless the Fed surprises dovishly.",
+        "why": "A weak kiwi keeps imported gear, ladders and cleaning chemicals pricier, and is a key reason economists think the RBNZ will hike.",
+        "source": {"name": "FinScans", "url": "https://finscans.com/news/2026/12/07/nzdusd-slips-to-05370-as-usd-demand-builds-ahead-of-fomc"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Forecasters see paid social and search growing in 2027 as ad spend cools",
+      "summary": "WPP Media, Madison & Wall and Dentsu all expect global ad growth to slow in 2027, to between 6.3% and 8.5%, but paid social is still tipped to grow about 12% and search to keep gaining share. Madison & Wall expects automated campaign types like Performance Max and Advantage+ to rise from 12% of ad revenue to 32% by 2032.",
+      "why": "Your ad dollars for Coastal Clear will increasingly run through automated Google and Meta campaigns, so good photos, reviews and conversion tracking matter more than manual tweaks.",
+      "source": {"name": "Digiday", "url": "https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools"}
+    },
+    {
+      "headline": "EU says Meta failed to stop scam ads on Facebook and Instagram",
+      "summary": "The European Commission preliminarily found Meta breached the Digital Services Act by not properly tackling scam ads that drew billions of impressions in the EU, which could lead to a fine of up to 6% of global turnover. Separately, Google is temporarily pulling Shopping ads in Italy by 16 December after a court application.",
+      "why": "Expect tighter ad checks on Meta, so keep your business verification, landing page and contact details clean so legitimate ads aren't held up.",
+      "source": {"name": "PPC Land", "url": "https://ppc.land/brussels-says-meta-failed-on-scam-ads-as-google-pulls-shopping-ads-from-italy/"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today (fair, 25°C) and Sunday (mostly clear) are the best days for window and gutter work; Wednesday clears after overnight showers, Thursday turns showery in the afternoon, and Friday looks properly wet with around 22mm forecast. Forecast from Yr; rain chances are estimated from forecast rainfall, so treat as rough.",
+    "days": [
+      {"day": "Tue", "high": 25, "low": 16, "rain": 15},
+      {"day": "Wed", "high": 21, "low": 13, "rain": 30},
+      {"day": "Thu", "high": 24, "low": 14, "rain": 45},
+      {"day": "Fri", "high": 21, "low": 19, "rain": 85},
+      {"day": "Sat", "high": 22, "low": 17, "rain": 30},
+      {"day": "Sun", "high": 21, "low": 13, "rain": 10}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$131.26", "direction": "down", "note": "Mid-morning Monday US trading, down ~5.4% from Friday's US$138.81 close after Citi cut its target to US$190"},
+    {"name": "Mainfreight", "value": "$71.67", "direction": "flat", "note": "Forsyth Barr delayed quote, late Monday 7 Dec"},
+    {"name": "NZD/USD", "value": "53.70c", "direction": "down", "note": "Monday 7 Dec trading, near the lowest since March 2009"},
+    {"name": "Petrol 91", "value": "$2.98/L", "direction": "down", "note": "Gaspy average, 6 Dec; down 34c over 28 days"}
+  ],
+  "term": {
+    "term": "Price target",
+    "definition": "An analyst's estimate of what a share will be worth in about 12 months. When a big bank cuts its target, it's signalling less confidence, which can push the share price down even though the target itself is just an opinion.",
+    "example": "Citigroup cut its Nvidia price target from US$240 to US$190, pointing to governance worries and a delayed filing, and the shares fell about 5% that morning."
+  }
+}
