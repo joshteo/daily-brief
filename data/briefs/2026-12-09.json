@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-09",
+  "edition": "Wednesday 9 December 2026",
+  "updated": "6:30am NZDT",
+  "summary": [
+    "It's OCR day: the Reserve Bank announces today, and 22 of 23 economists polled expect a quarter-point hike to 3%, so the bigger question is how many more rises it signals for 2027.",
+    "Wall Street fell again on Monday (S&P 500 down 1%, Nasdaq down 1.5%) as Tesla sank about 10% and Nvidia dropped another 6% on a shareholder lawsuit and a reported secret China deal, while the NZX 50 edged up 0.15% and the kiwi recovered to about US54c.",
+    "Coalition talks grind on, with Luxon calling reports of slow progress 'rubbish' and hoping for a deal by Christmas; overseas, Eisenkot's bid to replace Netanyahu heads to a Knesset vote. Today, Thursday, Sunday and Monday suit outdoor work, but Friday looks wet."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,045.18", "change_pct": 0.15, "note": "Tuesday 8 Dec close · up 20.91 points after dipping as low as 13,973.66 intraday"},
+      {"name": "S&P 500", "value": "7,222.54", "change_pct": -1.02, "note": "Monday 7 Dec US close · down 74.53 points; Tuesday's session still trading, roughly flat at midday"},
+      {"name": "Nasdaq", "value": "23,826.04", "change_pct": -1.49, "note": "Monday 7 Dec US close · down 360.74 points as chipmakers and Tesla slid"},
+      {"name": "Dow Jones", "value": "50,420.61", "change_pct": -0.67, "note": "Monday 7 Dec US close · down 340.18 points"},
+      {"name": "ASX 200", "value": "9,135.8", "change_pct": -0.07, "note": "Tuesday 8 Dec close · down 6.3 points as the RBA held rates and Woolworths fell on a cyber incident"},
+      {"name": "NZD/USD", "value": "0.5407", "change_pct": 0.5, "note": "Tuesday 8 Dec, 5pm Auckland · up from 0.5380 after weak US jobs data softened the US dollar"}
+    ],
+    "stories": [
+      {
+        "headline": "Nvidia drops again on board lawsuit and reported secret China deal",
+        "summary": "Nvidia fell about 6.5% to around US$130 on Monday afternoon, taking its two-day loss to nearly 14% and leaving it roughly 46% below its October peak. An investor has sued the board over reinstating CEO Jensen Huang before an independent investigation finished, and a CBS report detailed a confidential 2020 agreement with Beijing tied to the Mellanox takeover.",
+        "why": "Nvidia is one of the biggest weights in global share funds, so its slide is a real drag on KiwiSaver growth balances.",
+        "source": {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-secret-china-190209269.html"}
+      },
+      {
+        "headline": "NZX 50 edges up ahead of the OCR call as retirement stocks rally",
+        "summary": "The NZX 50 rose 20.91 points to 14,045.18 on Tuesday, recovering from an early dip as investors positioned for today's Reserve Bank decision. Ryman Healthcare led with a 5.2% gain and Summerset rose 4.2%, while Metro Performance Glass jumped 4.6% after receiving a takeover offer.",
+        "why": "A takeover offer that lifts a share price on the day is a live example of the valuation work you're learning in finance papers.",
+        "source": {"name": "The BottomLine", "url": "https://www.thebottomline.co.nz/kiwi-gains-vs-aussie-as-rba-keeps-rate-on-hold-nzx-50-gains/"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Luxon rejects reports that coalition talks are moving slowly",
+      "summary": "Christopher Luxon called reports of slow-moving negotiations a fabrication on Monday, saying talks were running through party leaders, negotiating teams and leadership groups as fast as possible. He declined to say who he had met or for how long, and said he would love a deal by Christmas but that the timing is tight.",
+      "why": "A deal before Christmas would give businesses a clearer picture of tax and regulation settings heading into 2027.",
+      "source": {"name": "1News", "url": "https://www.1news.co.nz/2026/12/07/reports-of-slow-moving-coalition-negotiations-utter-rubbish-luxon-says/"}
+    },
+    {
+      "headline": "Opportunity reportedly pauses talks with ACT and still hasn't met NZ First",
+      "summary": "Stuff reports that the Opportunity Party has stopped talking to ACT in the negotiations and has not yet met anyone from NZ First. National, ACT and NZ First hold 65 seats between them, one short of a majority, which leaves Opportunity holding the balance of power.",
+      "why": "How these relationships settle will shape whether the next government is stable, which matters for interest rates and business confidence.",
+      "source": {"name": "Stuff", "url": "https://www.stuff.co.nz/politics/361068470/opportunity-goes-quiet-not-talking-act-or-nz-first"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Eisenkot's bid to replace Netanyahu heads to a Knesset vote",
+      "summary": "Gadi Eisenkot formally notified the Knesset Speaker on Monday that he has formed a government, built on tentative deals with Yesh Atid, Yisrael Beiteinu and the Democrats. His bloc is short of a 61-seat majority, but he only needs more votes for than against in the confidence vote, which must happen by Sunday or Monday.",
+      "why": "A change of government in Israel could reshape Middle East risks that feed into oil prices and NZ fuel costs.",
+      "source": {"name": "Jewish Telegraphic Agency", "url": "https://www.jta.org/2026/12/07/israel/eisenkot-says-he-has-a-government-but-is-it-a-done-deal-what-happens-now"}
+    },
+    {
+      "headline": "Woolworths halts online shopping after a further cyber incident",
+      "summary": "Woolworths suspended online shopping and its Everyday Rewards programme on Tuesday after finding potential unauthorised activity across more systems, days after a customer data breach. Big W, Milkrun and Endeavour's Dan Murphy's and BWS online services were also disrupted, and Woolworths shares fell 2.5%.",
+      "why": "It's a reminder that even a small business should lock down its booking system, email and customer data with strong passwords and two-factor login.",
+      "source": {"name": "ABC News", "url": "https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "2.75%", "note": "Decision today, Wed 9 Dec · 22 of 23 economists expect a hike to 3%"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · next release January"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · 11-year high"},
+      {"label": "Petrol 91", "value": "$2.97/L", "note": "Gaspy national average via FuelWatch, 8 Dec · down 41c over 28 days"}
+    ],
+    "stories": [
+      {
+        "headline": "Reserve Bank expected to lift the OCR to 3% today",
+        "summary": "Economists overwhelmingly expect a quarter-point hike, but markets are pricing about a full percentage point of tightening, more than the Reserve Bank's own projections, which peak at 3.25%. Westpac says the real debate is over how strongly the Bank signals further rises in 2027, and October's surprise 4-3 vote to hold shows a close call is possible.",
+        "why": "The tone of today's guidance will drive fixed loan rates, so it decides what finance for a van or gear will cost next year.",
+        "source": {"name": "FinScans", "url": "https://finscans.com/news/2026/12/08/nzdusd-rallies-to-05405-as-traders-await-rbnz-and-fed-rate"}
+      },
+      {
+        "headline": "Petrol keeps sliding, now down 41c a litre in four weeks",
+        "summary": "Gaspy data shows the national average for 91 at $2.965 a litre on 8 December, down 40.9c over the past 28 days. Prices are still high by historical standards after October's record peak.",
+        "why": "Cheaper fuel directly cuts the running cost of driving between jobs, so it's a good time to fill up and review your travel charges.",
+        "source": {"name": "NZ Fuel Watch", "url": "https://www.fuelwatch.nz/"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google rolls out its December 2026 spam update",
+      "summary": "Google began a global spam update on 8 December that could take up to two weeks to roll out, targeting sites that breach its search spam policies, though not link spam. Google says affected sites may take months to recover.",
+      "why": "If coastalclearwindows.co.nz moves in rankings over the next fortnight, this is likely why; stick to genuine content and avoid shortcuts like auto-generated suburb pages.",
+      "source": {"name": "Search Engine Roundtable", "url": "https://seroundtable.com/google-december-2026-spam-update-42709.html"}
+    },
+    {
+      "headline": "Coca-Cola drops generative AI for its 2026 Christmas ads",
+      "summary": "After its AI-made holiday films in 2024 and 2025 drew criticism over quality and authenticity, Coca-Cola's 2026 'Enjoy Joy' campaign uses live-action footage of ordinary family moments. It runs in 30-, 15- and six-second cuts alongside creator content and a touring holiday caravan.",
+      "why": "Real before-and-after photos and short phone videos of your own jobs will usually build more trust than polished AI visuals.",
+      "source": {"name": "ContentGrip", "url": "https://www.contentgrip.com/coca-cola-enjoy-joy-holiday/"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today (fair after early showers), Thursday (warm and mostly dry, 25°C), Sunday and Monday (dry) suit window and gutter work; Friday is the wet one with about 12mm, and Saturday has showers. Forecast from Yr; rain chances are estimated from forecast rainfall, so treat as rough.",
+    "days": [
+      {"day": "Wed", "high": 23, "low": 13, "rain": 30},
+      {"day": "Thu", "high": 25, "low": 16, "rain": 20},
+      {"day": "Fri", "high": 23, "low": 19, "rain": 85},
+      {"day": "Sat", "high": 22, "low": 16, "rain": 55},
+      {"day": "Sun", "high": 20, "low": 13, "rain": 10},
+      {"day": "Mon", "high": 20, "low": 12, "rain": 5}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$129.84", "direction": "down", "note": "Monday afternoon US trading, down 6.5% after Friday's 7.8% fall; about 46% below its October peak"},
+    {"name": "Mainfreight", "value": "$71.67", "direction": "flat", "note": "Last confirmed Forsyth Barr quote, 7 Dec; no newer price found"},
+    {"name": "NZD/USD", "value": "54.07c", "direction": "up", "note": "Tuesday 5pm Auckland, up from 53.80c ahead of the RBNZ and Fed decisions"},
+    {"name": "Petrol 91", "value": "$2.97/L", "direction": "down", "note": "Gaspy average $2.965, 8 Dec; down 41c over 28 days"}
+  ],
+  "term": {
+    "term": "Derivative lawsuit",
+    "definition": "A lawsuit a shareholder brings on behalf of the company, usually against its own directors, claiming they harmed the business. Any money won goes to the company, not straight to the shareholder who sued. It has nothing to do with financial 'derivatives' like options.",
+    "example": "An Nvidia investor filed a derivative complaint in Delaware arguing the board breached its duties by reinstating CEO Jensen Huang before an investigation was finished."
+  }
+}
