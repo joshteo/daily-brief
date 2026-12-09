@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-10",
+  "edition": "Thursday 10 December 2026",
+  "updated": "6:20am NZDT",
+  "summary": [
+    "The Reserve Bank lifted the OCR a quarter-point to 3% yesterday, its third hike this year, and said further increases are likely, with its new track pointing to a peak around 3.5%.",
+    "Markets took it calmly: the NZX 50 rose almost 1% to 14,178.82 and the kiwi climbed to about US54.4c, while Wall Street is roughly flat ahead of the US Federal Reserve's decision later today NZ time, which traders expect to be a hike.",
+    "Coalition talks continue without a four-way meeting, and Germany's far-right AfD now governs a state for the first time; Sunday to Tuesday look dry for outdoor work, with showers or rain today through Saturday."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,178.82", "change_pct": 0.95, "note": "Wednesday 9 Dec close · up 133.64 points despite the OCR hike, led by Hallenstein Glasson and Chorus"},
+      {"name": "S&P 500", "value": "7,257.08", "change_pct": 0.48, "note": "Tuesday 8 Dec US close · up 34.54 points; Wednesday's session roughly flat at midday ahead of the Fed"},
+      {"name": "Nasdaq", "value": "24,026.11", "change_pct": 0.84, "note": "Tuesday 8 Dec US close · up 200.07 points as Microsoft, Cisco and IBM rallied"},
+      {"name": "Dow Jones", "value": "50,738.80", "change_pct": 0.63, "note": "Tuesday 8 Dec US close · up 318.19 points"},
+      {"name": "ASX 200", "value": "9,084.4", "change_pct": -0.56, "note": "Wednesday 9 Dec close · down 51.4 points, a third straight fall as staples and miners slipped"},
+      {"name": "NZD/USD", "value": "0.5436", "change_pct": 0.4, "note": "Wednesday 9 Dec after the RBNZ decision · third straight gain, bouncing off an 18-year low of 0.5362"}
+    ],
+    "stories": [
+      {
+        "headline": "NZX 50 shrugs off the rate hike to gain almost 1%",
+        "summary": "The NZX 50 rose 133.64 points to 14,178.82 on Wednesday, outperforming Asian markets even as the Reserve Bank lifted rates. Hallenstein Glasson gained 5.5% and Chorus 4.1%, while Vista Group was the weakest, down 3.8%.",
+        "why": "It shows markets had already priced in the hike, a useful lesson for your finance papers on how expected news moves prices less than surprises.",
+        "source": {"name": "The BottomLine", "url": "https://www.thebottomline.co.nz/nzx-50-shakes-off-rbnz-rate-hike-to-outperform-asia-kiwi-gains/"}
+      },
+      {
+        "headline": "Nvidia's delayed quarterly report falls due as its losing streak hits five days",
+        "summary": "Nvidia closed Tuesday at US$129.86, down 0.77% for a fifth straight fall and about 17% below its 1 December close. Its delayed 10-Q filing was due on Wednesday US time, after the company flagged weaknesses in its financial controls and an ongoing board investigation.",
+        "why": "Nvidia is a heavyweight in global share funds, so whether it files on time could move your KiwiSaver growth balance.",
+        "source": {"name": "TradingKey", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262341143-nvidia-10-q-deadline-today-nvda-stock-125-87-support-december-9-2026-tradingkey"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Seymour says the four negotiating parties still haven't met together",
+      "summary": "ACT leader David Seymour said on Wednesday that talks are happening only in pairs, and that NZ First and Opportunity are not talking to each other. He believes a deal before Christmas is achievable but said negotiators need to move faster, while caretaker Prime Minister Christopher Luxon said good progress was being made.",
+      "why": "The longer talks run, the longer businesses wait for certainty on tax, regulation and spending settings for 2027.",
+      "source": {"name": "The Brief", "url": "https://www.thebrief.news/en/standard/article/51731/coalition-parties-yet-to-hold-four-way-meeting-seymour-says"}
+    },
+    {
+      "headline": "Labour says it is ready for a snap election if talks fail",
+      "summary": "Labour's general secretary says the party has an early election contingency plan and could have the urgent parts of a campaign running within a fortnight, while National and ACT would not say if they were preparing. A Curia poll for the Taxpayers' Union found 49% would prefer a new election to Opportunity letting National govern, with 36% opposed.",
+      "why": "A snap election would extend the period of policy uncertainty into 2027, which can weigh on business confidence and spending.",
+      "source": {"name": "The Democracy Project", "url": "https://www.democracyproject.org.nz/p/news-briefing-9-december-2026"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Germany's AfD takes power in a state for the first time",
+      "summary": "Ulrich Siegmund of the far-right Alternative for Germany was elected premier of Saxony-Anhalt on Tuesday, winning 44 of 83 votes in a second-round secret ballot with support from several lawmakers outside his party. Chancellor Friedrich Merz called it a profound turning point, and hundreds protested in Magdeburg.",
+      "why": "Political shifts in Europe's biggest economy can move the euro and global markets that your investments are exposed to.",
+      "source": {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"}
+    },
+    {
+      "headline": "US tightens sanctions on Iranian oil as Washington says Iran's economy is collapsing",
+      "summary": "US Treasury Secretary Scott Bessent said Iran's economic collapse is accelerating, as the US imposed new sanctions on networks moving Iranian oil. Treasury estimates a 25% output contraction in the year to March 2027, and Iran's Foreign Ministry condemned the measures.",
+      "why": "Pressure on Iranian oil supply can lift global crude prices, which would slow the recent fall in NZ petrol prices.",
+      "source": {"name": "10 Things Global News", "url": "https://www.10things.news/p/10-things-global-news-9th-december-ba1"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "3.00%", "note": "Raised 0.25 on Wed 9 Dec · RBNZ says further increases likely"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · RBNZ expects 4.3% for Dec quarter, due 27 Jan"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · 11-year high"},
+      {"label": "Petrol 91", "value": "$2.96/L", "note": "Gaspy national average via FuelWatch, 9 Dec · down 29c over 28 days"}
+    ],
+    "stories": [
+      {
+        "headline": "Reserve Bank lifts the OCR to 3% and signals more hikes",
+        "summary": "The Monetary Policy Committee raised the cash rate from 2.75% to 3% by consensus, saying further increases are likely if inflation pressures develop as expected, though not necessarily at every meeting. It expects inflation to peak at 4.3% this quarter and return to the 1-3% target range by mid-2027.",
+        "why": "Floating loan rates usually follow within days, so any finance for a van or gear will cost more, while savings accounts should pay a little better.",
+        "source": {"name": "interest.co.nz", "url": "https://www.interest.co.nz/economy/141457/rbnz-delivers-pre-christmas-25-basis-point-hike-lifting-official-cash-rate-30"}
+      },
+      {
+        "headline": "Kiwi dollar firms as markets price in more tightening",
+        "summary": "The NZ dollar rose 0.4% to about US54.36c after the decision, as the Reserve Bank's new rate track implies a peak near 3.5% and markets see roughly an even chance of another hike in February. Two-year swap rates rose to about 3.82%.",
+        "why": "A firmer kiwi makes imported equipment and cleaning supplies a bit cheaper, and swap rates feed straight into fixed loan pricing.",
+        "source": {"name": "Business Recorder (Reuters)", "url": "https://www.brecorder.com/news/40452795/new-zealand-dollar-firms-as-rbnz-flags-more-tightening-after-rate-hike"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google Ads adds a one-tap 'featured action' banner to landing pages",
+      "summary": "A new beta, on by default for eligible Search campaigns, can show a banner with a single action such as Call, WhatsApp or a lead form when someone taps your ad in the Google app on mobile. Lead-generation accounts are the most likely to qualify, and advertisers can preview it or switch off actions in account settings.",
+      "why": "If you run Google Ads for Coastal Clear, check this setting so customers only see actions you'll actually answer, such as calls, and not an unmonitored WhatsApp.",
+      "source": {"name": "JXT Group", "url": "https://www.jxtgroup.com/this-week-google-meta-ads-dec-7-2026/"}
+    },
+    {
+      "headline": "This year's standout Christmas ads are handmade",
+      "summary": "Many of 2026's best-received festive ads use hand-drawn, stop-motion or puppet animation, including work from Prada, Levi's, e.l.f. and Barbour. Creative Bloq frames the trend as a deliberate counterpoint to AI-generated advertising.",
+      "why": "Visible craft and real effort stand out right now, so genuine job photos and simple behind-the-scenes clips can make your posts feel more trustworthy than polished stock or AI images.",
+      "source": {"name": "Creative Bloq", "url": "https://creativebloq.com/news/2026s-best-christmas-adverts-all-have-something-in-common"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Sunday, Monday and Tuesday look dry and are the best days for window and gutter work. Today and Friday are warm (25°C) but bring showers or afternoon rain, and Saturday is the wettest with heavy rain overnight, so keep ladder work flexible until Sunday. Forecast from Yr; rain chances are estimated from forecast rainfall, so treat as rough.",
+    "days": [
+      {"day": "Thu", "high": 25, "low": 18, "rain": 60},
+      {"day": "Fri", "high": 25, "low": 18, "rain": 65},
+      {"day": "Sat", "high": 22, "low": 16, "rain": 80},
+      {"day": "Sun", "high": 20, "low": 14, "rain": 10},
+      {"day": "Mon", "high": 21, "low": 14, "rain": 5},
+      {"day": "Tue", "high": 23, "low": 15, "rain": 5}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$129.86", "direction": "down", "note": "Tuesday 8 Dec close, down 0.77% for a fifth straight fall; delayed 10-Q due Wednesday US time"},
+    {"name": "Mainfreight", "value": "$72.75", "direction": "flat", "note": "Forsyth Barr delayed quote, Wednesday 9 Dec close; unchanged on the day"},
+    {"name": "NZD/USD", "value": "54.36c", "direction": "up", "note": "Wednesday 9 Dec after the OCR hike, up 0.4% for a third straight gain"},
+    {"name": "Petrol 91", "value": "$2.96/L", "direction": "down", "note": "Gaspy average $2.955, 9 Dec; down 29c over 28 days"}
+  ],
+  "term": {
+    "term": "Neutral interest rate",
+    "definition": "The interest rate level that neither speeds up nor slows down the economy. Below it, borrowing is cheap enough to encourage spending; above it, rates start to hold activity back. Nobody can measure it exactly, so central banks work with estimates.",
+    "example": "The Reserve Bank said its new 3% OCR sits around its central estimate of the neutral rate, so further hikes towards 3.5% would start actively cooling the economy to bring inflation down."
+  }
+}
