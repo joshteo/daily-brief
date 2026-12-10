@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-11",
+  "edition": "Friday 11 December 2026",
+  "updated": "6:25am NZDT",
+  "summary": [
+    "The US Federal Reserve lifted its key rate a quarter-point to 4-4.25% and signalled at least two more hikes in 2027, a day after the Reserve Bank's own increase; US inflation then held at 3.7% in November as cheaper petrol offset stickier core prices.",
+    "The NZX 50 slipped 0.4% to 14,120.57 on the Fed news, while NZ petrol keeps falling, with 91 now averaging about $2.89 a litre, down 41c in four weeks.",
+    "Coalition talks hit their busiest stage yet, with long National meetings with ACT, NZ First and Opportunity, though all four still haven't met together; Auckland is wet today and Saturday, then Sunday to Tuesday look dry for outdoor work."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,120.57", "change_pct": -0.41, "note": "Thursday 10 Dec close · down 58.25 points after the Fed hike, with Summerset, Ebos and SkyCity the weakest"},
+      {"name": "S&P 500", "value": "7,258.07", "change_pct": 0.01, "note": "Wednesday 9 Dec US close · flat on Fed day; Thursday's session trading lower after the US CPI data"},
+      {"name": "Nasdaq", "value": "24,063.38", "change_pct": 0.16, "note": "Wednesday 9 Dec US close · up 37.28 points as chip stocks rallied"},
+      {"name": "Dow Jones", "value": "50,735.17", "change_pct": -0.01, "note": "Wednesday 9 Dec US close · down 3.63 points; fell further early Thursday"},
+      {"name": "ASX 200", "value": "9,096.5", "change_pct": 0.13, "note": "Thursday 10 Dec close · up 12.1 points, ending a three-day slide as materials and NextDC jumped"},
+      {"name": "NZD/USD", "value": "0.5428", "change_pct": 0.04, "note": "Thursday 10 Dec, 5pm Auckland · steady around US54.3c after slipping on the Fed's hawkish signal"}
+    ],
+    "stories": [
+      {
+        "headline": "NZX 50 slips as the Fed joins the rate-hiking club",
+        "summary": "The NZX 50 fell 58.25 points to 14,120.57 on Thursday after the US Federal Reserve raised rates, with Fisher & Paykel Healthcare, Meridian and Infratil weighing on the index. Summerset was the worst performer, down 3.4%, while Oceania Healthcare led gains, up 4.8%.",
+        "why": "When big central banks all lift rates at once, share prices and KiwiSaver growth funds tend to wobble, so expect a bumpy end to the year.",
+        "source": {"name": "The BottomLine", "url": "https://www.thebottomline.co.nz/nzx-50-slides-after-fed-delivers-rate-hike-lagging-asia/"}
+      },
+      {
+        "headline": "Nvidia finally files its delayed quarterly report, flagging a control weakness",
+        "summary": "Nvidia closed Wednesday up 2.28% at US$132.82, breaking a five-day losing streak as chip stocks rallied. Its delayed 10-Q, filed after the close and five days past the deadline, disclosed securities lawsuits and a material weakness in its internal control over financial reporting.",
+        "why": "A 'material weakness' is a red flag investors and auditors take seriously, a real-world case for your finance papers on why reporting controls matter.",
+        "source": {"name": "Gotrade News", "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-10-2026/"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Coalition talks enter their most intensive week yet",
+      "summary": "Christopher Luxon and David Seymour held sessions of a couple of hours on Monday and Tuesday, and NZ First MPs and staff met National counterparts on Wednesday and Thursday with Winston Peters overseeing. Opportunity leader Qiulae Wong said her party and National are building a good relationship after several meetings, though all four parties have still not met in one room.",
+      "why": "Progress here decides who sets tax, regulation and spending for 2027, which shapes conditions for small businesses like yours.",
+      "source": {"name": "Otago Daily Times (RNZ)", "url": "https://www.odt.co.nz/news/national/opportunity-and-national-building-good-relationship-mx0tobi1"}
+    },
+    {
+      "headline": "Hipkins says Labour had an offer ready for Opportunity on results day",
+      "summary": "Labour leader Chris Hipkins told a post-election conference at Parliament that he had a written offer to Opportunity leader Qiulae Wong ready to go when final results were declared. Wong, who attended the same conference, said she will talk with NZ First and ACT at some point but is working through policy with National first.",
+      "why": "It shows both blocs are courting Opportunity, so the final deal, or a fresh election, still hinges on one small party.",
+      "source": {"name": "RNZ", "url": "https://www.rnz.co.nz/news/politics_election-2026/3138098/hipkins-had-letter-about-coalition-talks-ready-for-opportunity-after-final-election-results"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "US Fed hikes to 4-4.25% and signals more next year, as inflation holds at 3.7%",
+      "summary": "The Federal Reserve voted 12-0 to raise its target range by a quarter-point, its second hike of 2026, with officials projecting at least two more increases in 2027. A day later, November data showed US prices fell 0.1% over the month thanks to cheaper petrol, but annual inflation held at 3.7% and core inflation rose to 2.9%.",
+      "why": "Higher US rates tend to strengthen the US dollar against the kiwi, which keeps imported goods and fuel dearer for NZ businesses.",
+      "source": {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/u-inflation-eased-november-cpi-134423159.html"}
+    },
+    {
+      "headline": "Houthi strike damages Riyadh's landmark Kingdom Tower",
+      "summary": "A Houthi missile hit the 99-storey Kingdom Tower in the Saudi capital early on Wednesday, damaging its glass facade and injuring 13 people, Saudi Civil Defense said. The Iran-backed group had warned people to leave the building beforehand, and the attack came days after it targeted another Riyadh tower.",
+      "why": "Attacks on Gulf states keep a risk premium on oil prices, which could slow the recent drop in what you pay for fuel.",
+      "source": {"name": "CBS News", "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "3.00%", "note": "Raised 0.25 on Wed 9 Dec · RBNZ says further increases likely"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · RBNZ expects 4.3% for Dec quarter, due 27 Jan"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · 11-year high"},
+      {"label": "Petrol 91", "value": "$2.89/L", "note": "Gaspy national average, 10 Dec · down 41c (12.5%) over 28 days"}
+    ],
+    "stories": [
+      {
+        "headline": "Petrol keeps sliding, with 91 now under $2.90 a litre",
+        "summary": "Gaspy's national average for 91 was about $2.89 a litre late on Thursday, down 41 cents or 12.5% over 28 days, and diesel has fallen 34 cents to about $2.66. The cheapest 91 in the country is around $2.47 at several Wellington stations.",
+        "why": "Cheaper fuel directly cuts the running cost of driving between jobs, so it's a good time to fill up and to check Gaspy before each fill.",
+        "source": {"name": "Gaspy", "url": "https://www.gaspy.nz/stats.html"}
+      },
+      {
+        "headline": "Cotality warns housing could stay weak through 2027",
+        "summary": "Property data firm Cotality says about 85,900 homes sold this year, well short of the 100,000 expected, and national values fell 2.7% in the year to November, leaving them 19% below the 2022 peak. It says a meaningful recovery in 2027 looks increasingly unlikely, with high listings, rate uncertainty and cautious households holding the market back.",
+        "why": "A slow housing market means fewer pre-sale cleans, but homeowners staying put often spend on maintenance like gutters and windows instead.",
+        "source": {"name": "interest.co.nz", "url": "https://www.interest.co.nz/property/141436/cotality-says-housing-market-could-be-heading-another-year-weakness"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Instagram stops recommending unlabelled realistic AI images",
+      "summary": "Instagram said on 2 December that realistic AI-generated images posted without a disclosure label won't be recommended to new people, and repeat offenders can lose recommendations across their whole profile. Cartoons, clearly stylised art and minor AI edits are exempt, and a separate 'Captured with a camera' label is available for genuine photos.",
+      "why": "Real before-and-after job photos from Coastal Clear are safe and may even earn the camera label, while AI-made 'sparkling window' images could quietly cut your reach.",
+      "source": {"name": "b2the7", "url": "https://www.b2the7.com/news-blog/marketing-trends-december-7-2026-ai-clicks-core-update"}
+    },
+    {
+      "headline": "Google sets a minimum daily budget for Demand Gen ads",
+      "summary": "Google has added a US$5 minimum daily budget for Demand Gen campaigns, so new campaigns below that can't be published and existing ones can't be cut below it. Minimums in other currencies haven't been announced yet.",
+      "why": "If you were planning cheap YouTube or Discover tests for the business, budget at least about NZ$9 a day, or stick with Search ads, which aren't affected.",
+      "source": {"name": "Ignite Visibility", "url": "https://ignitevisibility.com/digital-marketing-news/"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today and Saturday are wet (about 10mm each), so hold off on ladder work. Sunday, Monday and Tuesday look dry and are the best days for windows and gutters, with Tuesday the warmest at 24°C; light rain returns Wednesday. Forecast from Yr; rain chances are estimated from forecast rainfall, so treat as rough.",
+    "days": [
+      {"day": "Fri", "high": 25, "low": 18, "rain": 80},
+      {"day": "Sat", "high": 22, "low": 15, "rain": 75},
+      {"day": "Sun", "high": 20, "low": 13, "rain": 10},
+      {"day": "Mon", "high": 21, "low": 13, "rain": 5},
+      {"day": "Tue", "high": 24, "low": 13, "rain": 10},
+      {"day": "Wed", "high": 22, "low": 18, "rain": 45}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$132.82", "direction": "up", "note": "Wednesday 9 Dec close, up 2.28% to end a five-day slide; delayed 10-Q filed after the bell"},
+    {"name": "Mainfreight", "value": "$71.50", "direction": "down", "note": "Thursday 10 Dec close, down 1.7% as shares went ex-dividend (85c payable 18 Dec)"},
+    {"name": "NZD/USD", "value": "54.28c", "direction": "flat", "note": "Thursday 10 Dec, 5pm Auckland; steady after the Fed's hawkish hike"},
+    {"name": "Petrol 91", "value": "$2.89/L", "direction": "down", "note": "Gaspy average $2.888, 10 Dec; down 41c over 28 days"}
+  ],
+  "term": {
+    "term": "Ex-dividend date",
+    "definition": "The cut-off day for a company's next dividend. If you buy the shares on or after this date, the upcoming dividend goes to the seller, not you, so the share price usually drops by roughly the dividend amount when it opens that day.",
+    "example": "Mainfreight went ex-dividend on Thursday for its 85c interim payment, and its shares fell $1.25 to $71.50, mostly reflecting the dividend being stripped out rather than bad news."
+  }
+}
