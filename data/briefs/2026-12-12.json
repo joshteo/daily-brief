@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-12",
+  "edition": "Saturday 12 December 2026",
+  "updated": "6:35am NZDT",
+  "summary": [
+    "Wall Street had its worst day since early November, with the Dow down 1,587 points (3.1%) and the S&P 500 down 2.9%, after sticky US inflation, the Fed's hawkish hike and AI-funding worries hit shares; the ASX 200 then fell 2.4%.",
+    "The NZX 50 held up better, slipping 0.5% to 14,046.77, but the kiwi dollar dropped to 53.49 US cents, a 17-year low, which keeps imported goods and fuel dearer.",
+    "Coalition talks have moved into the 'nitty-gritty', ACT says, though bottom trawling is emerging as a sticking point between NZ First and Opportunity; in Auckland, Saturday is wet, then Sunday to Tuesday look dry for outdoor work."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,046.77", "change_pct": -0.52, "note": "Friday 11 Dec close · down 73.8 points and 0.6% for the week; F&P Healthcare, ANZ and Auckland Airport weighed"},
+      {"name": "S&P 500", "value": "7,046.57", "change_pct": -2.91, "note": "Thursday 10 Dec US close · all 11 sectors fell; now 9.9% below its October record. Friday's session still trading"},
+      {"name": "Nasdaq", "value": "23,334.34", "change_pct": -3.03, "note": "Thursday 10 Dec US close · down 729.04 points as chip stocks led the slide"},
+      {"name": "Dow Jones", "value": "49,148.59", "change_pct": -3.13, "note": "Thursday 10 Dec US close · down 1,586.58 points, its worst day since 5 Nov, closing back below 50,000"},
+      {"name": "ASX 200", "value": "8,874.8", "change_pct": -2.44, "note": "Friday 11 Dec close · down 221.7 points, its worst day since March; down 3.1% for the week"},
+      {"name": "NZD/USD", "value": "0.5349", "change_pct": -1.46, "note": "Friday 11 Dec, 5pm Auckland · down from 54.28c to a 17-year low as investors fled risk"}
+    ],
+    "stories": [
+      {
+        "headline": "Wall Street's worst day in five weeks drags global markets lower",
+        "summary": "The Dow fell 3.1%, the S&P 500 2.9% and the Nasdaq 3% on Thursday after November inflation data showed prices still running too hot, a day after the Fed hiked and flagged more increases. Doubts about how AI data centres will be funded added to the selling, and the VIX fear gauge jumped above 26.",
+        "why": "Big US sell-offs flow straight into KiwiSaver growth funds and NZ shares, so expect your balance to look lighter this week; it's a normal part of investing, not a reason to panic-switch.",
+        "source": {"name": "Yahoo Finance (AP)", "url": "https://uk.finance.yahoo.com/news/major-us-stock-indexes-fared-214633896.html"}
+      },
+      {
+        "headline": "NZX 50 holds above 14,000 as Fletcher slides on development decision",
+        "summary": "The NZX 50 fell 73.8 points to 14,046.77 on Friday, a smaller drop than most of Asia, with ANZ down 3.4% and Fisher & Paykel Healthcare down 1.6%. Fletcher Building was the week's worst performer, down 8.5%, after deciding to keep its residential development arm because it couldn't find a buyer at its price.",
+        "why": "Fletcher's struggle to sell its housing arm is another sign of a weak building market, which affects new-build cleaning work and trade confidence in Auckland.",
+        "source": {"name": "The BottomLine", "url": "https://www.thebottomline.co.nz/nzx-50-dips-this-week-as-fletcher-sinks-on-development-plans/"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Coalition talks reach the 'nitty-gritty', with bottom trawling a possible hurdle",
+      "summary": "ACT leader David Seymour said negotiating teams have worked through hundreds of policies and can now get into detail, and warned that drawn-out talks would hurt the economy. NZ First's Shane Jones said phasing out bottom trawling, which Opportunity wants to begin, would cost well over a billion dollars; Opportunity declined to comment.",
+      "why": "How quickly a government forms affects business confidence and the kiwi dollar, both of which feed into what your customers are willing to spend.",
+      "source": {"name": "1News", "url": "https://www.1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle/"}
+    },
+    {
+      "headline": "High Court rules the government's emissions plan unlawful",
+      "summary": "Justice David Boldt found the 2026-30 emissions reduction plan did not give enough confidence that New Zealand would stay within its 305-million-tonne carbon budget, and directed Climate Change Minister Simon Watts to reconsider it. Watts said he is considering the judgment; commentators note climate policy is one of the bigger gaps between Opportunity and ACT and NZ First.",
+      "why": "Whatever replaces the plan could change fuel, vehicle and energy costs for small businesses, so it's worth watching as the new government's policy programme takes shape.",
+      "source": {"name": "RNZ", "url": "https://www.rnz.co.nz/news/politics/3116096/government-s-official-climate-change-plan-unlawful-high-court-finds"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Gadi Eisenkot replaces Netanyahu as Israel's prime minister",
+      "summary": "Israel's Knesset approved former military chief Gadi Eisenkot's government by 58 votes to 50 on Thursday, with 11 abstentions, ending Benjamin Netanyahu's term. US President Donald Trump called to congratulate him, while Netanyahu vowed to campaign daily to bring the new government down.",
+      "why": "A change of leadership in Israel could shift the Middle East conflicts that have kept oil, and NZ petrol prices, volatile all year.",
+      "source": {"name": "Just Security", "url": "https://www.justsecurity.org/178219/early-edition-december-11-2026/"}
+    },
+    {
+      "headline": "US House votes again to direct a withdrawal from the Iran conflict",
+      "summary": "The House of Representatives passed a war powers resolution 213 to 208 on Thursday, with four Republicans joining Democrats, directing the president to pull US forces from hostilities with Iran unless Congress authorises them. It is the fourth such measure the House has passed this year; the White House opposed it and says it lacks the force of law.",
+      "why": "The Iran conflict is a key driver of oil prices, so any move toward de-escalation could help keep the recent fall in pump prices going.",
+      "source": {"name": "The Defense Post", "url": "https://thedefensepost.com/2026/12/11/us-vote-withdrawal-forces-iran/"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "3.00%", "note": "Raised 0.25 on Wed 9 Dec · RBNZ track points to two more hikes"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · Dec quarter due 27 Jan"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · highest since 2013"},
+      {"label": "Petrol 91", "value": "$2.89/L", "note": "Gaspy national average, 10 Dec (latest) · down 41c (12.5%) over 28 days"}
+    ],
+    "stories": [
+      {
+        "headline": "Factories keep growing, helped by cheaper fuel",
+        "summary": "The BNZ-BusinessNZ manufacturing index eased to 54.1 in November from 54.7, still well above the 50 line that separates growth from contraction, with new orders strong at 55.9 and employment rising for a fourth month. Respondents said lower fuel prices lifted sentiment, while the unresolved election weighed on the more pessimistic ones.",
+        "why": "Steady factory orders and hiring suggest the economy is holding up, which supports demand from the businesses and households you clean for.",
+        "source": {"name": "FX Broker Trust", "url": "https://www.fxbrokertrust.com/insights/new-zealand-manufacturing-pmi-eases-to-541-as-orders-jobs-rise"}
+      },
+      {
+        "headline": "Kiwis are trimming insurance to cope with living costs",
+        "summary": "Consumer NZ's survey of over 4,000 people found 53% took at least one step to cut premiums, such as raising excesses, lowering sums insured or dropping policies. In the past year 11% of health insurance holders and 10% of life insurance holders cancelled or didn't renew cover.",
+        "why": "It's a reminder to check your own business and vehicle cover is right-sized rather than cut blindly, and that customers are squeezing every household cost.",
+        "source": {"name": "interest.co.nz", "url": "https://www.interest.co.nz/insurance/141486/new-zealanders-are-redesigning-their-insurance-cover-work-their-budgets-consumer"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google fixes months-long bug that hid calls from Google Ads reports",
+      "summary": "Google Ads has fixed a global bug, running for several months, that stopped calls made through Google forwarding numbers from showing up in call reporting. Those missing calls also weren't counted as conversions or used by Google's bidding and ad ranking.",
+      "why": "If you run call ads for Coastal Clear, your past results probably undercounted phone leads, so don't judge or cut campaigns on that data; re-check call conversions from now on.",
+      "source": {"name": "Search Engine Roundtable", "url": "https://seroundtable.com/recap-12-10-2026-42732.html"}
+    },
+    {
+      "headline": "Meta now auto-adds website discounts to ads, and wants accounts verified",
+      "summary": "Meta can scan your website for promo codes and highlight them in ads automatically, and its help page now says promotions can't be switched off ad by ad; the fix is unticking 'Detected offers' in Commerce Manager. Unverified ad accounts are also being warned their performance will be limited, with verification advised before 31 December.",
+      "why": "If your site has an old or one-off discount code, Meta could put it in front of every new customer, so check your settings and verify the account before running summer ads.",
+      "source": {"name": "AdMake AI", "url": "https://admakeai.com/blog/meta-ads-updates-december-2026"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Saturday is showery (about 10mm), so skip ladder work today. Sunday, Monday and Tuesday look dry and are the best window for windows and gutters, with Tuesday warmest at 24°C; light rain returns Wednesday and Thursday. Forecast from Yr; rain chances are estimated from forecast rainfall, so treat as rough.",
+    "days": [
+      {"day": "Sat", "high": 22, "low": 15, "rain": 75},
+      {"day": "Sun", "high": 20, "low": 13, "rain": 10},
+      {"day": "Mon", "high": 21, "low": 13, "rain": 5},
+      {"day": "Tue", "high": 24, "low": 13, "rain": 10},
+      {"day": "Wed", "high": 22, "low": 18, "rain": 45},
+      {"day": "Thu", "high": 23, "low": 17, "rain": 50}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$125.57", "direction": "down", "note": "Thursday 10 Dec close, down 5.46% and just 4c above its 2026 low after its late 10-Q flagged possible fines"},
+    {"name": "Mainfreight", "value": "$71.50", "direction": "down", "note": "Thursday 10 Dec close (Friday's close not yet confirmed); went ex-dividend, 85c payable 18 Dec"},
+    {"name": "NZD/USD", "value": "53.49c", "direction": "down", "note": "Friday 11 Dec, 5pm Auckland; down from 54.28c to a 17-year low"},
+    {"name": "Petrol 91", "value": "$2.89/L", "direction": "down", "note": "Gaspy average $2.888, 10 Dec (latest update); down 41c over 28 days"}
+  ],
+  "term": {
+    "term": "Defensive stocks",
+    "definition": "Shares in companies whose earnings stay fairly steady whatever the economy does, such as power, healthcare, infrastructure and essential services. Because people keep paying for these things in bad times, the shares tend to fall less in a sell-off, though they also usually rise less in booms.",
+    "example": "When Wall Street dropped about 3% and the ASX 2.4%, the NZX 50, which is full of power companies, ports and healthcare firms, fell only 0.5%, which is why commentators called it the more defensive market."
+  }
+}
