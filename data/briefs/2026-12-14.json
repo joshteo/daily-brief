@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-14",
+  "edition": "Monday 14 December 2026",
+  "updated": "6:20am NZDT",
+  "summary": [
+    "Iran's Revolutionary Guards say five tankers hit naval mines and caught fire in the Strait of Hormuz on Sunday despite US escorts; nobody has independently confirmed it, and oil markets reopen after Brent fell 6% to US$84.77 on Friday.",
+    "Coalition talks ran through the weekend, with Opportunity's Qiulae Wong talking to Christopher Luxon and arranging a face-to-face meeting with David Seymour this week; Opportunity reported no leader-level talks with NZ First.",
+    "Big week for the economy: September-quarter GDP lands Thursday (about 0.5% growth expected) and 91 petrol has slipped to $2.94 a litre; in Auckland, today and Tuesday are the dry days for outdoor work before rain on Wednesday."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,046.77", "change_pct": -0.52, "note": "Friday 11 Dec close (latest; NZ market reopens this morning) · down 0.6% for the week, holding above 14,000"},
+      {"name": "S&P 500", "value": "7,066.17", "change_pct": 0.28, "note": "Friday 11 Dec US close (latest) · down 3.16% for the week"},
+      {"name": "Nasdaq", "value": "23,587.96", "change_pct": 1.09, "note": "Friday 11 Dec US close (latest) · chip stocks rebounded; down 2.48% for the week"},
+      {"name": "Dow Jones", "value": "48,993.88", "change_pct": -0.31, "note": "Friday 11 Dec US close (latest) · energy shares weighed; down 3.48% for the week"},
+      {"name": "ASX 200", "value": "8,874.8", "change_pct": -2.44, "note": "Friday 11 Dec close (latest) · worst day since March, down 3.13% for the week"},
+      {"name": "NZD/USD", "value": "0.5385", "change_pct": 0.52, "note": "End of Friday 11 Dec offshore trading (weekend close) · still near 17-year lows"}
+    ],
+    "stories": [
+      {
+        "headline": "Oil traders face a test as Iran claims tanker mine strikes",
+        "summary": "Brent crude fell 6% on Friday to US$84.77 a barrel, its lowest since August, on hopes the Iran conflict was easing, but that close came before Iran said several tankers struck mines in the Strait of Hormuz over the weekend. US Central Command had said on Thursday the strait's main shipping lanes were clear of mines, and none of the Iranian claims had been independently confirmed.",
+        "why": "Oil is the biggest driver of what you pay to fuel the work van, so a jump when markets reopen could stall the recent fall in pump prices.",
+        "source": {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"}
+      },
+      {
+        "headline": "NZ shares held up better than Australia in Friday's sell-off",
+        "summary": "The NZX 50 slipped 0.5% to 14,046.77 on Friday, with Fisher & Paykel Healthcare and Auckland Airport the biggest drags, ending the week down 0.6%. Across the Tasman the ASX 200 fell 2.44%, its worst day since March, as banks and miners followed Wall Street's AI-driven rout.",
+        "why": "It's a live example of why the more defensive NZ market can cushion a KiwiSaver balance when global tech stocks swing, something worth knowing for your finance papers.",
+        "source": {"name": "NBR", "url": "https://www.nbr.co.nz/market-close/nzx-50-dips-this-week-as-fletcher-sinks-on-development-plans/"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Opportunity talks to Luxon and Seymour over the weekend",
+      "summary": "Opportunity leader Qiulae Wong spoke with National's Christopher Luxon to recap last week's progress and plan this week, and agreed to meet ACT's David Seymour in person later this week after he phoned her. Opportunity said there were no other leader-to-leader conversations over the weekend, and its MPs hold a caucus meeting on Tuesday.",
+      "why": "The sooner a government forms, the sooner businesses and households get clarity on tax, spending and regulation settings for 2027.",
+      "source": {"name": "1News", "url": "https://www.1news.co.nz/2026/12/13/opportunity-in-weekend-talks-with-luxon-and-seymour/"}
+    },
+    {
+      "headline": "Bottom trawling emerges as a sticking point in coalition talks",
+      "summary": "Negotiations between the four parties have moved into detailed policy, with NZ First's position on bottom trawling reported as a hurdle; NZ First's Shane Jones says a ban would cause 'billions and billions of dollars of damage'. ACT's David Seymour has said he wants a government formed quickly, arguing a stable government matters for confidence in the Kiwi dollar.",
+      "why": "A weak dollar makes imported fuel and equipment dearer, so how fast talks wrap up can feed into your business costs.",
+      "source": {"name": "1News", "url": "https://1news.co.nz/2026/12/11/coalition-talks-into-nitty-gritty-bottom-trawling-looms-as-hurdle"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Iran says five tankers hit mines in the Strait of Hormuz",
+      "summary": "Iran's Revolutionary Guards navy said five tankers struck naval mines and caught fire in the strait on Sunday, despite US military aircraft escorting some vessels; the statements named no ships, flags or crews. The claims had not been independently confirmed, and the UK's maritime incident monitor showed no new alert on Sunday morning.",
+      "why": "Around a fifth of the world's oil normally passes through this strait, so any real disruption feeds quickly into NZ fuel prices and inflation.",
+      "source": {"name": "gCaptain (Reuters)", "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"}
+    },
+    {
+      "headline": "G20 leaders gather at Trump's Doral resort in Miami",
+      "summary": "The two-day G20 leaders' summit opens today (Monday, US time) at Trump National Doral, with a pared-back agenda on deregulation, energy and artificial intelligence. China's Xi Jinping is attending, Russia's Vladimir Putin declined to attend in person, South Africa is barred and Ukraine was not invited.",
+      "why": "Trade deals and US-China talks at the summit can move tariffs and currencies, which shape what NZ exporters earn and what imports cost.",
+      "source": {"name": "Clash Report", "url": "https://clashreport.com/world/articles/g20-summit-2026-doral-guest-list-e4tvz0p3v8s"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "3.00%", "note": "Raised 0.25 on Wed 9 Dec · RBNZ track points to two more hikes"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · Dec quarter due 27 Jan"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · highest since 2013"},
+      {"label": "Petrol 91", "value": "$2.94/L", "note": "Gaspy national average, 14 Dec · down 28.4c (8.8%) over 28 days"}
+    ],
+    "stories": [
+      {
+        "headline": "GDP figures on Thursday expected to show a slow recovery",
+        "summary": "Stats NZ releases September-quarter GDP at 10:45am Thursday, with ANZ expecting 0.5% growth and a broadening recovery, though annual revisions could change the recent picture. ASB expects a modest pick-up in consumer spending but has trimmed its December-quarter forecast to 0.4%.",
+        "why": "A stronger result could speed up the next OCR hikes, which would raise borrowing costs and could make customers more careful with spending on jobs like window cleaning.",
+        "source": {"name": "ANZ Research", "url": "https://www.anz.co.nz/content/dam/anzconz/documents/economics-and-market-research/2026/ANZ-GDP-Preview-2026Q3.pdf"}
+      },
+      {
+        "headline": "Cheaper oil could bring petrol relief for Christmas trips",
+        "summary": "RNZ reports 91 petrol could fall towards $2.50 a litre from recent highs after oil dropped more than 6% on Friday to its lowest in about four months. Gaspy's national average was $2.94 early this morning, down about 28c over four weeks, though the weekend's Hormuz claims are a fresh risk.",
+        "why": "Every 10c off a litre adds up across a week of driving between jobs, but don't bank on it until oil settles after the weekend news.",
+        "source": {"name": "RNZ", "url": "https://www.rnz.co.nz/news/business/3180551/falling-oil-prices-signal-relief-for-christmas-holiday-roadie"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Meta now auto-adds promo codes to ads, with no per-ad off switch",
+      "summary": "Meta's 'Detected offers' feature scans advertisers' websites for discount codes and can attach whichever it predicts will win a sale, including welcome or expired codes, and its help page now says promotions can't be turned off for a single ad. It can be switched off account-wide in Commerce Manager under Settings, then Offer merchandising.",
+      "why": "If Coastal Clear runs Facebook or Instagram ads and has any discount code on its site, check this setting so Meta doesn't hand discounts to customers who'd pay full price.",
+      "source": {"name": "AdMakeAI", "url": "https://admakeai.com/blog/meta-ads-updates-december-2026"}
+    },
+    {
+      "headline": "Bain: holiday shoppers are checking every price, often with AI",
+      "summary": "Bain says 61% of US shoppers rank the lowest price as their top holiday priority and about one in five use AI tools to track prices or find discounts. It advises sharp everyday prices on key items and clear, all-in pricing that AI shopping agents can read, rather than blanket discounts.",
+      "why": "Listing clear 'from' prices for windows and gutters on your website makes it easier for both customers and AI search tools to see your value.",
+      "source": {"name": "Bain & Company", "url": "https://www.bain.com/insights/value-seekers-shopping-trends-holiday-2026-infographic/"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today (Monday) and Tuesday look dry and are the best days for windows and gutters. Wednesday brings showers turning to rain, Thursday may be a usable fine window (MetService), and Friday looks wet with more showers Saturday. Forecast from MetService, Yr and Open-Meteo; rain chances are partly estimated from forecast rainfall, so treat as rough.",
+    "days": [
+      {"day": "Mon", "high": 22, "low": 14, "rain": 5},
+      {"day": "Tue", "high": 24, "low": 14, "rain": 20},
+      {"day": "Wed", "high": 24, "low": 17, "rain": 95},
+      {"day": "Thu", "high": 23, "low": 16, "rain": 40},
+      {"day": "Fri", "high": 22, "low": 17, "rain": 75},
+      {"day": "Sat", "high": 23, "low": 17, "rain": 50}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$127.53", "direction": "up", "note": "Friday 11 Dec close, up 1.6% after a fresh 2026 intraday low; US trading resumes tonight NZ time"},
+    {"name": "Mainfreight", "value": "$71.50", "direction": "flat", "note": "Last confirmed close Thursday 10 Dec (Friday's close not confirmed); 85c dividend payable 18 Dec"},
+    {"name": "NZD/USD", "value": "53.85c", "direction": "up", "note": "End of Friday offshore trading, up 0.5% but still near a 17-year low"},
+    {"name": "Petrol 91", "value": "$2.94/L", "direction": "down", "note": "Gaspy average, 14 Dec, a cent lower than Saturday and down 28.4c over 28 days"}
+  ],
+  "term": {
+    "term": "Risk premium",
+    "definition": "The extra price investors or traders build in to compensate for something that might go wrong. When a danger looks likelier, the premium grows and prices rise even before anything actually happens; when it fades, the premium shrinks.",
+    "example": "Oil fell 6% on Friday as traders shrank the Iran-war risk premium, but Iran's weekend claims of tankers hitting mines in Hormuz could push that premium, and petrol prices, back up."
+  }
+}
