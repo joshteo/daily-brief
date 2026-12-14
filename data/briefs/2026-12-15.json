@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-15",
+  "edition": "Tuesday 15 December 2026",
+  "updated": "6:30am NZDT",
+  "summary": [
+    "A tanker leaving the Strait of Hormuz was hit by an unknown projectile and caught fire off Oman on Monday, the first independent report of an attack after Iran claimed eight tankers struck mines; the US military calls the mine claims false, and Brent bounced about 1% to around US$85.",
+    "NZ shares jumped 0.9% to 14,169.75 on a revised $3.30-a-share takeover proposal for Tourism Holdings, while coalition talks enter a crunch week with Luxon negotiating separate deals with ACT, NZ First and Opportunity.",
+    "Kiwis cut card spending 3.3% on a year earlier in November and services growth slowed; in Auckland, today is the last dry day for outdoor work before showers on Wednesday and a wet Friday."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,169.75", "change_pct": 0.88, "note": "Monday 14 Dec close · lifted by a Tourism Holdings takeover bid and property stocks"},
+      {"name": "S&P 500", "value": "7,066.17", "change_pct": 0.28, "note": "Friday 11 Dec US close (latest; Monday's session still trading) · futures pointed modestly higher"},
+      {"name": "Nasdaq", "value": "23,587.96", "change_pct": 1.09, "note": "Friday 11 Dec US close (latest) · Oracle earnings due after Monday's close"},
+      {"name": "Dow Jones", "value": "48,993.88", "change_pct": -0.31, "note": "Friday 11 Dec US close (latest) · down 3.48% last week"},
+      {"name": "ASX 200", "value": "8,865.7", "change_pct": -0.10, "note": "Monday 14 Dec close · energy fell 2.7% and Woolworths dropped 4.7% after a cyber attack"},
+      {"name": "NZD/USD", "value": "0.5368", "change_pct": -0.24, "note": "Monday 14 Dec (Trading Economics) · hovering near 17-year lows"}
+    ],
+    "stories": [
+      {
+        "headline": "Takeover bid for campervan firm THL lifts the NZ sharemarket",
+        "summary": "The NZX 50 rose 0.88% to 14,169.75 on Monday after Tourism Holdings received a revised takeover proposal from Portugal's Indie Campers at $3.30 a share, with the board granting it exclusivity until just before Christmas. A rebound in property stocks also helped the local market start the week strongly.",
+        "why": "Takeovers usually come at a premium to the share price, a live case study for your finance papers on how buyers value a company and why shareholders can win from a bid.",
+        "source": {"name": "NZ Herald (via Khanlist)", "url": "https://khanlist.com/story/tourism-holdings-takeover-offer-and-property-stocks-lift-nz-4a963345"}
+      },
+      {
+        "headline": "Wall Street looks to Oracle after its worst December start since 2018",
+        "summary": "US stocks traded slightly higher on Monday as investors waited for Oracle's quarterly results after the close, seen as a test of whether heavy spending on AI infrastructure is paying off. Last week the Dow fell 3.5%, the S&P 500 more than 3% and the Nasdaq 2.5% as the Federal Reserve signalled it could keep raising rates.",
+        "why": "If AI-linked shares slide again, global funds, including KiwiSaver growth funds that hold big US tech names, take the hit.",
+        "source": {"name": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/12/14/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-8/"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Luxon confirms National is negotiating separate deals with each party",
+      "summary": "National leader Christopher Luxon says he is negotiating individual agreements with ACT, NZ First and Opportunity, even though ACT's David Seymour had hoped for a single four-party deal. Luxon is in Wellington this week for meetings and described the week ahead as important and hard, and the four leaders have yet to meet together.",
+      "why": "The shape of the deal decides which tax, spending and business policies make it into the next government's programme for 2027.",
+      "source": {"name": "Farmers Weekly (RNZ)", "url": "https://farmersweekly.co.nz/politics/national-pursues-separate-deals-in-coalition-talks"}
+    },
+    {
+      "headline": "Seymour and Wong to meet in person as talks enter a crunch week",
+      "summary": "ACT's David Seymour and Opportunity's Qiulae Wong plan to meet face to face this week for the first time since the official results, after speaking by phone over the weekend. Opportunity has still not sat down with NZ First leader Winston Peters, and its MPs hold a caucus meeting today.",
+      "why": "A government is needed before business and consumer confidence can settle, which matters for how freely customers spend over summer.",
+      "source": {"name": "Stuff", "url": "https://www.stuff.co.nz/politics/361070565/qiulae-wong-david-seymour-meet-coalition-talks-head-toward-christmas"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Tanker hit by projectile off Oman as Iran claims more mine strikes",
+      "summary": "The UK's maritime security agency said a tanker leaving the Strait of Hormuz was struck by an unknown projectile about 11 nautical miles northeast of Limah, Oman, on Monday, starting a fire but causing no casualties. Iran claimed three more tankers hit mines, taking its two-day tally to eight, while US Central Command said its mine claims were false and the shipping lanes are clear.",
+      "why": "This is the first independent report of an attack in days, and any sustained disruption would push oil and NZ pump prices back up.",
+      "source": {"name": "investingLive", "url": "https://investinglive.com/commodities/ukmto-says-tanker-struck-by-projectile-and-set-alight-off-oman-as-it-left-strait-of-hormuz/"}
+    },
+    {
+      "headline": "G20 opens in Miami with a US–Vietnam trade deal and a Trump–Xi dinner",
+      "summary": "President Trump was expected to sign a trade agreement with Vietnam on Monday at the G20 summit at his Doral resort, and will host China's Xi Jinping for dinner on Tuesday (US time). The White House says it expects no major announcements from the dinner, which it calls a stocktake of the US–China trade truce that expires on 10 January.",
+      "why": "Whether the US–China truce is extended affects global trade, the Kiwi dollar and what NZ pays for imported goods and equipment.",
+      "source": {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "3.00%", "note": "Raised 0.25 on Wed 9 Dec · RBNZ track points to 3.5% in 2027"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · RBNZ expects 4.3% for Dec quarter (due 27 Jan)"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · highest since 2013"},
+      {"label": "Petrol 91", "value": "$2.94/L", "note": "Gaspy national average, 14 Dec · down 28.4c (8.8%) over 28 days"}
+    ],
+    "stories": [
+      {
+        "headline": "Card spending falls 3.3% as services growth slows",
+        "summary": "Electronic card retail spending in November was 3.3% lower than a year earlier and down 0.5% on October, Stats NZ data showed. The BNZ–BusinessNZ services index eased to 51.0 from 51.6, still growing but below its long-run average, with firms citing living costs, fuel prices and post-election uncertainty.",
+        "why": "Households pulling back on spending can mean more price-shopping on services like window and gutter cleaning, so clear value and reliability matter in your quotes.",
+        "source": {"name": "investingLive", "url": "https://investinglive.com/news/nz-card-spending-drops-3-3-y-y-in-november-as-services-sector-stays-stuck-in-low-gear/"}
+      },
+      {
+        "headline": "Westpac tips the OCR to reach 4% next year",
+        "summary": "Westpac economists say last week's RBNZ statement was moderately hawkish, with the Bank's forecasts pointing to two more hikes to 3.5% in 2027. Westpac expects the OCR to rise further, to 4%, with the increases coming sooner than the RBNZ is signalling; Thursday's GDP figures are the next big clue.",
+        "why": "Higher rates lift the cost of any business loan or vehicle finance, and make savings accounts pay more.",
+        "source": {"name": "Westpac IQ", "url": "https://www.westpaciq.com.au/economics/2026/12/weekly-economic-commentary-14-dec-2026"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google is folding Local Services Ads into Google Ads",
+      "summary": "Google is moving Local Services Ads into Google Ads as a pay-per-lead Performance Max campaign type, with weekly budgets becoming daily and manual cost-per-lead bidding removed; international accounts are slated for 2027, and advertisers get 14 days' email notice. Name, address and hours will sync from the Google Business Profile, and big profile edits can trigger a verification review that pauses ads for 24 to 48 hours.",
+      "why": "Local service ads are built for trades like window cleaning, so keeping Coastal Clear's Business Profile accurate now saves headaches when the change reaches NZ.",
+      "source": {"name": "JXT Group", "url": "https://www.jxtgroup.com/local-services-ads-are-transitioning-into-google-ads-is-your-business-prepared-3/"}
+    },
+    {
+      "headline": "McDonald's 'Home Alone' ad tops Australia's Christmas ad rankings",
+      "summary": "Ad-testing firm Cubery rated McDonald's 'Home Alone' spot the strongest Australian Christmas ad for long-term brand building, ahead of Kmart and Coles. Cubery says the winners used their distinctive brand assets to own the season, rather than letting festive emotion drown out who the ad was for.",
+      "why": "Even on a small budget, using the same colours, logo and van branding in every post helps people remember it was Coastal Clear they saw.",
+      "source": {"name": "Campaign Brief", "url": "https://campaignbrief.com/mcdonalds-tops-cuberys-2026-christmas-ad-rankings-ahead-of-kmart-coles-woolies-aldi"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today (Tuesday) is warm and mostly dry, the best day this week for windows and gutters. Wednesday brings showers and light rain, Thursday may have a usable drier gap with only light drizzle forecast, Friday looks wettest with possible thunderstorms, and showers linger into the weekend. Forecast from Yr, Open-Meteo, MetService and others; rain chances are partly estimated from forecast rainfall, so treat as rough.",
+    "days": [
+      {"day": "Tue", "high": 25, "low": 14, "rain": 15},
+      {"day": "Wed", "high": 24, "low": 19, "rain": 80},
+      {"day": "Thu", "high": 23, "low": 17, "rain": 40},
+      {"day": "Fri", "high": 23, "low": 15, "rain": 75},
+      {"day": "Sat", "high": 22, "low": 17, "rain": 55},
+      {"day": "Sun", "high": 20, "low": 16, "rain": 50}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$127.53", "direction": "flat", "note": "Friday 11 Dec close; trading little changed around US$127 in Monday's US session"},
+    {"name": "Mainfreight", "value": "$69.86", "direction": "down", "note": "Late Monday 14 Dec trade, down 1.1%; 85c dividend payable 18 Dec"},
+    {"name": "NZD/USD", "value": "53.68c", "direction": "down", "note": "Monday 14 Dec, down 0.2% and still near a 17-year low"},
+    {"name": "Petrol 91", "value": "$2.94/L", "direction": "down", "note": "Gaspy average, 14 Dec, down 28.4c over 28 days; oil's Monday bounce is a risk"}
+  ],
+  "term": {
+    "term": "Scheme of arrangement",
+    "definition": "A way to buy a whole listed company where the target's board backs the deal, shareholders vote on it, and a court approves it. If enough shareholders vote yes, every share is bought, so the buyer gets 100% ownership in one step.",
+    "example": "Indie Campers' $3.30-a-share proposal for Tourism Holdings is planned as a scheme of arrangement, with talks on a backup takeover offer in case the scheme vote fails."
+  }
+}
