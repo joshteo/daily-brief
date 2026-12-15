@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-16",
+  "edition": "Wednesday 16 December 2026",
+  "updated": "6:45am NZDT",
+  "summary": [
+    "Wall Street dropped more than 1% on Monday as AI worries hit chipmakers and banks, with Nvidia sliding 3.1% to an 18-month low; Oracle then beat forecasts after the bell and US stocks were trading mixed on Tuesday.",
+    "The NZX 50 shrugged off Asia's weakness to gain 0.4% to 14,228.08, while coalition talks grind on with a pre-Christmas deal looking harder as Opportunity has still not met NZ First.",
+    "Petrol has fallen to about $2.93 a litre, down 32c in four weeks, and Thursday's GDP figures are expected to show 0.4% to 0.5% growth; in Auckland, today is wet but Thursday looks like the best day for outdoor work."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,228.08", "change_pct": 0.41, "note": "Tuesday 15 Dec close · rose despite most Asian markets falling; SkyCity completed its Grand Hotel sale"},
+      {"name": "S&P 500", "value": "6,984.58", "change_pct": -1.15, "note": "Monday 14 Dec US close (latest; Tuesday's session still trading) · first close below 7,000 since 20 Nov"},
+      {"name": "Nasdaq", "value": "23,308.75", "change_pct": -1.18, "note": "Monday 14 Dec US close (latest) · chip stocks fell about 3%"},
+      {"name": "Dow Jones", "value": "48,499.55", "change_pct": -1.01, "note": "Monday 14 Dec US close (latest) · fourth straight losing session"},
+      {"name": "ASX 200", "value": "8,838.3", "change_pct": -0.31, "note": "Tuesday 15 Dec close · banks fell 2%; Macquarie Technology jumped 40% on a data-centre lease"},
+      {"name": "NZD/USD", "value": "0.5351", "change_pct": 0.08, "note": "Tuesday 15 Dec (Trading Economics) · still near 17-year lows, down 2.7% over the past month"}
+    ],
+    "stories": [
+      {
+        "headline": "AI jitters drag Wall Street below 7,000 before Oracle beats",
+        "summary": "The S&P 500 fell 1.15% to 6,984.58 on Monday as an early rally faded, with Nvidia, Meta and big banks leading the losses and a Fed official saying more rate hikes are needed. After the close Oracle reported revenue up 38% to US$22.1 billion, ahead of forecasts, and its shares rose in after-hours trade.",
+        "why": "The AI trade drives a big slice of global share returns, so swings in names like Nvidia and Oracle flow straight into KiwiSaver growth funds.",
+        "source": {"name": "Bell Recap", "url": "https://bellrecap.com/stock-market-today-december-14-2026"}
+      },
+      {
+        "headline": "NZ shares edge higher as SkyCity banks $221m Grand Hotel sale",
+        "summary": "The NZX 50 rose 0.41% to 14,228.08 on Tuesday even as most Asian markets slipped after Wall Street's sell-off. SkyCity completed the $221 million sale of The Grand Hotel to pay down debt, and new data showed the national median house price fell 3.4% on a year earlier to $775,000 in November.",
+        "why": "Selling assets to cut debt is a classic balance-sheet repair move worth knowing for your finance papers, and softer house prices affect how much homeowners feel like spending on their properties.",
+        "source": {"name": "MT Newswires (via Bytes Europe)", "url": "https://www.byteseu.com/2589268/"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Pre-Christmas coalition deal looks harder as talks drag",
+      "summary": "ACT's David Seymour has said draft agreements are needed by midweek and signed deals by Sunday if Parliament is to sit next week, but Stuff reports the first step does not look achievable. The Herald reports that portfolios such as finance, energy and immigration are still to be divided up, including whether Winston Peters keeps foreign affairs after Qiulae Wong ruled that out.",
+      "why": "Until a government forms, policies on tax, fuel and small-business rules for 2027 remain unsettled.",
+      "source": {"name": "Democracy Project news briefing", "url": "https://www.democracyproject.org.nz/p/news-briefing-15-december-2026"}
+    },
+    {
+      "headline": "Wong says parties working 'really hard' for a deal by Christmas",
+      "summary": "Opportunity leader Qiulae Wong returned to Wellington on Tuesday for week three of negotiations and said everyone was working hard to reach a coalition by Christmas, though her party has still not met NZ First. Separately, Labour leader Chris Hipkins said he was not convinced Labour lost the election, pointing to it winning the most party votes.",
+      "why": "How long talks take shapes business and consumer confidence over summer, your busiest season for bookings.",
+      "source": {"name": "Stuff", "url": "https://www.stuff.co.nz/politics/361070565/qiulae-wong-david-seymour-meet-coalition-talks-head-toward-christmas"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Trump hosts Xi for dinner as G20 wraps up with trade truce near expiry",
+      "summary": "US President Donald Trump was set to host China's Xi Jinping for trade talks and a private dinner on Tuesday (US time) as the G20 summit in Florida closed, their fourth meeting this year. White House aides played down hopes of a breakthrough, with the US-China trade truce due to expire on 10 January.",
+      "why": "An extension or breakdown of the truce would move global markets, the Kiwi dollar and the price of imported goods and equipment.",
+      "source": {"name": "Reuters (via US News)", "url": "https://www.usnews.com/news/world/articles/2026-12-15/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry"}
+    },
+    {
+      "headline": "Oil eases despite more Hormuz tanker attacks",
+      "summary": "Brent crude slipped about 1.4 dollars to around US$84 a barrel on Tuesday as worries about an oil surplus in 2027 outweighed fresh attacks on shipping. Iran's navy said five tankers caught fire after hitting mines in the Strait of Hormuz, and the UK's maritime agency logged three attack warnings.",
+      "why": "Oil is the biggest driver of NZ pump prices, so a calmer crude price helps keep your van running costs coming down.",
+      "source": {"name": "Engine", "url": "https://www.engine.online/news/brent-eases-as-2027-surplus-concerns-outweigh-tanker-attacks-8594"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "3.00%", "note": "Raised 0.25 on Wed 9 Dec · RBNZ forecasts signal another hike in early 2027"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · RBNZ expects about 4.4% for Dec quarter (due 27 Jan)"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · highest since 2013"},
+      {"label": "Petrol 91", "value": "$2.93/L", "note": "Gaspy national average, 15 Dec · down 32.1c (9.9%) over 28 days"}
+    ],
+    "stories": [
+      {
+        "headline": "Economists tip modest 0.4%-0.5% growth in Thursday's GDP figures",
+        "summary": "Bank economists expect September-quarter GDP, out Thursday, to show growth of 0.4% to 0.5%, while the Reserve Bank has pencilled in 0.6%. Tourism, food processing and services are seen as the drivers, with construction dragging, and ASB describes a two-speed economy heading for a slow recovery in 2027.",
+        "why": "A stronger-than-expected number could bring the next OCR hike forward, lifting borrowing costs for any business gear or vehicle finance.",
+        "source": {"name": "interest.co.nz", "url": "https://www.interest.co.nz/economy/141528/economists-expect-modest-04-05-rise-september-quarter-gdp-figures-ducks-line"}
+      },
+      {
+        "headline": "Petrol slides below $2.95 as the 28-day fall passes 30 cents",
+        "summary": "Gaspy's national average for 91 was $2.93 a litre on Tuesday afternoon, down 32.1 cents or nearly 10% over 28 days, with diesel at $2.68. The cheapest 91 in the country was about $2.65 at several Wellington-region stations.",
+        "why": "Every 10c off a litre trims the cost of driving between jobs, so it's a good week to check Gaspy before filling up the work vehicle.",
+        "source": {"name": "Gaspy", "url": "https://www.gaspy.nz/stats.html"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Meta's AI helper for small business advertisers reaches Australia",
+      "summary": "Meta launched Muse for Small Business in Australia on 10 December, an AI agent that reviews ad results, flags which creative to refresh and suggests where to move budget, asking for approval before it spends anything. Separately, a Meta outage on 13-14 December (US time) stopped advertisers editing or viewing ads for about three and a half hours, though ads kept running.",
+      "why": "Tools like this usually follow to NZ soon after Australia, and could help you run Facebook and Instagram ads for Coastal Clear without an agency.",
+      "source": {"name": "AdsUploader", "url": "https://adsuploader.com/blog/meta-ads-updates"}
+    },
+    {
+      "headline": "IKEA turns its old catalogue into a single 992-word AI prompt",
+      "summary": "IKEA's franchise in Saudi Arabia and Bahrain, with McCann, released a one-page 'Prompted Catalogue': customers put it on the floor, photograph the room and paste the prompt into an AI tool for furniture ideas sized to their space. The printed square doubles as a measuring reference so the AI can judge room dimensions.",
+      "why": "It shows how a simple, useful tool can be the ad itself, an idea you could borrow with something like a quick photo-quote for window jobs.",
+      "source": {"name": "WeRSM", "url": "https://wersm.com/ikea-catalog-returns-single-ai-prompt/"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today (Wednesday) is wet and windy, so plan indoor admin. Thursday looks mostly dry and is the best day this week for windows and gutters. Friday and Saturday should allow morning work before possible light afternoon showers, Sunday brings scattered showers, and Monday turns wetter with strong gusts. Forecast from Yr and Weather NZ; rain chances are estimated from forecast rainfall, so treat as rough.",
+    "days": [
+      {"day": "Wed", "high": 24, "low": 19, "rain": 85},
+      {"day": "Thu", "high": 23, "low": 16, "rain": 20},
+      {"day": "Fri", "high": 23, "low": 14, "rain": 45},
+      {"day": "Sat", "high": 24, "low": 16, "rain": 45},
+      {"day": "Sun", "high": 21, "low": 15, "rain": 45},
+      {"day": "Mon", "high": 20, "low": 15, "rain": 65}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$123.62", "direction": "down", "note": "Monday 14 Dec close, down 3.1% to an 18-month low; reports of paused China deliveries"},
+    {"name": "Mainfreight", "value": "$69.78", "direction": "down", "note": "Monday 14 Dec close, down 1.2% (Tuesday's close not confirmed); 85c dividend payable 18 Dec"},
+    {"name": "NZD/USD", "value": "53.51c", "direction": "flat", "note": "Tuesday 15 Dec, little changed and near a 17-year low"},
+    {"name": "Petrol 91", "value": "$2.93/L", "direction": "down", "note": "Gaspy average, 15 Dec, down 32.1c over 28 days as Brent eases"}
+  ],
+  "term": {
+    "term": "Market correction",
+    "definition": "A fall of 10% or more from a recent peak in a share index or stock. It's bigger than a normal wobble but smaller than a bear market, which is a fall of 20% or more.",
+    "example": "Monday's 1.15% drop left the S&P 500 about 10.7% below its October record, putting it back in correction territory."
+  }
+}
