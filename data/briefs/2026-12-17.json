@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-17",
+  "edition": "Thursday 17 December 2026",
+  "updated": "6:45am NZDT",
+  "summary": [
+    "Hot US producer-price data knocked Wall Street lower again on Tuesday: the Dow fell 1.6% and, with the Nasdaq, is now down for 2026, while Nvidia slid 3.6% to US$119.22, half its October record.",
+    "The NZX 50 slipped 0.2% as Westpac's warning of rising bad debts and recession talk in Australia hit dual-listed banks; across the Tasman the ASX 200 fell 1.3%.",
+    "Coalition talks still have Opportunity and NZ First not speaking, making a pre-Christmas deal uncertain; at home consumer confidence ticked up to 91.4, petrol is about $2.93, and today and Friday look dry for outdoor work in Auckland."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,201.70", "change_pct": -0.17, "note": "Wednesday 16 Dec close (NBR) · dual-listed Westpac fell 5.8% and ANZ 2.9%; Mainfreight down 1%"},
+      {"name": "S&P 500", "value": "6,893.46", "change_pct": -1.3, "note": "Tuesday 15 Dec US close (latest; Wednesday's session still trading) · lowest close since April"},
+      {"name": "Nasdaq", "value": "23,106", "change_pct": -0.87, "note": "Tuesday 15 Dec US close (latest) · now negative for 2026"},
+      {"name": "Dow Jones", "value": "47,713.51", "change_pct": -1.62, "note": "Tuesday 15 Dec US close (latest) · down 786 points, erasing its 2026 gain"},
+      {"name": "ASX 200", "value": "8,721.8", "change_pct": -1.32, "note": "Wednesday 16 Dec close · financials fell 2.96% after Westpac's bad-debt warning"},
+      {"name": "NZD/USD", "value": "0.5337", "change_pct": -0.52, "note": "Wednesday 16 Dec (Trading Economics) · fresh 12-month low, down about 2.9% over the past month"}
+    ],
+    "stories": [
+      {
+        "headline": "Hot wholesale inflation pushes the Dow and Nasdaq into the red for 2026",
+        "summary": "US core producer prices rose 0.4% in November, strengthening bets on another Federal Reserve rate hike in January and sending the Dow down 1.6% and the S&P 500 down 1.3% on Tuesday. Nvidia fell 3.6% to US$119.22 amid fresh reports about chief executive Jensen Huang, leaving it about 50% below its October high; US futures pointed to a tech-led rebound on Wednesday.",
+        "why": "When US rates rise and big tech falls, global share funds and KiwiSaver balances usually take a hit, and it's a live example of how inflation data moves markets for your finance papers.",
+        "source": {"name": "TalkMarkets", "url": "https://talkmarkets.com/article/market-pulse-wednesday-dec-16"}
+      },
+      {
+        "headline": "NZX 50 slips as Westpac warning drags Australasian banks lower",
+        "summary": "The NZX 50 fell 0.2% on Wednesday after Westpac told its AGM that bad debt charges will rise as mortgage stress builds, and AMP forecast a mild recession in Australia. Dual-listed Westpac dropped 5.8% to $39.35 and ANZ 2.9% to $44.15, while Mainfreight eased 1% to $71.10.",
+        "why": "Banks expecting more borrowers to struggle is a signal that household budgets are tight, which can make customers hold off on optional jobs like window and gutter cleaning.",
+        "source": {"name": "The Bottom Line", "url": "https://www.thebottomline.co.nz/nzx-50-slips-as-australian-recession-risks-weigh-on-banks/"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Opportunity still hasn't spoken to NZ First as Christmas deadline nears",
+      "summary": "Opportunity leader Qiulae Wong said her party has now talked to every party in the coalition talks except NZ First, and that a meeting would come in due course; she said Opportunity would like a deal by Christmas but can't rush it. ACT's David Seymour says signed deals are needed by the weekend for Parliament to sit before Christmas, and Parliament must legally sit by 14 January.",
+      "why": "Until a government forms, policies on tax, fuel and small-business rules for 2027 remain unsettled.",
+      "source": {"name": "1News", "url": "https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/"}
+    },
+    {
+      "headline": "Bottom trawling emerges as a key sticking point in talks",
+      "summary": "Opportunity has made phasing out bottom trawling a bottom line, while NZ First opposes any new fishing restrictions, and National is negotiating separate agreements with each of its three potential partners. Seymour has put the chance of a deal before Christmas at 55%, and Christopher Luxon has said that if there is no deal he will take a short break and return on 27 December.",
+      "why": "How long talks take shapes business and consumer confidence over summer, your busiest season for bookings.",
+      "source": {"name": "Democracy Project news briefing", "url": "https://www.democracyproject.org.nz/p/news-briefing-16-december-2026"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Russia and Ukraine carry out largest prisoner swap of the war",
+      "summary": "US envoys Steve Witkoff and Jared Kushner travelled to Belarus on Wednesday to witness the second day of the biggest prisoner-of-war exchange since Russia's full-scale invasion, calling it a breakthrough for US-led peace efforts. The swap was agreed at talks in Abu Dhabi in November, though the two sides remain far apart on ending the war.",
+      "why": "Progress toward peace could ease energy and shipping costs worldwide, which feeds into NZ fuel and import prices.",
+      "source": {"name": "Reuters (via US News)", "url": "https://www.usnews.com/news/world/articles/2026-12-16/us-envoys-arrive-in-belarus-for-second-day-of-major-prisoner-swap"}
+    },
+    {
+      "headline": "G20 ends in Miami as Canada, Mexico and Brazil form a new trade bloc",
+      "summary": "The G20 summit closed on Tuesday at Trump National Doral near Miami, with Canada, Mexico and Brazil announcing a bloc for closer trade and security cooperation after all three were hit by US tariffs. Leaders from Canada and Mexico left without new trade deals with the US, while Donald Trump said he and Xi Jinping would discuss guardrails for AI at their dinner.",
+      "why": "Shifting trade alliances change who buys from whom, a big theme for an export-dependent country like NZ and a handy case study for your business degree.",
+      "source": {"name": "Havana Times", "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-16-2026/"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "3.00%", "note": "Raised 0.25 on Wed 9 Dec · RBNZ forecasts signal another hike in early 2027"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · Dec quarter figures due 27 Jan"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · highest in about 11 years"},
+      {"label": "Petrol 91", "value": "$2.93/L", "note": "Gaspy national average $2.925, 16 Dec · down 22.4c (7.1%) over 28 days"}
+    ],
+    "stories": [
+      {
+        "headline": "Consumer confidence edges up into Christmas, but spending stays flat",
+        "summary": "The Westpac McDermott Miller consumer confidence index rose 1.9 points to 91.4 in the December quarter, with households more upbeat about the economy but still worried about their own finances; younger and lower-income people became less confident. Paymark data showed core retail spending in the first two weeks of December was up just 0.5% on a year earlier, led by groceries, toys and department stores.",
+        "why": "A reading below 100 means pessimists still outnumber optimists, so pitch your summer offers around value and urgency rather than assuming people will splash out.",
+        "source": {"name": "Xinhua", "url": "https://english.news.cn/asiapacific/20261216/94544189bf534db3b5ee3653e693523f/c.html"}
+      },
+      {
+        "headline": "Petrol holds just under $2.93 a litre ahead of the holiday rush",
+        "summary": "Gaspy's national average for 91 was about $2.925 a litre late on Wednesday, down 22.4 cents or 7.1% over 28 days. The cheapest 91 in the country was about $2.66 at several Wellington-region stations, including Pak'nSave Hutt City and Petone.",
+        "why": "Lower fuel trims the cost of driving between jobs, and checking Gaspy before you fill the work vehicle can save a few dollars every tank.",
+        "source": {"name": "Gaspy", "url": "https://www.gaspy.nz/stats.html"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Global ad spend tipped to hit US$1.35 trillion this year, led by social",
+      "summary": "WARC Media's latest forecast has global advertising up 12.5% to US$1.35 trillion in 2026, a third straight year of double-digit growth, before slowing to 7.9% growth in 2027. Social media is expected to stay the fastest-growing channel next year, rising 15% to about US$464 billion.",
+      "why": "Big brands are pouring money into social feeds, so ad costs there will keep climbing; tight local targeting and strong before-and-after content help a small business stand out without big budgets.",
+      "source": {"name": "Advanced Television", "url": "https://www.advanced-television.com/2026/12/14/forecast-global-ad-spend-up-12-5-in-2026/"}
+    },
+    {
+      "headline": "Meta switching on 'automatic events' for existing Pixels",
+      "summary": "Advertisers began receiving notices on 14 December that Meta will use AI to detect actions such as purchases or sign-ups in existing Pixel data and add them as standard events after 30 days' notice. It can be turned off in Events Manager settings, and new events go live if not reviewed within seven days.",
+      "why": "If the Coastal Clear website runs a Meta Pixel, check your settings so auto-added events don't muddy which ads actually bring in quote requests.",
+      "source": {"name": "AdsUploader", "url": "https://adsuploader.com/blog/meta-ads-updates"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today (Thursday) and Friday look mostly dry with light winds, the best days this week for windows and gutters. Saturday turns showery, and Sunday to Tuesday bring light rain on and off, so aim for morning slots or indoor admin. Forecast from Yr; rain chances are estimated from forecast rainfall and other models show more rain Friday, so treat as rough.",
+    "days": [
+      {"day": "Thu", "high": 23, "low": 16, "rain": 10},
+      {"day": "Fri", "high": 23, "low": 13, "rain": 20},
+      {"day": "Sat", "high": 25, "low": 16, "rain": 65},
+      {"day": "Sun", "high": 21, "low": 15, "rain": 55},
+      {"day": "Mon", "high": 21, "low": 15, "rain": 60},
+      {"day": "Tue", "high": 21, "low": 16, "rain": 45}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$119.22", "direction": "down", "note": "Tuesday 15 Dec close, down 3.6%; about 50% below its October record amid Huang scrutiny"},
+    {"name": "Mainfreight", "value": "$71.10", "direction": "down", "note": "Wednesday 16 Dec close, down 1% after a gain on Tuesday; 85c dividend payable 18 Dec"},
+    {"name": "NZD/USD", "value": "53.37c", "direction": "down", "note": "Wednesday 16 Dec, down 0.5% to a 12-month low"},
+    {"name": "Petrol 91", "value": "$2.93/L", "direction": "down", "note": "Gaspy average $2.925, 16 Dec, down 22.4c over 28 days"}
+  ],
+  "term": {
+    "term": "Producer price index (PPI)",
+    "definition": "A measure of the prices businesses receive for the goods and services they sell, often called wholesale or factory-gate prices. Because higher costs for producers tend to be passed on to shoppers later, investors watch it as an early warning for consumer inflation.",
+    "example": "US core producer prices rose 0.4% in November, more than hoped, so traders raised their bets on a January Fed rate hike and the Dow fell 1.6%."
+  }
+}
