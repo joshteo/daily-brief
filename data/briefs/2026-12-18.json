@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-18",
+  "edition": "Friday 18 December 2026",
+  "updated": "6:40am NZDT",
+  "summary": [
+    "NZ's economy grew just 0.3% in the September quarter, below the 0.5% economists expected, and the June quarter was revised down to zero growth; the Kiwi dollar fell to about US53c, its lowest since March 2009.",
+    "Wall Street bounced on Wednesday as chip stocks rallied on hopes of more US chip exports to China: the S&P 500 rose 1.2%, the Nasdaq 1.5% and Nvidia 3.4%, with the rally carrying into Thursday's session.",
+    "Opportunity's Qiulae Wong says a coalition deal is possible without meeting Winston Peters as talks move to the next stage; at home petrol is about $2.93, and today looks like the driest day for outdoor work before showers from Saturday."
+  ],
+  "markets": {
+    "indices": [
+      {"name": "NZX 50", "value": "14,208.33", "change_pct": 0.05, "note": "Thursday 17 Dec close (NBR) · small gain after slower-than-expected GDP; Scales up 4.6%, Infratil up 1.1%"},
+      {"name": "S&P 500", "value": "6,974.08", "change_pct": 1.17, "note": "Wednesday 16 Dec US close (latest; Thursday's session still trading, up about 2% midday) · chip-led rebound"},
+      {"name": "Nasdaq", "value": "23,448.50", "change_pct": 1.48, "note": "Wednesday 16 Dec US close (latest) · back in positive territory for 2026"},
+      {"name": "Dow Jones", "value": "47,916.42", "change_pct": 0.43, "note": "Wednesday 16 Dec US close (latest) · up 203 points, ending a five-day losing streak"},
+      {"name": "ASX 200", "value": "8,724.4", "change_pct": 0.03, "note": "Thursday 17 Dec close · tech up 2.1% but financials down 0.8%; CBA fell 1.9%"},
+      {"name": "NZD/USD", "value": "0.531", "change_pct": null, "note": "Thursday 17 Dec (FXStreet/Trading Economics) · touched 0.5305 after the GDP miss, lowest since March 2009"}
+    ],
+    "stories": [
+      {
+        "headline": "Chip stocks lead Wall Street rebound on China export hopes",
+        "summary": "US shares rose on Wednesday after China's readout of G20 talks said the US is willing to export more computing chips to China, lifting the Philadelphia semiconductor index almost 6% and the S&P 500 1.2%. Nvidia climbed 3.4% to US$123.28 after touching a new 52-week low, and on Thursday the rally extended, with the Nasdaq up around 3% midday ahead of Micron's results.",
+        "why": "Big tech swings move global share funds and KiwiSaver balances, and it's a clear example of how trade policy headlines can reprice whole sectors in a day.",
+        "source": {"name": "Zacks", "url": "https://www.zacks.com/stock/news/3046878/stock-market-news-for-dec-17-2026"}
+      },
+      {
+        "headline": "NZX 50 edges up despite patchy GDP figures",
+        "summary": "The NZX 50 rose 0.05% to 14,208.33 on Thursday after dipping to a midday low of 14,129 when the softer GDP data landed. Apple exporter Scales led gains, up 4.6% to $7 after Forsyth Barr lifted its target price, while Auckland Airport rose 1% and Infratil 1.1%.",
+        "why": "A flat local market after weak growth data shows investors had partly expected a soft economy, a useful lesson in how prices reflect expectations, not just the headline number.",
+        "source": {"name": "NBR", "url": "https://www.nbr.co.nz/market-close/nzx-50-ekes-out-gain-in-mixed-day-gdp-growth-patchy/"}
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Wong says Opportunity could do a deal without meeting Peters",
+      "summary": "Opportunity leader Qiulae Wong said her party has just finished key policy discussions with National and that negotiations are moving into the next stage; she met ACT's David Seymour on Wednesday for a second time. Wong said a governing arrangement with National, ACT and NZ First could be reached even without sitting down with Winston Peters, whom she has yet to meet.",
+      "why": "A deal soon would bring certainty on tax, fuel and business policy heading into 2027, which matters for planning your busy summer season.",
+      "source": {"name": "Newstalk ZB", "url": "https://newstalkzb.co.nz/news/politics/qiulae-wong-says-coalition-deal-possible-without-meeting-winston-peters"}
+    },
+    {
+      "headline": "Large donations and Parliament timing add to coalition pressure",
+      "summary": "RNZ reported that Graeme Hart's Rank Group gave $945,000 to National, ACT and NZ First this year, while Opportunity wants a cap on donations as one of its bottom lines. The NZ Herald reported there are still no draft agreements, and Parliament could open next week even without a deal, though MPs would first need to elect a Speaker.",
+      "why": "Political funding rules and how quickly a government forms are live examples of the stakeholder and governance issues covered in business studies.",
+      "source": {"name": "Democracy Project news briefing", "url": "https://www.democracyproject.org.nz/p/news-briefing-17-december-2026"}
+    }
+  ],
+  "world": [
+    {
+      "headline": "Iran widens attacks on shipping near the Strait of Hormuz",
+      "summary": "The Hong Kong-flagged tanker Mulberry, carrying about two million barrels of Iraqi crude, was hit by projectiles on Wednesday, starting an engine-room fire and leaving three crew missing. Attacks on vessels in the region have averaged about one a day since October, and oil prices jumped around 4% on Wednesday.",
+      "why": "NZ imports all its refined fuel, so trouble in the Gulf can quickly push petrol prices back up after their recent fall.",
+      "source": {"name": "Just Security", "url": "https://www.justsecurity.org/179308/early-edition-december-17-2026/"}
+    },
+    {
+      "headline": "EU and India sign their landmark free trade deal",
+      "summary": "Indian Prime Minister Narendra Modi signed a free trade agreement with EU leaders in Brussels on Wednesday, ending nearly two decades of talks over a trade relationship worth about €180 billion a year. The deal removes or cuts most tariffs, such as India's 140% wine tariff, but still needs European Parliament approval.",
+      "why": "As the US raises tariffs, big economies are signing deals with each other, which shapes the market NZ exporters compete in.",
+      "source": {"name": "10 Things Global News", "url": "https://www.10things.news/p/10-things-global-news-17th-december-96f"}
+    }
+  ],
+  "economy": {
+    "stats": [
+      {"label": "Official Cash Rate", "value": "3.00%", "note": "Raised 0.25 on Wed 9 Dec · RBNZ forecasts signal another hike in early 2027"},
+      {"label": "Inflation (CPI)", "value": "3.7%", "note": "Year to Sept quarter · Dec quarter figures due 27 Jan"},
+      {"label": "Unemployment", "value": "5.7%", "note": "Sept quarter · highest in about 11 years"},
+      {"label": "Petrol 91", "value": "$2.93/L", "note": "Gaspy national average $2.925 (latest update 16 Dec) · down 22.4c (7.1%) over 28 days"}
+    ],
+    "stories": [
+      {
+        "headline": "Economy grows 0.3% in September quarter, below forecasts",
+        "summary": "Stats NZ said GDP rose 0.3% in the three months to September and 1.7% over the year, short of the 0.5% quarterly growth economists expected and the Reserve Bank's 0.6% forecast; the June quarter was revised down to zero growth. Business services and retail and accommodation each rose 1.6%, while construction fell 1.2% and GDP per person rose only 0.1%.",
+        "why": "Household spending rose 1.1%, a small positive for home-service businesses like yours, but weak construction suggests fewer new builds needing post-construction cleans.",
+        "source": {"name": "1News", "url": "https://www.1news.co.nz/2026/12/17/nz-economy-grows-03-in-september-quarter/"}
+      },
+      {
+        "headline": "Kiwi dollar slides to its lowest level since 2009",
+        "summary": "The NZ dollar fell to about US53.05c on Thursday after the GDP miss, its weakest since March 2009, with the US dollar also strong on bets of more Fed rate hikes. RBNZ chief economist Paul Conway has raised the possibility of intervening in the currency, though Rabobank doubts it would have a lasting effect.",
+        "why": "A weak Kiwi makes imported fuel, ladders, poles and cleaning gear dearer, so watch supplier prices before stocking up for summer.",
+        "source": {"name": "FXStreet", "url": "https://www.fxstreet.com/analysis/new-zealand-dollar-hits-a-fresh-17-year-record-low-near-05300-after-weak-gdp-202612171631"}
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Most AI-assistant shopping visits show up as 'direct' traffic",
+      "summary": "Shopping platform Phia's first Phia Intelligence report found that ChatGPT tags its outbound links, but Claude and Gemini don't, so about 99.9% of their visits land in brand analytics as ordinary direct traffic. Between 15 November and 7 December, ChatGPT drove 77.2% of AI-assisted shopping journeys, Claude 14.5% and Gemini 7.1%.",
+      "why": "If quote requests on the Coastal Clear site suddenly show as 'direct', some may be people asking AI for a local window cleaner, so ask new customers how they found you.",
+      "source": {"name": "Yahoo Finance (PR Newswire)", "url": "https://finance.yahoo.com/technology/ai/articles/c-o-r-r-e-200400173.html"}
+    },
+    {
+      "headline": "Sixt's Christmas ad asks whether Santa is real or AI",
+      "summary": "Car rental brand Sixt has released a Christmas ad built around the question of whether Santa is real or AI-generated, continuing its habit of cheeky, topical seasonal spots. It lands after several years of backlash against fully AI-made Christmas ads from brands such as Coca-Cola and McDonald's Netherlands.",
+      "why": "Playing on a trending debate with humour is a cheap way to get attention; a light-hearted 'real before-and-after, no AI' post could work for your own socials.",
+      "source": {"name": "Campaign", "url": "https://www.campaignlive.co.uk/news"}
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today (Friday) looks the best day for windows and gutters, mostly dry with light winds, though some models show a passing shower. Saturday brings light rain, Sunday is drier in the morning, and Monday and Tuesday have light rain on and off, so book morning slots; Wednesday looks cloudy but mostly dry. Forecast from Yr; rain chances are estimated from forecast rainfall, so treat as rough.",
+    "days": [
+      {"day": "Fri", "high": 23, "low": 13, "rain": 25},
+      {"day": "Sat", "high": 25, "low": 16, "rain": 65},
+      {"day": "Sun", "high": 21, "low": 15, "rain": 50},
+      {"day": "Mon", "high": 21, "low": 15, "rain": 60},
+      {"day": "Tue", "high": 21, "low": 16, "rain": 45},
+      {"day": "Wed", "high": 22, "low": 15, "rain": 15}
+    ]
+  },
+  "watchlist": [
+    {"name": "Nvidia", "value": "US$123.28", "direction": "up", "note": "Wednesday 16 Dec close, up 3.4% after hitting a 52-week low of US$118.25; up about 10% in Thursday trading"},
+    {"name": "Mainfreight", "value": "$71.10", "direction": "down", "note": "Wednesday 16 Dec, down 1% (latest confirmed); 85c interim dividend paid today"},
+    {"name": "NZD/USD", "value": "53.1c", "direction": "down", "note": "Thursday 17 Dec, hit 53.05c, lowest since March 2009 after the GDP miss"},
+    {"name": "Petrol 91", "value": "$2.93/L", "direction": "down", "note": "Gaspy average $2.925 (16 Dec), down 22.4c over 28 days; oil jumped Wednesday on Gulf attacks"}
+  ],
+  "term": {
+    "term": "GDP per capita",
+    "definition": "A country's total economic output (GDP) divided by its population. It shows whether the average person's share of the economy is growing, which can differ from headline GDP when the population is growing fast.",
+    "example": "NZ's GDP rose 0.3% in the September quarter, but GDP per capita rose only 0.1%, meaning most of the growth came from more people rather than each person producing more."
+  }
+}
