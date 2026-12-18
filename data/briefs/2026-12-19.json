@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-19",
+  "edition": "Saturday 19 December 2026",
+  "updated": "6:45am NZDT",
+  "summary": [
+    "Wall Street had one of its best days of the year on Thursday: Nvidia jumped 11.75% after the US Commerce Secretary's Senate testimony eased chip-export fears, lifting the Nasdaq 4.1% and the S&P 500 3.2%.",
+    "The NZX 50 rose 0.7% on Friday to 14,308.12, finishing the week up about 1.8%, while the Kiwi dollar recovered to about US53.6c from Thursday's 17-year low.",
+    "Luxon called Qiulae Wong's view that a deal could happen without meeting Peters 'a bit of an overreach' as a pre-Christmas government looks less likely; at home, consumer and business confidence both dipped in December."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,308.12",
+        "change_pct": 0.7,
+        "note": "Friday 18 Dec close · up 99.79 points, about 1.8% for the week and over 5% for 2026"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,196.60",
+        "change_pct": 3.19,
+        "note": "Thursday 17 Dec US close (latest; Friday's session still trading, modestly higher) · biggest two-day gain since April 2025"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,420.18",
+        "change_pct": 4.14,
+        "note": "Thursday 17 Dec US close (latest) · chip-led surge, back above 24,000"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "48,973.79",
+        "change_pct": 2.21,
+        "note": "Thursday 17 Dec US close (latest) · up 1,057 points, all 11 S&P sectors rose"
+      },
+      {
+        "name": "ASX 200",
+        "value": "8,788.3",
+        "change_pct": 0.73,
+        "note": "Friday 18 Dec close · banks snapped a seven-day losing run, tech up 2.8%; still down for the week"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.536",
+        "change_pct": null,
+        "note": "Friday 18 Dec (Yahoo Finance close 0.5358) · bouncing from Thursday's low near 0.5307 as the US dollar eased"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Nvidia soars 12% as Wall Street posts one of its best days of 2026",
+        "summary": "The S&P 500 jumped 3.2% to 7,196.60 and the Nasdaq 4.1% on Thursday, led by Nvidia's 11.75% rise to US$137.77 after Commerce Secretary Howard Lutnick's Senate testimony on chip exports ended without new restrictions. On Friday chip stocks cooled after Micron fell despite a record quarter, though the Dow was still up in morning trade.",
+        "why": "Moves this big in a few tech giants swing global share funds and KiwiSaver balances, and show how much of the index now rides on AI chip stocks.",
+        "source": {
+          "name": "Zacks",
+          "url": "https://zacks.com/stock/news/3047739/stock-market-news-for-dec-18-2026"
+        }
+      },
+      {
+        "headline": "NZ sharemarket ends week up 1.8% as AI buying returns",
+        "summary": "The S&P/NZX 50 closed Friday at 14,308.12, up 99.79 points or 0.7%, tracking Wall Street's tech rally. The gain took the index up more than 1.8% for the week and over 5% for the year to date.",
+        "why": "A solid local week after soft GDP data is a reminder that NZ shares often follow offshore sentiment as much as the domestic economy.",
+        "source": {
+          "name": "NZ Herald / BusinessDesk (via Globeverge)",
+          "url": "https://globeverge.com/world/nz-sharemarket-ends-week-up-1-8-over-5-for-the-year-to-date-market-clo-rl48g"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Luxon calls Wong's no-Peters comment 'a bit of an overreach'",
+      "summary": "Christopher Luxon said Opportunity leader Qiulae Wong overreached in saying a deal could be reached without speaking to Winston Peters, adding there are a lot of difficult conversations ahead; the two leaders still have not met or spoken. Luxon said National is negotiating three separate agreements with ACT, NZ First and Opportunity, which will be shared with all parties at some point.",
+      "why": "Whether and when a four-party government forms will set tax, fuel and business policy for 2027, which feeds into your pricing and planning.",
+      "source": {
+        "name": "Farmers Weekly (RNZ)",
+        "url": "https://www.farmersweekly.co.nz/politics/luxon-signals-difficult-conversations-ahead-in-coalition-talks/"
+      }
+    },
+    {
+      "headline": "Pre-Christmas deal looks unlikely as caretaker decisions pile up",
+      "summary": "The Post reported that Luxon says the parties need to compromise, but sources say a deal before Christmas is unlikely; Parliament must formally open before 14 January even if no government has formed. Newsroom reported the Governor-General's term has been extended to March, so Luxon may need to recommend a replacement while still leading a caretaker government.",
+      "why": "Long caretaker periods are a real-world case study in governance and political risk, topics that come up in business and finance courses.",
+      "source": {
+        "name": "Democracy Project news briefing",
+        "url": "https://www.democracyproject.org.nz/p/news-briefing-18-december-2026"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "Iran hits a record eight tankers in a single day",
+      "summary": "At least eight vessels, six of them crude carriers, were struck across Gulf shipping routes within 24 hours, the most in one day since the war began in February, with drone strikes near Basra, Fujairah and Hormuz. Separately, the tanker Lilac sank off Djibouti, with 19 rescued and seven missing.",
+      "why": "NZ imports all its refined fuel, so a worsening Gulf shipping crisis is the main risk to the recent fall in petrol prices.",
+      "source": {
+        "name": "10 Things Global News",
+        "url": "https://www.10things.news/p/10-things-global-news-18th-december-8d2"
+      }
+    },
+    {
+      "headline": "Philippine Vice President Sara Duterte convicted and removed",
+      "summary": "The Philippine Senate convicted Vice President Sara Duterte at the end of her impeachment trial over unexplained wealth, removing her from office and barring her from public office for life. The ruling ends her planned 2028 presidential run; she denies wrongdoing and calls the case political.",
+      "why": "Political shocks in big Asian economies can move regional markets and trade, which matters for NZ exporters and investors.",
+      "source": {
+        "name": "Anadolu Agency",
+        "url": "https://aa.com.tr/en/world/morning-briefing-dec-18-2026/4163354"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on Wed 9 Dec · next decision in February 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to Sept quarter · Dec quarter figures due 27 Jan"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "Sept quarter · highest in about 11 years"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.90/L",
+        "note": "Gaspy national average (updated 18 Dec) · down 29.3c (9.2%) over 28 days"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Business confidence slips but Auckland firms turn more positive",
+        "summary": "ANZ's December Business Outlook showed confidence down 3 points to a net 54.3 and firms' own-activity expectations down to 45.7, still healthy by historical standards. A new regional section showed Auckland with the biggest positive shift, though a net 83% of firms still expect higher costs.",
+        "why": "Auckland businesses feeling better is good news for commercial window and gutter work, but rising costs mean it's worth reviewing your prices for 2027.",
+        "source": {
+          "name": "RNZ",
+          "url": "https://www.rnz.co.nz/news/business/3267391/business-confidence-slips-slightly-in-december"
+        }
+      },
+      {
+        "headline": "Consumer confidence falls back below 100 heading into Christmas",
+        "summary": "The ANZ-Roy Morgan consumer confidence index fell 5.1 points to 95.1 in December, meaning pessimists again outnumber optimists, with the future-conditions measure dropping sharply. ANZ pointed to election uncertainty, higher interest rates, the weaker Kiwi dollar and cost-of-living pressures, even as fuel prices fell.",
+        "why": "When households feel cautious, optional home services can be among the first things cut, so summer promos or bundles may help keep bookings steady.",
+        "source": {
+          "name": "RNZ",
+          "url": "https://www.rnz.co.nz/news/business/3265967/consumer-confidence-slips-heading-into-christmas"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "2026 became the year of the handmade ad",
+      "summary": "Marketing Brew says brands including Apple, Levi's, e.l.f., Prada, Geico and CVS turned to claymation, stop-motion and hand-built sets this year to tap nostalgia and growing fatigue with AI-generated content. Agencies said the behind-the-scenes footage of making these ads often draws extra attention on its own.",
+      "why": "Real, made-by-hand content stands out right now, so genuine job videos and before-and-after shots of your crew at work can beat polished stock or AI visuals.",
+      "source": {
+        "name": "Marketing Brew (Yahoo Finance)",
+        "url": "https://finance.yahoo.com/media-advertising/articles/why-2026-handmade-ad-170003228.html"
+      }
+    },
+    {
+      "headline": "Meta's AI ad helper for small businesses reaches Australia",
+      "summary": "Meta's Muse for Small Business can now connect a firm's Facebook Pages, Instagram account and ad accounts in one step, show which ads are working and suggest where to move budget. It launched in Australia on 10 December and asks for approval before it publishes or spends anything; a New Zealand launch hasn't been mentioned.",
+      "why": "If it reaches NZ, it could make running Facebook and Instagram ads for Coastal Clear quicker, though you'd still want to check where your money goes.",
+      "source": {
+        "name": "AdsUploader",
+        "url": "https://adsuploader.com/blog/meta-ads-updates"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Showers this morning should clear to a fair afternoon, so later today is workable. Sunday and Monday bring afternoon showers and fresher winds, so book morning slots; Tuesday to Thursday look mostly dry and calmer, with Wednesday the best day for windows and gutters. Forecast from Yr; rain chances are estimated from forecast rainfall, so treat as rough.",
+    "days": [
+      {
+        "day": "Sat",
+        "high": 25,
+        "low": 17,
+        "rain": 45
+      },
+      {
+        "day": "Sun",
+        "high": 21,
+        "low": 16,
+        "rain": 55
+      },
+      {
+        "day": "Mon",
+        "high": 21,
+        "low": 15,
+        "rain": 50
+      },
+      {
+        "day": "Tue",
+        "high": 21,
+        "low": 16,
+        "rain": 30
+      },
+      {
+        "day": "Wed",
+        "high": 22,
+        "low": 15,
+        "rain": 10
+      },
+      {
+        "day": "Thu",
+        "high": 21,
+        "low": 17,
+        "rain": 30
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$137.77",
+      "direction": "up",
+      "note": "Thursday 17 Dec close, up 11.75%, its best day since 23 November; slipped after hours as Micron fell"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$69.53",
+      "direction": "down",
+      "note": "Friday 18 Dec close, down 0.24%; 85c interim dividend paid Friday"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.6c",
+      "direction": "up",
+      "note": "Friday 18 Dec, recovering from Thursday's 17-year low near 53.07c"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.90/L",
+      "direction": "down",
+      "note": "Gaspy average (18 Dec), down 29.3c over 28 days, though Gulf tanker attacks are a risk"
+    }
+  ],
+  "term": {
+    "term": "Consumer confidence index",
+    "definition": "A survey-based measure of how optimistic households feel about their finances and the economy. A reading above 100 means optimists outnumber pessimists; below 100 means the opposite, and it often hints at how freely people will spend.",
+    "example": "The ANZ-Roy Morgan index fell to 95.1 in December, so more Kiwi households are pessimistic than optimistic, a warning sign for spending on extras like home services."
+  }
+}
