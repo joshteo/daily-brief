@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-20",
+  "edition": "Sunday 20 December 2026",
+  "updated": "6:30am NZDT",
+  "summary": [
+    "Wall Street rose for a third straight day on Friday, its best three-day run since April 2025: the S&P 500 gained 1.46% to 7,301.33 and the Nasdaq finished the week up about 5.5%.",
+    "Oil had its biggest weekly jump in months, with Brent up about 6% to US$90.02 as Iran widened tanker attacks beyond the Strait of Hormuz, a risk for NZ petrol prices that have fallen to about $2.90 a litre.",
+    "Luxon signalled coalition talks could run past Christmas, while a group of prominent Aucklanders called for an independent probe into Mayor Wayne Brown's conduct."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,308.12",
+        "change_pct": 0.7,
+        "note": "Friday 18 Dec close (latest; next session Monday) · up about 1.8% for the week"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,301.33",
+        "change_pct": 1.46,
+        "note": "Friday 18 Dec US close · up 3.3% for the week, about 6.6% below its October record"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,888.18",
+        "change_pct": 1.92,
+        "note": "Friday 18 Dec US close · up about 5.5% for the week"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,574.63",
+        "change_pct": 1.23,
+        "note": "Friday 18 Dec US close · up 600.84 points, Cisco touched a record high"
+      },
+      {
+        "name": "ASX 200",
+        "value": "8,788.3",
+        "change_pct": 0.73,
+        "note": "Friday 18 Dec close · still down 0.97% for the week, its second weekly fall"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.536",
+        "change_pct": 0.28,
+        "note": "Friday 18 Dec (Trading Economics, 0.5363) · recovering from Thursday's 17-year low near 0.531"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Wall Street posts its best three-day run since April 2025",
+        "summary": "US shares rose for a third session on Friday, with all 11 S&P 500 sectors higher: the S&P 500 added 1.46% to 7,301.33, the Nasdaq 1.92% and the Dow 600 points. The gains came on a record options-expiry day and left the S&P 500 up 3.3% for the week after it had fallen nearly 12% below its peak earlier in the month.",
+        "why": "A sharp rebound like this lifts global share funds and KiwiSaver balances, but swings this big show how jumpy markets still are heading into 2027.",
+        "source": {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+        }
+      },
+      {
+        "headline": "ASX 200 logs a second losing week as banks slide",
+        "summary": "Australia's ASX 200 rose 0.73% on Friday to 8,788.3 but still finished the week down 0.97%, its second weekly fall in a row. Financials lost 4.81% over the week on bad-debt warnings, while tech stocks gained almost 8%.",
+        "why": "Australian bank worries matter here because the big four own NZ's largest banks, which set the mortgage and business lending rates Kiwis pay.",
+        "source": {
+          "name": "Swingfolio",
+          "url": "https://swingfolio.com/daily/2026-12-19/weekend"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Coalition talks likely to run past Christmas",
+      "summary": "With a week to go until Christmas, Christopher Luxon said there were still many difficult conversations ahead and indicated negotiations could stretch beyond 25 December; Opportunity's Qiulae Wong and NZ First's Winston Peters have still not met. ACT leader David Seymour said his party is in touch with all three other parties and wants a stable government formed as soon as possible.",
+      "why": "The longer talks run, the longer businesses wait for clarity on 2027 tax, fuel and regulation settings that affect your costs and planning.",
+      "source": {
+        "name": "Stuff",
+        "url": "https://www.stuff.co.nz/politics/361072692/luxon-calls-wongs-suggestion-deal-without-speaking-peters-overreach"
+      }
+    },
+    {
+      "headline": "Prominent Aucklanders call for independent probe of Mayor Wayne Brown",
+      "summary": "An open letter organised by PR consultant Deborah Pead, with signatories including Dame Silvia Cartwright and Dame Theresa Gattung, asks Auckland Council to start a wide-ranging independent investigation into the mayor's conduct. It follows reports of abusive and threatening language toward a journalist; Brown has admitted again falling short of the code of conduct and says he will return next year having learnt from it.",
+      "why": "Leadership turmoil at Auckland Council can slow decisions on rates, transport and city projects that shape the local business environment you operate in.",
+      "source": {
+        "name": "RNZ",
+        "url": "https://www.rnz.co.nz/news/politics/3268495/prominent-aucklanders-call-for-independent-probe-of-mayor-wayne-brown"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "Congress overrides Trump's veto on Epstein files bill",
+      "summary": "The US House voted 415-5 and the Senate 98-1 to override President Trump's veto of the Epstein Files Transparency Act II, making it law and forcing more Justice Department records to be released. It is the first veto override of Trump's second term; the Attorney General said the department is prepared to challenge it in court.",
+      "why": "A rare, near-unanimous rebuke from a Republican-led Congress is a signal of shifting US political power, which can feed into market sentiment and policy risk.",
+      "source": {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+      }
+    },
+    {
+      "headline": "Iran widens ship attacks beyond the Strait of Hormuz",
+      "summary": "CNN reports at least 21 attacks on ships were attributed to Iran between 2 and 17 December, and analysts say more than half of December's attacks happened outside Hormuz itself. Shipping operators are becoming wary of the workaround routes that had recently lifted oil flows out of the Gulf.",
+      "why": "NZ imports all its refined fuel, so wider attacks on tankers are the biggest threat to the recent fall in pump prices.",
+      "source": {
+        "name": "CNN (via KESQ)",
+        "url": "https://kesq.com/money/cnn-business-consumer/2026/12/18/iran-expands-attacks-beyond-the-strait-of-hormuz-threatening-to-choke-oil-supplies/"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on Wed 9 Dec · next decision 10 February 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to Sept quarter · Dec quarter figures due 27 Jan"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "Sept quarter · highest in about 11 years"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.90/L",
+        "note": "Gaspy national average (updated 18 Dec) · down 29.3c (9.2%) over 28 days"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Weak GDP splits economists on how many more rate hikes are coming",
+        "summary": "The economy grew just 0.3% in the September quarter, half the Reserve Bank's forecast, with business services up and construction the biggest drag. Moody's Analytics now thinks the RBNZ's tightening cycle is over, while ANZ still expects two more OCR hikes in 2027, possibly later than February, and ASB sees a 3.5% peak by mid-2027.",
+        "why": "Fewer rate hikes would ease pressure on mortgages and household budgets, which helps demand for home services like window and gutter cleaning.",
+        "source": {
+          "name": "interest.co.nz",
+          "url": "https://www.interest.co.nz/economy/141566/economists-say-weak-gdp-data-not-xmas-present-wanted-cite-level-fragility-growth-and"
+        }
+      },
+      {
+        "headline": "Oil jumps over 5% in a week as Gulf tanker attacks spread",
+        "summary": "Brent crude settled at US$90.02 a barrel on Friday, up more than 5% for the week after Iran struck at least eight tankers in one day. The rise follows a slide to a four-month low earlier in the week, which had helped push NZ pump prices down sharply.",
+        "why": "If oil stays near US$90 with a weak Kiwi dollar, petrol could start climbing again, so it's worth factoring fuel into any 2027 price review for your van runs.",
+        "source": {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Marketers say AI still can't do humour, taste or human connection",
+      "summary": "Marketing Brew asked brand leaders at companies like Ikea, Peloton, Oura and Pinterest where AI fell short in 2026, and the common answers were emotion, brand judgement, humour and relationships. Several said AI can summarise feedback or generate ideas, but people still have to pick what feels true and build customer relationships.",
+      "why": "For a local service business, personal touches like friendly follow-ups, word of mouth and genuine reviews are exactly the things AI can't fake, so they're worth leaning into.",
+      "source": {
+        "name": "Marketing Brew",
+        "url": "https://www.marketingbrew.com/stories/AI-least-useful-to-marketers-in-2026"
+      }
+    },
+    {
+      "headline": "Google sets a minimum daily budget for Demand Gen ads",
+      "summary": "Google now requires a minimum daily budget of US$5 for Demand Gen campaigns, so new campaigns below that can't be published and existing ones can't be cut below it. Google hasn't said what the minimum is in other currencies, and the change mainly affects small advertisers running tiny tests.",
+      "why": "If you test Google ads for Coastal Clear on a shoestring, plan for this floor, or put small budgets into Search ads instead, where people are actively looking for cleaners.",
+      "source": {
+        "name": "Ignite Visibility",
+        "url": "https://ignitevisibility.com/digital-marketing-news/"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Sunday to Tuesday stay mostly dry but windy, with brisk west to southwest winds, strong at times on Monday, so take care on ladders and roofs. Wednesday 23 to Friday 25 look the pick, with lighter breezes, mostly dry skies and highs of 22-23°C; Wednesday is the best day for windows and gutters. Forecast from WeatherWatch.",
+    "days": [
+      {
+        "day": "Sun",
+        "high": 20,
+        "low": 16,
+        "rain": 20
+      },
+      {
+        "day": "Mon",
+        "high": 22,
+        "low": 17,
+        "rain": 25
+      },
+      {
+        "day": "Tue",
+        "high": 20,
+        "low": 15,
+        "rain": 20
+      },
+      {
+        "day": "Wed",
+        "high": 22,
+        "low": 16,
+        "rain": 0
+      },
+      {
+        "day": "Thu",
+        "high": 22,
+        "low": 17,
+        "rain": 10
+      },
+      {
+        "day": "Fri",
+        "high": 23,
+        "low": 17,
+        "rain": 10
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$141.22",
+      "direction": "up",
+      "note": "Friday 18 Dec close, up 2.5% after Thursday's 11.75% surge; still down about 32% for 2026"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$69.53",
+      "direction": "down",
+      "note": "Friday 18 Dec close, down 0.24%; next NZX session Monday"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.6c",
+      "direction": "up",
+      "note": "Friday 18 Dec, up about 0.3% as the US dollar eased; still near a 17-year low"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.90/L",
+      "direction": "down",
+      "note": "Gaspy average (18 Dec), down 29.3c over 28 days, but oil rose over 5% last week"
+    }
+  ],
+  "term": {
+    "term": "Quadruple witching",
+    "definition": "The day, four times a year, when four types of contracts tied to shares and indices (stock options, index options, stock futures and index futures) all expire at once. Traders closing or rolling over positions can cause heavy volumes and sudden price swings.",
+    "example": "Friday's US session coincided with what was described as the largest-ever options expiry, about US$7.6 trillion in contracts, which added to trading volumes as the S&P 500 rose 1.46%."
+  }
+}
