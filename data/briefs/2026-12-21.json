@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-21",
+  "edition": "Monday 21 December 2026",
+  "updated": "6:30am NZDT",
+  "summary": [
+    "Anthropic joins the Nasdaq-100 before Monday's US open after a record close of $155.07 on Friday, while Nvidia finished last week up 10.7% at US$141.22 on reports of a roughly US$17 billion Anthropic chip deal.",
+    "Coalition talks enter Christmas week: ACT's David Seymour says deals would need signing this week for a government by Christmas, and caretaker PM Christopher Luxon says talks will likely pause over Christmas and Boxing Day if there's no agreement.",
+    "Iran claimed four more tanker hits and briefly banned navigation in the Strait of Hormuz over the weekend after oil rose about 6% last week, while NZ's average 91 price edged up to about $2.94 a litre."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,308.12",
+        "change_pct": 0.7,
+        "note": "Friday 18 Dec close (latest; next session today) · up about 1.8% for the week and over 5% for the year"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,301.33",
+        "change_pct": 1.46,
+        "note": "Friday 18 Dec US close (latest; next session tonight NZ time) · up 3.3% for the week, about 6.6% below its October record"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,888.18",
+        "change_pct": 1.92,
+        "note": "Friday 18 Dec US close · up 5.5% for the week"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,574.63",
+        "change_pct": 1.23,
+        "note": "Friday 18 Dec US close · up 1.2% for the week"
+      },
+      {
+        "name": "ASX 200",
+        "value": "8,788.3",
+        "change_pct": 0.73,
+        "note": "Friday 18 Dec close · down 0.97% for the week, its second weekly fall"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.535",
+        "change_pct": 0.12,
+        "note": "Friday 18 Dec (Trading Economics 0.5352) · just above Thursday's 17-year low near 0.531"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Anthropic joins the Nasdaq-100 today after a record week",
+        "summary": "Anthropic shares closed at a record $155.07 on Friday, valuing the company at about $2.07 trillion, in their last session before the stock enters the Nasdaq-100 ahead of Monday's US open. Index funds were estimated to need US$17-20 billion of the shares, which helped drive heavy Friday trading.",
+        "why": "If you hold a global or US tech index fund (or KiwiSaver with US shares), you'll now own a slice of Anthropic automatically, which is a live example of how index changes move money.",
+        "source": {
+          "name": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-daily-roundup-18-dec-2026-anthropic-record/"
+        }
+      },
+      {
+        "headline": "NZ sharemarket ends week up 1.8%, over 5% for the year",
+        "summary": "The S&P/NZX 50 rose 0.7% on Friday to 14,308.12, lifted by Wall Street's tech rebound, with strong buying in blue-chip and property stocks. That left the local market up more than 1.8% for the week and over 5% for 2026 so far.",
+        "why": "A steadier NZ market heading into the holidays is good news for NZ share funds and KiwiSaver balances after a jumpy December.",
+        "source": {
+          "name": "NZ Herald (via Khanlist)",
+          "url": "https://khanlist.com/story/nz-sharemarket-ends-week-up-18-over-5-for-the-year-to-date-01af1c7c"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Deals would need signing this week for a government by Christmas",
+      "summary": "ACT leader David Seymour's proposed coalition deals would need to be signed by the end of this week for a new government to be formed before Christmas. Caretaker PM Christopher Luxon told Newstalk ZB talks will likely pause on Christmas and Boxing Day if no agreement is reached, while commentator Peter Dunne warned a break could cost momentum.",
+      "why": "Until a government forms, decisions on 2027 tax, fuel and business rules stay on hold, which makes planning prices and spending for next year harder.",
+      "source": {
+        "name": "NZCity (Newstalk ZB)",
+        "url": "https://home.nzcity.co.nz/news/article.aspx?id=460251"
+      }
+    },
+    {
+      "headline": "Caretaker government accused of downplaying cyber attack risks",
+      "summary": "Privacy experts say a run of recent hacks shows NZ's privacy laws can't cope, noting the toughest penalty under the Privacy Act is $10,000 and applies only to a few offences. The Spinoff reports the caretaker government has taken a quiet approach, while Luxon earlier this year said cybersecurity laws needed strengthening.",
+      "why": "Whatever government forms will likely face pressure to tighten privacy rules, which could change how small businesses like yours must store and protect customer details.",
+      "source": {
+        "name": "The Spinoff",
+        "url": "https://thespinoff.co.nz/politics/17-12-2026/government-accused-of-downplaying-cyber-attack-risks"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "Ukraine hits the Crimean bridge again ahead of holiday ceasefires",
+      "summary": "Ukraine struck the Kerch Bridge linking Russia to occupied Crimea on Friday, briefly halting rail traffic, a month after November strikes knocked out its road section. Russia and Ukraine are due to observe three separate 48-hour ceasefires between 24 December and 8 January.",
+      "why": "Any move toward calm in the war could ease global energy and food prices, which feed into NZ inflation and interest rates.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+      }
+    },
+    {
+      "headline": "Iran claims more tanker hits and briefly closes Hormuz to shipping",
+      "summary": "Iran's Revolutionary Guard navy claimed four tankers exploded on 19 December, a claim not independently verified, and Iran announced a temporary navigation ban in the Strait of Hormuz overnight into 20 December. Oil markets were shut over the weekend, with Brent last at about US$90 after rising roughly 6% last week.",
+      "why": "NZ imports all its refined fuel, so if oil jumps when markets reopen tonight, the recent fall in pump prices could reverse quickly.",
+      "source": {
+        "name": "GlobalSecurity.org",
+        "url": "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on Wed 9 Dec · next decision 10 February 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to Sept quarter · RBNZ expects 4.3% for Dec quarter, due 27 Jan"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "Sept quarter · highest in about 11 years"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.94/L",
+        "note": "Gaspy national average (20 Dec, $2.936) · down 21.8c (6.9%) over 28 days"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Business confidence eases as hiring plans drop",
+        "summary": "ANZ's final Business Outlook of 2026 showed confidence easing to 54.3 in December but staying high, even after the OCR hike and with no new government yet; hiring intentions fell and retailers struggled. Households' inflation expectations two years out jumped from 3.9% to 4.3% despite cheaper petrol, and consumer confidence slipped to 95.1.",
+        "why": "Higher expected inflation makes more RBNZ hikes likelier, and softer consumer mood can mean households delay 'nice-to-have' jobs like window cleaning, so watch your summer bookings.",
+        "source": {
+          "name": "NewsWire NZ",
+          "url": "https://newswire.co.nz/2026/12/new-zealand-business-confidence-december-2026-anz/"
+        }
+      },
+      {
+        "headline": "Pump prices hold near five-month lows, but oil risk is rising",
+        "summary": "Gaspy's national average for 91 was $2.936 a litre on 20 December, down about 22 cents over 28 days, with the cheapest stations in Wellington around $2.63. MBIE data put 91 at $2.92 in the week to 11 December, the lowest since mid-July, but Brent crude rose about 6% last week on Gulf tanker attacks.",
+        "why": "Fuel is one of your biggest running costs for the van, so filling up this week before any oil-driven rise could save a few dollars a tank.",
+        "source": {
+          "name": "Gaspy",
+          "url": "https://www.gaspy.nz/stats.html"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "2026 was the year of the handmade ad",
+      "summary": "Claymation, stop-motion and hand-built sets showed up across holiday campaigns this year, from Geico's stop-motion characters to CVS Pharmacy's handmade Advent calendar set. Marketers said the trend taps nostalgia and growing anti-AI sentiment, though handmade work takes more time and money.",
+      "why": "You don't need a big budget to ride this: real, unpolished photos and videos of your team on the job can feel more trustworthy to customers than slick AI-made content.",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/media-advertising/articles/why-2026-handmade-ad-170003228.html"
+      }
+    },
+    {
+      "headline": "Yotpo hack exposes customer data from big NZ brands",
+      "summary": "A breach at e-commerce marketing and loyalty platform Yotpo affected NZ retailers including Kathmandu, The Warehouse and Kmart, exposing details such as names, emails and products bought. A US shopper has filed a proposed class action, and NZ law experts say local customers have far fewer options and the Privacy Commissioner can't compel businesses to fix security gaps.",
+      "why": "Every third-party app you plug into your booking, review or email tools holds your customers' details, so only keep the apps you need and know what data each one stores.",
+      "source": {
+        "name": "RNZ",
+        "url": "https://www.rnz.co.nz/news/business/3278555/new-zealand-privacy-laws-lagging-behind-in-face-of-cyber-breaches-experts-say"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Monday and Tuesday are breezy with patchy showers (around 60% chance), and Monday's gusty west to southwest winds make ladder work risky. Wednesday 23 and Thursday 24 look best, with light winds, mostly dry and highs around 21°C; Christmas Day is warmer but models differ on rain. Forecast from Temperatures.com, checked against Yr.",
+    "days": [
+      {
+        "day": "Mon",
+        "high": 21,
+        "low": 16,
+        "rain": 62
+      },
+      {
+        "day": "Tue",
+        "high": 20,
+        "low": 16,
+        "rain": 57
+      },
+      {
+        "day": "Wed",
+        "high": 21,
+        "low": 15,
+        "rain": 8
+      },
+      {
+        "day": "Thu",
+        "high": 21,
+        "low": 14,
+        "rain": 10
+      },
+      {
+        "day": "Fri",
+        "high": 24,
+        "low": 16,
+        "rain": 11
+      },
+      {
+        "day": "Sat",
+        "high": 22,
+        "low": 17,
+        "rain": 15
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$141.22",
+      "direction": "up",
+      "note": "Friday 18 Dec close, up 2.5% and 10.7% for the week on Anthropic chip-deal reports"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$69.53",
+      "direction": "down",
+      "note": "Friday 18 Dec close, down 0.24%; interim dividend of 85c paid Friday"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.5c",
+      "direction": "up",
+      "note": "Friday 18 Dec, up about 0.1%; still near a 17-year low"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.94/L",
+      "direction": "up",
+      "note": "Gaspy average (20 Dec), edged up from about $2.90 on 18 Dec; still down 22c over 28 days"
+    }
+  ],
+  "term": {
+    "term": "Index rebalancing",
+    "definition": "When the company that runs a share index (like the Nasdaq-100 or NZX 50) adds, removes or reweights companies, so funds that track the index must buy or sell shares to match. Because these funds hold huge amounts of money, the stocks involved often see heavy trading around the change date.",
+    "example": "Anthropic enters the Nasdaq-100 before Monday's US open, so index funds were estimated to need US$17-20 billion of its shares, helping it close at a record $155.07 on Friday."
+  }
+}
