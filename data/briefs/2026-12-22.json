@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-22",
+  "edition": "Tuesday 22 December 2026",
+  "updated": "6:15am NZDT",
+  "summary": [
+    "The NZ sharemarket hit an all-time high on Monday, with the NZX 50 closing up 0.57% at 14,389.48 after Wall Street's strong finish to last week.",
+    "Christopher Luxon turned down Labour's offer to open Parliament this week so MPs could be sworn in, saying his focus is on coalition talks; ACT's David Seymour says a deal by Christmas is far from guaranteed but not impossible.",
+    "The US Senate passed tougher controls on AI chip exports and the House was due to vote this morning NZ time, while Brent oil held near US$90 after a deadly strike on a Saudi port."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,389.48",
+        "change_pct": 0.57,
+        "note": "Monday 21 Dec close · all-time record, up on five of the last six trading days"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,301.33",
+        "change_pct": 1.46,
+        "note": "Friday 18 Dec US close (latest; Monday's session ends 10am NZ time) · was up about 0.5% in early Monday trading"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,888.18",
+        "change_pct": 1.92,
+        "note": "Friday 18 Dec US close · was up about 0.3% in early Monday trading"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,574.63",
+        "change_pct": 1.23,
+        "note": "Friday 18 Dec US close · was up about 0.3% in early Monday trading"
+      },
+      {
+        "name": "ASX 200",
+        "value": "8,875.3",
+        "change_pct": 0.99,
+        "note": "Monday 21 Dec close · third straight gain, with all 11 sectors higher"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.537",
+        "change_pct": 0.26,
+        "note": "Monday 21 Dec (Trading Economics 0.5367) · third daily gain after last week's 17-year low"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "NZ sharemarket hits an all-time record",
+        "summary": "The S&P/NZX 50 rose 81.36 points, or 0.57%, to close at a record 14,389.48 on Monday, after touching 14,426.5 during the day. The local market followed a strong rebound on Wall Street and has now risen on five of the last six trading days.",
+        "why": "If your KiwiSaver or any fund you hold owns NZ shares, this is the highest the local market has ever closed.",
+        "source": {
+          "name": "NZ Herald (via Khanlist)",
+          "url": "https://khanlist.com/story/nz-sharemarket-hits-all-time-record-market-close-dd70dced"
+        }
+      },
+      {
+        "headline": "US Senate backs tougher AI chip export rules, House votes next",
+        "summary": "The US Senate passed a package early Sunday that would tighten limits on selling advanced AI chips to China and require exported chips to be trackable, amid an investigation into how Nvidia chips got there. The House scheduled votes for about 4pm Monday in Washington (10am today NZ time), needing a two-thirds majority; chip-equipment shares fell while Nvidia edged up.",
+        "why": "It's a live case study for finance: Nvidia's own forecasts already leave out these China sales, which helps explain why its shares held up while its suppliers fell.",
+        "source": {
+          "name": "Yahoo Finance (Investing.com)",
+          "url": "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Luxon declines offer to open Parliament before Christmas",
+      "summary": "Labour leader Chris Hipkins offered to help open Parliament this week so MPs could be sworn in, with the formal State Opening held until after Auckland Anniversary weekend. Caretaker PM Christopher Luxon declined, saying his focus was on negotiating and forming a government; Parliament must sit before 14 January.",
+      "why": "No new laws can pass until Parliament sits, so any tax or small-business rule changes that could affect you are a 2027 matter.",
+      "source": {
+        "name": "Otago Daily Times (RNZ)",
+        "url": "https://www.odt.co.nz/news/national/luxon-declines-offer-to-bring-parliament-back-before-christmas-eilpz6iu"
+      }
+    },
+    {
+      "headline": "Party leaders in Wellington as coalition talks run up to Christmas",
+      "summary": "ACT's David Seymour planned to meet National on Monday, following a detailed Luxon-Peters meeting on Thursday, and NZ First's Winston Peters is also in the capital this week. NZ First and Opportunity have still not met, with NZ First saying it is National, not NZ First, that is negotiating with Opportunity.",
+      "why": "A four-party deal would set the direction on tax, spending and business rules for the next three years, which shapes the economy you're building a business in.",
+      "source": {
+        "name": "Stuff",
+        "url": "https://www.stuff.co.nz/politics/361073424/labour-and-national-call-mps-back-wellington-cant-agree-opening-parliament"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "Strike on Saudi port kills a worker as Gulf shipping attacks continue",
+      "summary": "Saudi Arabia said a projectile hit a pier at its Jazan port on Sunday, killing a Filipino worker and injuring two others; the Saudi-led coalition blamed Yemen's Houthis, who claimed the attack. Two vessels were also struck in the Strait of Hormuz.",
+      "why": "These routes carry a big share of the world's oil, so more attacks could push up the price you pay to fill the van.",
+      "source": {
+        "name": "Daily Sabah",
+        "url": "https://www.dailysabah.com/world/mid-east/likely-houthi-attack-kills-1-at-saudi-port-2-vessels-struck-in-hormuz"
+      }
+    },
+    {
+      "headline": "US defence bill stalls in the Senate over Iran war powers",
+      "summary": "A US$1.15 trillion defence policy bill failed to advance in the Senate on Sunday, with the 56-42 vote falling four short of the 60 needed. Democrats held it up because they want an amendment limiting President Trump's ability to wage war against Iran.",
+      "why": "How the US handles Iran is a major driver of oil prices, which flow through to NZ fuel costs, inflation and interest rates.",
+      "source": {
+        "name": "Havana Times",
+        "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-21-2026/"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on Wed 9 Dec · next decision 10 February 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to Sept quarter · RBNZ expects 4.3% for Dec quarter, due 27 Jan"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "Sept quarter · highest in about 11 years"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.94/L",
+        "note": "Gaspy national average (20 Dec, latest available, $2.936) · down 21.8c over 28 days"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Kiwi dollar climbs for a third day, but rate gap is a headwind",
+        "summary": "The NZ dollar traded between about 53.5 and 53.7 US cents on Monday, recovering from last week's low near 53 cents, its weakest since March 2009. Markets put the odds of another US rate hike in January at 83%, while UOB expects the Reserve Bank to hold the OCR at 3% after soft GDP figures.",
+        "why": "A stronger kiwi makes imported gear, fuel and US-dollar software subscriptions cheaper, but the dollar is still low, so don't expect big savings yet.",
+        "source": {
+          "name": "FinScans",
+          "url": "https://finscans.com/news/2026/12/21/nzdusd-holds-05350-as-us-dollar-softens-despite-hawkish-fed"
+        }
+      },
+      {
+        "headline": "Big four power companies asked to justify their pricing",
+        "summary": "The Electricity Authority's first reports under new competition rules found cases of negative pricing margins at Contact, Genesis, Mercury and Meridian, which could mean they supply their own retail arms below cost. The regulator says it will analyse this further and wants clearer information from all four.",
+        "why": "If smaller power retailers get a fairer go, more competition could eventually help with household and small-business power bills.",
+        "source": {
+          "name": "Scoop (Electricity Authority)",
+          "url": "https://business.scoop.co.nz/2026/12/17/electricity-authority-reports-on-non-discrimination-obligations/"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google's December core update is finished, so check your rankings",
+      "summary": "Google's December 2026 core update finished rolling out on 18 December after 16 days, having started on 2 December. Google only announced the rollout on 16 December, two weeks after it began.",
+      "why": "Compare your Coastal Clear Windows clicks in Google Search Console from before 2 December with those after 18 December, and strengthen any service page that dropped.",
+      "source": {
+        "name": "Search Engine Roundtable",
+        "url": "https://www.seroundtable.com/recap-12-18-2026-42793.html"
+      }
+    },
+    {
+      "headline": "Woolworths' customer-made carol is Australia's most emotional Christmas ad",
+      "summary": "Woolworths' 'Tastes Like Christmas' topped DAIVID's ranking of Australian festive ads, predicted to stir intense positive emotion in 49.9% of viewers and with 26% higher brand recall. The ad was built from more than 8,000 favourites sent in by customers.",
+      "why": "You can copy the idea for free: ask customers for their before-and-after photos or a one-line review, then turn their words into your posts.",
+      "source": {
+        "name": "B&T",
+        "url": "https://www.bandt.com.au/woolworths-coles-myer-among-australias-top-10-most-emotional-christmas-ads/"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Wednesday 23 and Thursday 24 are the best days for window and gutter work: fine, warm and mostly dry. Today has a few morning showers and gusty southwesterlies that ease this evening, so take care on ladders; forecasts disagree on Christmas Day and Boxing Day showers. Temperatures from MetService, rain chances from Temperatures.com.",
+    "days": [
+      {
+        "day": "Tue",
+        "high": 21,
+        "low": 15,
+        "rain": 43
+      },
+      {
+        "day": "Wed",
+        "high": 22,
+        "low": 14,
+        "rain": 10
+      },
+      {
+        "day": "Thu",
+        "high": 24,
+        "low": 17,
+        "rain": 13
+      },
+      {
+        "day": "Fri",
+        "high": 25,
+        "low": 18,
+        "rain": 52
+      },
+      {
+        "day": "Sat",
+        "high": 24,
+        "low": 17,
+        "rain": 35
+      },
+      {
+        "day": "Sun",
+        "high": 24,
+        "low": 17,
+        "rain": 18
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$141.22",
+      "direction": "up",
+      "note": "Friday 18 Dec close, up 2.5%; about 1% higher in early Monday trading ahead of the House chip vote"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$69.71",
+      "direction": "up",
+      "note": "Monday 21 Dec, up 0.26% (NZX quote at 4:41pm)"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.7c",
+      "direction": "up",
+      "note": "Monday 21 Dec, up 0.26%; third daily gain in a row"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.94/L",
+      "direction": "flat",
+      "note": "Gaspy average (20 Dec, no newer reading); Brent crude steady near US$90 on Monday"
+    }
+  ],
+  "term": {
+    "term": "Santa Claus rally",
+    "definition": "The tendency for share prices to rise over the last five trading days of the year and the first two of the new one. Explanations include holiday optimism and light trading, but it's a historical pattern, not a guarantee.",
+    "example": "US shares rose early on Monday as investors looked for signs of a Santa Claus rally, and the NZX 50 closed at a record 14,389.48 the same day NZ time."
+  }
+}
