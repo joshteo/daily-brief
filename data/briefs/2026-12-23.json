@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-23",
+  "edition": "Wednesday 23 December 2026",
+  "updated": "6:40am NZDT",
+  "summary": [
+    "The NZX 50 set another record on Tuesday, closing up 0.72% at 14,492.46, with Mainfreight jumping 3.7% and Fisher & Paykel Healthcare at an all-time high.",
+    "Congress has sent tighter AI chip export controls to President Trump after a 331-0 House vote; China threatened countermeasures, and Nvidia and the Nasdaq were falling in Tuesday's US trading.",
+    "National elected Mark Mitchell unopposed as deputy leader at its last caucus meeting of the year, while hopes of a coalition deal before Christmas have faded."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,492.46",
+        "change_pct": 0.72,
+        "note": "Tuesday 22 Dec close · new record, after an intraday high of 14,496.54"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,349.16",
+        "change_pct": 0.66,
+        "note": "Monday 21 Dec US close (Tuesday's session ends 10am NZ time) · fourth straight gain, but down about 0.7% in Tuesday trading"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,017.28",
+        "change_pct": 0.52,
+        "note": "Monday 21 Dec US close · down about 1.4% in Tuesday trading as chip stocks slid"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,799.83",
+        "change_pct": 0.45,
+        "note": "Monday 21 Dec US close · roughly flat in Tuesday trading"
+      },
+      {
+        "name": "ASX 200",
+        "value": "8,890.6",
+        "change_pct": 0.17,
+        "note": "Tuesday 22 Dec close · fourth straight gain; RBA minutes cooled rate-cut hopes"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.539",
+        "change_pct": 0.4,
+        "note": "Tuesday 22 Dec (Trading Economics 0.5390) · up again after RBNZ Governor Breman's comments on the weak kiwi"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "NZ sharemarket sets another record as Mainfreight jumps",
+        "summary": "The S&P/NZX 50 rose 102.98 points, or 0.72%, to close at a record 14,492.46 on Tuesday, recovering from an early dip to 14,362.74. Mainfreight climbed 3.7% to $71.85 and Fisher & Paykel Healthcare hit an all-time high.",
+        "why": "It's the second record close in two days, so any NZ share fund or KiwiSaver you hold is ending the year on a high.",
+        "source": {
+          "name": "NZ Herald (via Khanlist)",
+          "url": "https://khanlist.com/story/fisher-and-paykel-healthcare-hits-all-time-high-as-nz-92a8e5a9"
+        }
+      },
+      {
+        "headline": "Congress sends AI chip export curbs to Trump, chip stocks slide",
+        "summary": "The House unanimously passed the Export Controls Modernization Act 331-0 on Monday, following the Senate, so it now goes to President Trump, whose position is unclear. Nvidia fell about 5% before Tuesday's open and the Nasdaq dropped about 1.4% in early trade as China warned of countermeasures.",
+        "why": "It shows how government policy can move a whole sector in one day, a useful real case for your finance papers on political risk.",
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Mark Mitchell elected National's deputy leader",
+      "summary": "National's caucus elected Mark Mitchell unopposed as deputy leader on Tuesday, replacing Nicola Willis, who did not return to Parliament. Christopher Luxon said Mitchell will keep playing a key role in coalition talks; it was the caucus's last meeting of the year.",
+      "why": "The deputy is usually a senior figure in any new government, so this shapes who sits around the Cabinet table making economic decisions.",
+      "source": {
+        "name": "1News",
+        "url": "https://1news.co.nz/2026/12/22/watch-live-luxon-speaks-to-media-after-national-caucus-meeting"
+      }
+    },
+    {
+      "headline": "Coalition deal before Christmas looks unlikely as separate agreements continue",
+      "summary": "Luxon says National is working on three separate agreements with ACT, NZ First and Opportunity, which all parties would see later. Opportunity and NZ First have still not met, and the talks could run into the new year.",
+      "why": "Until a government forms, there's no clarity on tax or small-business policy for 2027, so plan your pricing and spending without assuming changes.",
+      "source": {
+        "name": "Stuff",
+        "url": "https://stuff.co.nz/politics/361073684/mark-mitchell-tipped-become-nationals-deputy-leader-senior-mp-backs-him"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "Iran blames US for drone strike in Iraq and hits back at Kuwait base",
+      "summary": "A drone strike on a vehicle in southern Iraq on Monday killed three Iranians and an Iraqi, reportedly including a Kataib Hezbollah commander; the US has not claimed it. Iran condemned the US, its Revolutionary Guard said it attacked US Patriot batteries at a Kuwaiti air base, and Iraq's prime minister called the strike a violation of sovereignty.",
+      "why": "Any widening of the conflict with Iran tends to push up oil prices, which flows into what you pay for fuel in the van.",
+      "source": {
+        "name": "Democracy Now!",
+        "url": "https://www.democracynow.org/2026/12/22/headlines"
+      }
+    },
+    {
+      "headline": "China and the EU push back on new US chip export rules",
+      "summary": "China warned of possible countermeasures to protect its companies after Congress passed the chip export bill. The European Union and the Netherlands also expressed regret and urged Washington to rethink the restrictions.",
+      "why": "A trade fight over technology between the US, China and Europe could unsettle the global markets your savings and KiwiSaver are invested in.",
+      "source": {
+        "name": "US News (AP)",
+        "url": "https://www.usnews.com/news/world"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on Wed 9 Dec · next decision 10 February 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to Sept quarter · RBNZ expects 4.3% for Dec quarter, due 27 Jan"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "Sept quarter · highest in about 11 years"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.93/L",
+        "note": "Gaspy national average (21 Dec, $2.927) · down 20.9c over 28 days"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Reserve Bank Governor says the weak kiwi makes inflation harder to beat",
+        "summary": "Anna Breman told Bloomberg the low NZ dollar is a concern with inflation already high, and the risk grows the longer it lasts; the kiwi hit a 17-year low near 53 US cents last week after weak GDP. She said gradual rate rises are still appropriate and the bank would only intervene in the currency to curb extreme moves.",
+        "why": "More rate hikes would raise the cost of any business loan or vehicle finance, and a weak dollar keeps imported fuel and gear expensive.",
+        "source": {
+          "name": "investingLive",
+          "url": "https://investinglive.com/central-banks/rbnz-s-breman-says-kiwi-dollar-s-17-year-low-complicates-the-inflation-fight/"
+        }
+      },
+      {
+        "headline": "$400 Christmas lunch shows households cutting back on extras",
+        "summary": "Christmas lunch for 12 is costing around $400, up 3%, with onions up 61% and potatoes 15%, while a Westpac survey found 32% of households plan to spend less this holiday season. Supermarket suppliers' December–January price freeze is expected to lift, so more food price rises could land in January.",
+        "why": "When households tighten up, optional services like window cleaning are easy to delay, so a value-focused January offer could help keep bookings steady.",
+        "source": {
+          "name": "B2B News",
+          "url": "https://b2bnews.co.nz/news/christmas-lunch-hits-400-as-retail-braces-for-january/"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Safari can now tell websites not to sell your data",
+      "summary": "Apple's 27.3 updates, released on 14 December, added a Global Privacy Control setting to Safari that asks every site not to sell or share a visitor's data. It's off by default, and in some US states sites are legally required to honour it.",
+      "why": "Privacy settings like this mean fewer tracked visitors, so lean on things you own, like Google reviews, repeat-customer texts and your own contact list, rather than retargeting ads alone.",
+      "source": {
+        "name": "MacRumors",
+        "url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/"
+      }
+    },
+    {
+      "headline": "Brandlight skips the media buy and wins on LinkedIn with an AI-made Christmas short",
+      "summary": "AI visibility firm Brandlight released a comedy short casting ChatGPT, Claude, Grok, Gemini and Google Search as characters picking a child's Christmas present, made with AI tools. Instead of paying for media it shared the film mainly on LinkedIn, where one employee's post drew more than 1,000 reactions and nearly 150 comments.",
+      "why": "You don't need an ad budget to get reach: a short, funny video posted from your and your brother's own accounts can outperform a paid post.",
+      "source": {
+        "name": "MediaBrief",
+        "url": "https://mediabrief.com/brandlight-lets-five-ais-loose-on-christmas-shopping/"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today, Christmas Eve and Christmas Day look fine and mostly dry, so Wednesday and Thursday are the best working days. Cloud builds over the weekend and showers are more likely by Monday 28. Temperatures from Yr, rain chances from Temperatures.com; MetService has today fine with southwesterlies, 22°/14°.",
+    "days": [
+      {
+        "day": "Wed",
+        "high": 23,
+        "low": 15,
+        "rain": 9
+      },
+      {
+        "day": "Thu",
+        "high": 22,
+        "low": 14,
+        "rain": 9
+      },
+      {
+        "day": "Fri",
+        "high": 24,
+        "low": 17,
+        "rain": 12
+      },
+      {
+        "day": "Sat",
+        "high": 27,
+        "low": 17,
+        "rain": 24
+      },
+      {
+        "day": "Sun",
+        "high": 24,
+        "low": 19,
+        "rain": 26
+      },
+      {
+        "day": "Mon",
+        "high": 24,
+        "low": 19,
+        "rain": 42
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$141.44",
+      "direction": "down",
+      "note": "Monday 21 Dec close, up 0.2%; fell about 5% before Tuesday's open after the House chip export vote"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$71.85",
+      "direction": "up",
+      "note": "Tuesday 22 Dec close, up $2.58 or 3.7%; a key driver of the NZX 50's record"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.9c",
+      "direction": "up",
+      "note": "Tuesday 22 Dec, up 0.4%; Breman's comments gave the kiwi some support"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.93/L",
+      "direction": "down",
+      "note": "Gaspy average (21 Dec, $2.927), down 20.9c over 28 days"
+    }
+  ],
+  "term": {
+    "term": "Imported inflation",
+    "definition": "Price rises that come from overseas, either because goods cost more abroad or because a weaker local currency makes imports more expensive. NZ imports all its refined fuel and plenty of equipment, so a falling kiwi feeds straight into local prices.",
+    "example": "RBNZ Governor Anna Breman warned that the longer the NZ dollar stays near 53 US cents, the bigger the risk to inflation, a textbook case of imported inflation through dearer fuel and other imports."
+  }
+}
