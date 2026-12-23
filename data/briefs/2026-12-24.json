@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-24",
+  "edition": "Thursday 24 December 2026",
+  "updated": "6:25am NZDT",
+  "summary": [
+    "The NZX 50 edged up 1.88 points to a record close of 14,494.34 on Wednesday, ahead of a half-day Christmas Eve session today; Wall Street slipped on Tuesday as Nvidia fell 4.6% after S&P cut its credit rating.",
+    "Christopher Luxon has promised a fuller coalition update before Christmas, with talks set to pause on Christmas Day and Boxing Day and resume on 27 December.",
+    "Russia's 48-hour Christmas ceasefire in Ukraine is due to start today, after strikes on Wednesday killed at least 16 people."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,494.34",
+        "change_pct": 0.01,
+        "note": "Wednesday 23 Dec close · up 1.88 points to a fresh record close; NZX trades a half day today (10am–12:45pm)"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,318.07",
+        "change_pct": -0.42,
+        "note": "Tuesday 22 Dec US close · ended a four-day winning run; Wednesday's session ends 10am NZ time and was little changed in early trade"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,745.98",
+        "change_pct": -1.08,
+        "note": "Tuesday 22 Dec US close · fell below 25,000 as the chip index dropped 4.6%"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,781.23",
+        "change_pct": -0.04,
+        "note": "Tuesday 22 Dec US close · almost flat; slightly higher in early Wednesday trade"
+      },
+      {
+        "name": "ASX 200",
+        "value": "8,968.5",
+        "change_pct": 0.88,
+        "note": "Wednesday 23 Dec close · fifth straight gain, led by energy and rare earths miner Lynas (+5.8%)"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.5389",
+        "change_pct": 0.28,
+        "note": "Wednesday 23 Dec (RBNZ rate 0.53885, up from 0.53735) · still close to its recent 17-year low"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "NZX 50 inches to another record ahead of Christmas Eve half-day",
+        "summary": "The S&P/NZX 50 rose just 1.88 points to 14,494.34 on Wednesday, enough for a third straight record close in thin pre-holiday trade. Napier Port led with a 2.5% gain while Mainfreight gave back 1.5% to $70.75 and Pacific Edge fell 2.9%.",
+        "why": "Low-volume holiday trading can make prices jumpier than usual, so it's not a great week to make big moves in your own share or KiwiSaver portfolio.",
+        "source": {
+          "name": "The Bottom Line",
+          "url": "https://www.thebottomline.co.nz/nzx-50-inches-into-the-green-amid-trumps-ambivalence-to-export-curbs/"
+        }
+      },
+      {
+        "headline": "Nvidia slides 4.6% after S&P cuts its credit rating",
+        "summary": "S&P Global Ratings lowered Nvidia's long-term credit rating from AA to AA- with a negative outlook, citing possible export control breaches, investigations and oversight concerns, while saying its finances remain solid. Nvidia closed at US$134.93 on Tuesday, the chip index fell 4.6% and the Nasdaq dropped 1.08%.",
+        "why": "It's a live example of how a credit rating change and political risk can hit even the world's most valuable companies, handy for your finance papers.",
+        "source": {
+          "name": "TechFlow",
+          "url": "https://www.techflowpost.com/en-US/article/36338/us-stocks-dec-23-nasdaq-falls-1-08-nvidia-downgraded-sox-drops-4-57"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Luxon's promised coalition update due before Christmas",
+      "summary": "Caretaker Prime Minister Christopher Luxon had not announced a deal by Wednesday, but has promised a fuller update on negotiations with ACT, NZ First and Opportunity before the Christmas break. He has said talks would pause on Christmas Day and Boxing Day and pick up again on 27 December if no agreement is reached.",
+      "why": "A government formed in late December or January means 2027 tax and business policy settings stay unclear for a few more weeks.",
+      "source": {
+        "name": "NZ Herald (via Khanlist)",
+        "url": "https://khanlist.com/story/election-2026-luxon-yet-to-announce-success-on-coalition-d6c96d3c"
+      }
+    },
+    {
+      "headline": "Opportunity says first phase of its talks with National is done",
+      "summary": "Opportunity leader Qiulae Wong said negotiations with National had completed 'phase one', with policy details worked through between the two parties. National is pursuing separate agreements with each of its three potential partners rather than a single four-party deal.",
+      "why": "Opportunity's policy wins could shape areas like tax and economic policy, which affect both your business costs and the economy you're studying.",
+      "source": {
+        "name": "Stuff",
+        "url": "https://www.stuff.co.nz/politics/361073893/christopher-luxon-promises-fulsome-coalition-update-christmas"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "Russia pounds Ukraine hours before Christmas ceasefire",
+      "summary": "Russian missiles and drones killed at least 16 people across Ukraine on Wednesday, including five in Kyiv and a mother and two daughters in Zaporizhzhia, AP reported. The first of three US-brokered 48-hour holiday ceasefires is due to begin on 24 December, and the Kremlin says it will observe it if Ukraine does.",
+      "why": "Whether the truces hold will shape global energy and market sentiment heading into 2027, which feeds into fuel prices and your investments.",
+      "source": {
+        "name": "The Tech Pencil (World Report)",
+        "url": "https://thetechpencil.com/article/world-report-2026-12-23"
+      }
+    },
+    {
+      "headline": "Trump says no immediate plan to strike Iran after meeting Israel's new PM",
+      "summary": "After hosting Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, President Trump said he had no immediate plans for another attack on Iran, and the two agreed to coordinate on curbing Iran's weapons programmes. Eisenkot also said Israel would seek talks with Syria.",
+      "why": "Less risk of fresh strikes on Iran could ease pressure on oil prices, which matters for what you pay to fuel the van.",
+      "source": {
+        "name": "Democracy Now!",
+        "url": "https://www.democracynow.org/2026/12/23/headlines"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on Wed 9 Dec · next decision 10 February 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to Sept quarter · RBNZ expects 4.3% for Dec quarter, due 27 Jan"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "Sept quarter · highest in about 11 years"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.93/L",
+        "note": "Gaspy national average (23 Dec, $2.926) · down 7.55c over 28 days"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Cyber attacks hit insurer FMG and two health providers",
+        "summary": "Rural insurer FMG said on 23 December that some client information had been affected in a cyber attack, though its core insurance, banking and credit card systems were not accessed. Medical imaging group RHCNZ, which runs Auckland Radiology, and Oceania Healthcare also said they had been targeted, adding to a run of December breaches including Woolworths.",
+        "why": "Small businesses get targeted too, so turn on two-factor login for your email, bank and booking tools before the holiday slowdown.",
+        "source": {
+          "name": "RNZ",
+          "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks"
+        }
+      },
+      {
+        "headline": "Fund manager flags 'recovery becomes an inflation problem' as a 2027 risk",
+        "summary": "Harbour Asset Management's 2027 outlook warns NZ growth could pick up before inflation is back near the Reserve Bank's 2% midpoint, forcing more rate hikes than markets expect. It also sees a possible turning point for company profits, since firms cut costs during the downturn.",
+        "why": "If rates keep rising, borrowing for a second van or new gear gets dearer, so price in higher finance costs when planning 2027 growth.",
+        "source": {
+          "name": "interest.co.nz",
+          "url": "https://www.interest.co.nz/investing/141610/harbour-asset-management-looks-ahead-2027-keeping-their-distance-usual-focus-tail"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google Performance Max now pulls photos from your website by default",
+      "summary": "Since 4 December, new Performance Max campaigns automatically use images from an advertiser's website in ads unless the setting is switched off at setup. Separately, Google has fixed a bug that hid some phone-call leads from location ads for months, and those missed calls can't be recovered in reports.",
+      "why": "Check every photo on coastalclearwindows.co.nz is one you'd be happy to see in an ad, and compare your call log against Google's numbers for July to December.",
+      "source": {
+        "name": "Merit Media",
+        "url": "https://www.meritmedia.com/post/weekly-updates-from-the-ad-nerds-december-14-2026"
+      }
+    },
+    {
+      "headline": "Survey: 74% of people prefer human-made ads to AI ones",
+      "summary": "An October survey of 1,100 US adults by Ideally found 74% preferred a human-created ad, and 32% said ads recalling happy memories made them more likely to buy. This season's standout holiday ads leaned on real people and nostalgia, from Starbucks' hand-drawn cup animation to Walmart's Muppets remake.",
+      "why": "Real before-and-after photos and short clips of you and your brother on the job are likely to land better than polished AI-generated posts.",
+      "source": {
+        "name": "DesignRush",
+        "url": "https://news.designrush.com/15-best-holiday-ads-2026"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Christmas Eve through Sunday 27 look mostly dry and warm, so today and Sunday are the best working days around the holidays. Showers become likely on Monday 28 and Tuesday 29, so book outdoor jobs earlier. Temperatures from Yr, rain chances from AccuWeather.",
+    "days": [
+      {
+        "day": "Thu",
+        "high": 26,
+        "low": 12,
+        "rain": 2
+      },
+      {
+        "day": "Fri",
+        "high": 27,
+        "low": 15,
+        "rain": 1
+      },
+      {
+        "day": "Sat",
+        "high": 24,
+        "low": 16,
+        "rain": 25
+      },
+      {
+        "day": "Sun",
+        "high": 24,
+        "low": 18,
+        "rain": 5
+      },
+      {
+        "day": "Mon",
+        "high": 27,
+        "low": 16,
+        "rain": 66
+      },
+      {
+        "day": "Tue",
+        "high": 26,
+        "low": 17,
+        "rain": 75
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$134.93",
+      "direction": "down",
+      "note": "Tuesday 22 Dec close, down 4.6% after S&P cut its credit rating to AA-"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$70.75",
+      "direction": "down",
+      "note": "Wednesday 23 Dec close, down 1.5% after Tuesday's 3.7% jump"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.9c",
+      "direction": "up",
+      "note": "Wednesday 23 Dec (RBNZ 0.53885), up about 0.3% as the kiwi extends its bounce"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.93/L",
+      "direction": "down",
+      "note": "Gaspy average (23 Dec, $2.926), down 7.55c over 28 days"
+    }
+  ],
+  "term": {
+    "term": "Credit rating",
+    "definition": "A grade from an agency like S&P, Moody's or Fitch on how likely a company or government is to repay its debts, from AAA (safest) downwards. A lower rating usually means lenders charge more to lend to that borrower, and can knock its share price.",
+    "example": "S&P cut Nvidia's long-term credit rating from AA to AA- with a negative outlook, citing possible export control breaches, and the shares fell 4.6% that day."
+  }
+}
