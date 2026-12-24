@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-25",
+  "edition": "Friday 25 December 2026",
+  "updated": "6:20am NZDT",
+  "summary": [
+    "Merry Christmas! There's no coalition deal yet: Christopher Luxon says the four parties have worked through almost 600 policy commitments, and talks resume on 27 December. The new Parliament must open before 14 January.",
+    "Markets went into the break on a high. The NZX 50 posted a sixth straight gain to 14,513 and touched a record intraday, and on Wall Street the Dow closed back above 50,000 as Nvidia bounced 4.4%.",
+    "The US and China have extended their trade truce by six months to 10 July 2027, while Ukraine's two-day Christmas ceasefire with Russia was largely holding on Thursday."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,513.00",
+        "change_pct": 0.13,
+        "note": "Thursday 24 Dec half-day close · up 18.66 points after touching a record 14,542.34 intraday; up 1.4% for the week. NZX is shut today and Monday 28 Dec"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,378.44",
+        "change_pct": 0.82,
+        "note": "Wednesday 23 Dec US close · Thursday's half-day session ends 7am NZ time, so its result isn't in yet; US markets are shut on Christmas Day"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,028.96",
+        "change_pct": 1.14,
+        "note": "Wednesday 23 Dec US close · back above 25,000 as chip stocks bounced back from Tuesday's sell-off"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,106.46",
+        "change_pct": 0.65,
+        "note": "Wednesday 23 Dec US close · up 325 points, closing back above 50,000"
+      },
+      {
+        "name": "ASX 200",
+        "value": "9,026.9",
+        "change_pct": 0.65,
+        "note": "Thursday 24 Dec close (early finish) · sixth straight gain and first close above 9,000 since 10 Dec; reopens Tuesday 29 Dec"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.5379",
+        "change_pct": -0.18,
+        "note": "Thursday 24 Dec (RBNZ rate 0.53790, down from 0.53885) · near its recent 17-year low"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "NZX 50 notches a sixth straight gain in its Christmas Eve half-day",
+        "summary": "The S&P/NZX 50 rose 18.66 points to 14,513 on Thursday after briefly hitting a record 14,542.34 in a shortened session that swung between gains and losses. Serko led with a 4% gain to $1.435, while Genesis Energy fell 2% and Ebos slipped 1.9%.",
+        "why": "The index finished the week up 1.4%, a good real-world example of the 'Santa rally' pattern for your finance papers. Thin holiday trading means you shouldn't read too much into it, though.",
+        "source": {
+          "name": "The Bottom Line",
+          "url": "https://www.thebottomline.co.nz/nzx-50-gains-for-sixth-day-as-santa-rally-continues/"
+        }
+      },
+      {
+        "headline": "Nvidia bounces 4.4% and the Dow tops 50,000 again",
+        "summary": "Nvidia closed at US$140.81 on Wednesday, recovering much of Tuesday's 4.6% drop. Reports of a US$250 billion SpaceX chip order and easing worries about export bans helped. The rebound lifted the Nasdaq 1.1%, and the Dow closed back above 50,000 as falling oil prices also helped.",
+        "why": "It shows how quickly sentiment can flip on one big stock, so it helps to judge your own investments over months rather than a single bad day.",
+        "source": {
+          "name": "Yahoo Finance (Motley Fool)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "No coalition deal before Christmas, Luxon confirms",
+      "summary": "In a Christmas Eve statement, caretaker Prime Minister Christopher Luxon said National, ACT, NZ First and Opportunity had made real progress but did not yet have a deal. He said the parties had worked through almost 600 policy commitments and found significant common ground, with important issues still to settle. The caretaker government keeps running the country in the meantime.",
+      "why": "Tax, business and transport policy for 2027 won't be locked in until a deal is signed, so plan the business on current settings for now.",
+      "source": {
+        "name": "Otago Daily Times",
+        "url": "https://www.odt.co.nz/news/national/real-progress-but-no-coalition-deal-before-christmas-luxon-qb7g25z5"
+      }
+    },
+    {
+      "headline": "Talks resume 27 December, with Parliament due to open before 14 January",
+      "summary": "There is no legal deadline to form a government, but the new Parliament must open before 14 January. Luxon declined Labour leader Chris Hipkins' offer to open it before Christmas so MPs could be sworn in. ACT's David Seymour says he's confident of a deal, while talks between National and NZ First are reported to be further behind.",
+      "why": "The 14 January date gives a rough timeline for when a new government, and its first economic decisions, are likely to take shape.",
+      "source": {
+        "name": "NewsWire NZ",
+        "url": "https://newswire.co.nz/2026/12/no-coalition-deal-before-christmas-luxon-new-zealand-government-talks-resume/"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "Ukraine's Christmas truce with Russia largely holding",
+      "summary": "A US-brokered 48-hour ceasefire began late on 23 December (Kyiv time) and appeared to be largely holding on Thursday, AP reported, although both sides alleged some violations. It came hours after a Russian barrage killed 17 people. Two more truces are planned, for New Year and Orthodox Christmas, and European leaders are pushing for an unbroken ceasefire through 8 January.",
+      "why": "Signs of a lasting pause in the war could calm energy markets, which flows through to fuel prices and the wider economy in 2027.",
+      "source": {
+        "name": "AP (via ClickOrlando)",
+        "url": "https://www.clickorlando.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/"
+      }
+    },
+    {
+      "headline": "US and China extend their trade truce to July 2027",
+      "summary": "Treasury Secretary Scott Bessent said on Wednesday that the US and China had agreed to extend their trade truce, known as the Busan Agreement, by six months to 10 July 2027. It keeps tariffs capped and Chinese rare earth exports flowing. The fight over US chip export rules remains unresolved.",
+      "why": "China is one of NZ's biggest export markets, so a calmer US-China trade picture supports NZ growth and the share market.",
+      "source": {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on Wed 9 Dec · next decision 10 February 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to Sept quarter · RBNZ expects 4.3% for Dec quarter, due 27 Jan"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "Sept quarter · highest in about 11 years"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.87/L",
+        "note": "Gaspy national average (24 Dec, $2.873) · down 17.98c over 28 days"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Petrol slides about 18c a litre in four weeks heading into the holidays",
+        "summary": "Gaspy's national average for 91 was $2.873 a litre on 24 December, down 17.98 cents (5.9%) over 28 days. The cheapest stations it listed, all in the Wellington region, were under $2.50. That's well down from the record of around $3.52 that Gaspy reported in early October.",
+        "why": "Cheaper fuel lowers the cost of every job you drive to, and Gaspy is worth checking before filling the van over the break.",
+        "source": {
+          "name": "Gaspy",
+          "url": "https://www.gaspy.nz/stats.html"
+        }
+      },
+      {
+        "headline": "Business confidence 'holding up' despite rate hike and no new government",
+        "summary": "ANZ's December Business Outlook showed confidence easing 3 points to +54.3, and expected own activity slipped to 45.7. Chief economist Sharon Zollner said that counts as holding up, given the election uncertainty and the OCR hike. ANZ's new regional heatmap shows conditions looking up in Auckland, while firms' cost expectations stay high.",
+        "why": "A brighter Auckland outlook is good for home and property spending, which includes window and gutter cleaning. Still, expect your own costs to keep rising.",
+        "source": {
+          "name": "interest.co.nz",
+          "url": "https://interest.co.nz/business/141582/despite-ocr-hike-global-drama-and-no-new-nz-government-business-confidence-holding"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google's December core update is done, and a January one is already announced",
+      "summary": "Google says its December 2026 core update ran from 2 to 18 December and changes how relevant content ranks, including for longer questions and personalised results. Google has also pre-announced a January 2027 core update, with no start date yet.",
+      "why": "Wait a week after an update ends before comparing coastalclearwindows.co.nz traffic in Search Console. Then make sure your suburb and service pages answer the questions customers actually ask.",
+      "source": {
+        "name": "Search Engine Journal",
+        "url": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/"
+      }
+    },
+    {
+      "headline": "Meta's Muse for Small Business now reviews your ads and suggests budget moves",
+      "summary": "Since 10 December, Meta's Muse assistant can link a business's Instagram, Facebook Pages and ad accounts in one step. It points out which ads are working, which creative to refresh and where to put budget, and connects to tools such as Xero and HubSpot. Meta says nothing is published or spent without your approval, but its listed markets (US, Canada, UK, EU and Australia) don't include NZ yet.",
+      "why": "Even without Muse, the same habit works: each month, check which of your Facebook or Instagram ads bring in quotes and move spend to the winners.",
+      "source": {
+        "name": "Nexo Haven",
+        "url": "https://nexohaven.com/meta-ads-updates/"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Christmas Day through Sunday look mostly dry and warm, so Saturday and Sunday are the best days to fit in outdoor jobs before the New Year week. Rain is likely on Monday 28, with showers lingering through Tuesday and Wednesday, so keep those days flexible. Temperatures from Yr; rain chances from WeatherNZ (Fri) and AccuWeather (Sat–Wed).",
+    "days": [
+      {
+        "day": "Fri",
+        "high": 26,
+        "low": 16,
+        "rain": 4
+      },
+      {
+        "day": "Sat",
+        "high": 25,
+        "low": 17,
+        "rain": 25
+      },
+      {
+        "day": "Sun",
+        "high": 23,
+        "low": 17,
+        "rain": 25
+      },
+      {
+        "day": "Mon",
+        "high": 26,
+        "low": 16,
+        "rain": 84
+      },
+      {
+        "day": "Tue",
+        "high": 25,
+        "low": 18,
+        "rain": 64
+      },
+      {
+        "day": "Wed",
+        "high": 26,
+        "low": 18,
+        "rain": 55
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$140.81",
+      "direction": "up",
+      "note": "Wednesday 23 Dec close, up 4.4% on SpaceX order reports after Tuesday's credit-rating slide"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$70.75",
+      "direction": "down",
+      "note": "Latest confirmed close (Wed 23 Dec), down 1.5%; Christmas Eve price not reported"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.8c",
+      "direction": "down",
+      "note": "Thursday 24 Dec (RBNZ 0.53790), down about 0.2% and still near its 17-year low"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.87/L",
+      "direction": "down",
+      "note": "Gaspy average (24 Dec, $2.873), down 17.98c over 28 days"
+    }
+  ],
+  "term": {
+    "term": "Liquidity",
+    "definition": "How easily something can be bought or sold quickly without moving its price much. When there are plenty of buyers and sellers, liquidity is high. In thin holiday trading it drops, so a few orders can push prices around more than usual.",
+    "example": "Nvidia traded about 204 million shares on 23 December against a 30-day average of roughly 347 million. The NZX's Christmas Eve session was cut short at 12:45pm, which is why traders warn against reading too much into holiday-week moves."
+  }
+}
