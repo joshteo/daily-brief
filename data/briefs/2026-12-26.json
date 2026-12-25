@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-26",
+  "edition": "Saturday 26 December 2026",
+  "updated": "6:30am NZDT",
+  "summary": [
+    "Wall Street's Santa rally continued in Thursday's Christmas Eve half-day: the S&P 500 rose 0.7% to its highest close since mid-November, and the Dow added 433 points to 50,539.",
+    "Coalition talks between National, ACT, NZ First and Opportunity are on a short Christmas break and resume tomorrow, 27 December. ACT's David Seymour says some difficult issues remain but he's confident of a deal.",
+    "Ukraine and Russia traded accusations of violations during the Christmas truce, and Finland now says the object it shot down on Wednesday was most likely a Russian cruise missile."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,513.00",
+        "change_pct": 0.13,
+        "note": "Thursday 24 Dec half-day close · record close, up 1.4% for the week. NZX is shut Monday 28 Dec and reopens Tuesday 29 Dec"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,430.93",
+        "change_pct": 0.71,
+        "note": "Thursday 24 Dec US half-day close · highest close since mid-November; US markets were shut on Christmas Day"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187.15",
+        "change_pct": 0.63,
+        "note": "Thursday 24 Dec US half-day close · up 158 points"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,539.15",
+        "change_pct": 0.86,
+        "note": "Thursday 24 Dec US half-day close · up 432.69 points, a second straight winning week"
+      },
+      {
+        "name": "ASX 200",
+        "value": "9,026.9",
+        "change_pct": 0.65,
+        "note": "Thursday 24 Dec close (early finish) · sixth straight gain; reopens Tuesday 29 Dec"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.5386",
+        "change_pct": 0.2,
+        "note": "Thursday 24 Dec, late in the day (Google Finance) · bounced as the US dollar slipped, but still near its 17-year low"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Wall Street's Santa rally rolls on in the Christmas Eve half-day",
+        "summary": "In a session that ended at 1pm New York time, the Dow rose 432.69 points (0.86%) to 50,539.15 and the S&P 500 gained 0.71% to 7,430.93, its best close since mid-November. The extended US-China trade truce and renewed appetite for AI and energy shares drove the gains, with Nvidia up 0.7% to US$141.83.",
+        "why": "The 'Santa Claus rally' window runs into the first days of January, so it's a live example to watch for your finance papers. Thin holiday volumes can exaggerate moves either way, though.",
+        "source": {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
+        }
+      },
+      {
+        "headline": "Oil steadies near US$90 despite fresh tanker attacks around Hormuz",
+        "summary": "Brent crude settled 15 cents higher at US$90.80 a barrel on Christmas Eve, and US crude slipped to US$80.93, after both fell more than 3% the day before. New attacks on ships were reported off Oman, and Iran claimed several more tankers had struck mines, but Brent is still on track for a gain of about 48% this year.",
+        "why": "NZ imports all its fuel, so oil holding around US$90 while the Kiwi stays weak limits how much further pump prices can fall in the new year.",
+        "source": {
+          "name": "EnergyNow",
+          "url": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Coalition talks resume tomorrow after a short Christmas pause",
+      "summary": "Negotiating teams from National, ACT, NZ First and Opportunity have taken Christmas Day and Boxing Day off and are due back at the table on 27 December. Caretaker Prime Minister Christopher Luxon said on Christmas Eve that the parties had worked through almost 600 policy commitments but did not yet have a deal.",
+      "why": "The sooner a government is formed, the sooner tax, business and transport settings for 2027 become clear for planning the business.",
+      "source": {
+        "name": "RNZ",
+        "url": "https://www.rnz.co.nz/news/politics/3337920/real-progress-but-no-coalition-deal-before-christmas"
+      }
+    },
+    {
+      "headline": "Seymour says 'difficult issues' remain but expects a deal",
+      "summary": "ACT leader David Seymour said the parties still had work to do and some difficult issues to settle, but there was a lot they agreed on and he remained confident of reaching a deal. He said ACT had spent the week in Wellington working through the detail with National and talking to the other parties.",
+      "why": "Watch for which policies each party secures once a deal is announced; that's what will shape the economic picture for your studies and the business.",
+      "source": {
+        "name": "1News",
+        "url": "https://www.1news.co.nz/2026/12/24/coalition-talks-on-xmas-break-as-seymour-says-difficult-issues-remain/"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "Russia and Ukraine trade accusations over the Christmas truce",
+      "summary": "Russia and Ukraine accused each other of multiple violations during the first of three planned holiday pauses in fighting, Reuters reported on Christmas Day. Ukraine and its allies are calling on Russia to extend the truce into January, with further pauses planned for New Year and Orthodox Christmas.",
+      "why": "Whether the pauses hold or collapse feeds into energy markets, which affects fuel prices and inflation in NZ.",
+      "source": {
+        "name": "Yahoo News (Reuters/AFP)",
+        "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-25th-110015156.html"
+      }
+    },
+    {
+      "headline": "Finland says the object it shot down was likely a Russian cruise missile",
+      "summary": "Finnish jets brought down an unmanned object over central Finland on Wednesday, the first time Finland has fired on a hostile target inside its borders since World War II. On Friday, President Alexander Stubb said it was believed to be a Russian cruise missile launched from an aircraft, but that there were no grounds to assume it was a deliberate act against Finland.",
+      "why": "Security scares on NATO's eastern edge add to global risk sentiment, which tends to push investors toward the US dollar and away from currencies like the Kiwi.",
+      "source": {
+        "name": "Yahoo News (AFP/Reuters)",
+        "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-25th-110015324.html"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on Wed 9 Dec · next decision 10 February 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to Sept quarter · RBNZ expects 4.3% for Dec quarter, due 27 Jan"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "Sept quarter · highest in about 11 years"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.87/L",
+        "note": "Gaspy national average (24 Dec, $2.873) · down 17.98c over 28 days"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Boxing Day sales kick off today, with the public holiday on Monday",
+        "summary": "Boxing Day falls on a Saturday this year, so shops can open as normal and most sales start today, while the public holiday shifts to Monday 28 December for many workers. Consumer rights under the Consumer Guarantees Act still apply to sale items, even if a store sign says otherwise.",
+        "why": "If you pay anyone to help on jobs, Monday is the public holiday to plan around. Last year's Boxing Day card spending fell 12.4%, so watch whether shoppers are any keener this time.",
+        "source": {
+          "name": "NZ Times",
+          "url": "https://nztimes.nz/boxing-day-sales-nz/"
+        }
+      },
+      {
+        "headline": "Veggie prices up sharply on a year ago, but eggs are cheaper",
+        "summary": "Stuff's tracking of 32 everyday costs shows brown onions up 96% and Agria potatoes up 55% on December 2025, with red kumara up 53%. Free-range eggs have bucked the trend, falling 13% to about $6.30 a half-dozen, while takeaways such as fish and chips are far dearer than a decade ago.",
+        "why": "Food costs feed straight into the CPI figure due 27 January, which will shape whether the RBNZ hikes again in February.",
+        "source": {
+          "name": "Stuff",
+          "url": "https://www.stuff.co.nz/money/361072779/heres-how-much-more-your-christmas-lunch-and-festivities-will-cost-you-2026"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google: new Business Profiles can take up to 30 days to show up properly",
+      "summary": "Google updated its help pages to say a new or recently verified Business Profile can take up to 30 days to appear consistently in Search and Maps. It also repeats that local ranking depends mainly on relevance, distance and prominence, and that its support team cannot change rankings manually.",
+      "why": "If you change Coastal Clear's profile, address or service area over the break, don't panic if it drops out for a few weeks. Keep collecting reviews and keep your service areas accurate, because those feed prominence and relevance.",
+      "source": {
+        "name": "Stellar Media Marketing",
+        "url": "https://www.stellarmediamarketing.com/post/stellar-weekly-digest-december-18-2026"
+      }
+    },
+    {
+      "headline": "TikTok tests 'Promi', an AI coach for running promotions",
+      "summary": "TikTok is testing Promi, an AI assistant inside the app's Promote section that answers questions about ad goals, budget and performance and gives account-specific advice. It was spotted by an app researcher, and TikTok hasn't announced it officially yet, so availability may be patchy.",
+      "why": "If it reaches NZ, it could make boosting a before-and-after cleaning video cheaper to test without learning a full ads manager.",
+      "source": {
+        "name": "Social Media Today",
+        "url": "https://www.socialmediatoday.com/news/tiktok-adds-ai-powered-promotions-agent/885990/"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today and Sunday look mostly dry and warm, so they're the best days for outdoor window and gutter jobs. Showers are likely from Monday 28 through Thursday 31, so keep that week flexible and aim for gaps between showers. Temperatures from Yr; rain chances from AccuWeather.",
+    "days": [
+      {
+        "day": "Sat",
+        "high": 25,
+        "low": 17,
+        "rain": 25
+      },
+      {
+        "day": "Sun",
+        "high": 23,
+        "low": 17,
+        "rain": 5
+      },
+      {
+        "day": "Mon",
+        "high": 26,
+        "low": 16,
+        "rain": 66
+      },
+      {
+        "day": "Tue",
+        "high": 25,
+        "low": 18,
+        "rain": 75
+      },
+      {
+        "day": "Wed",
+        "high": 26,
+        "low": 18,
+        "rain": 57
+      },
+      {
+        "day": "Thu",
+        "high": 27,
+        "low": 18,
+        "rain": 55
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$141.83",
+      "direction": "up",
+      "note": "Thursday 24 Dec half-day close, up 0.7%, adding to Wednesday's 4.4% rebound"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$70.80",
+      "direction": "flat",
+      "note": "Thursday 24 Dec, up 5c (0.1%) per Trading Economics (indicative, not an official exchange price)"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.9c",
+      "direction": "up",
+      "note": "Thursday 24 Dec (0.5386), up 0.2% as the US dollar slipped; still near its 17-year low"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.87/L",
+      "direction": "down",
+      "note": "Gaspy average (24 Dec, $2.873), down 17.98c over 28 days"
+    }
+  ],
+  "term": {
+    "term": "Backwardation",
+    "definition": "When a commodity's price for delivery soon is higher than its price for delivery later. It usually signals that buyers need the product now, often because supply feels tight.",
+    "example": "On Christmas Eve the February Brent contract settled at US$90.80 a barrel, while the March contract traded around US$88.22. Traders are paying a premium for near-term oil while tanker attacks around Hormuz keep supply uncertain."
+  }
+}
