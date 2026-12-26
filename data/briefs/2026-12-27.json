@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-27",
+  "edition": "Sunday 27 December 2026",
+  "updated": "6:25am NZDT",
+  "summary": [
+    "Coalition talks between National, ACT, NZ First and Opportunity resume today after the Christmas break. National is said to be close to deals with ACT and Opportunity, but further apart with NZ First.",
+    "Trump says he will sign the AI chip export bill, which he must act on by 1 January, and China has again threatened countermeasures. Nvidia closed the US week at US$141.83.",
+    "Russia struck Kyiv about an hour after the 48-hour Christmas truce ended, killing one person and cutting power, water and heat to parts of the city."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,513.00",
+        "change_pct": 0.13,
+        "note": "Thursday 24 Dec half-day close · record close, up 4.1% in December so far. NZX reopens Tuesday 29 Dec"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,430.93",
+        "change_pct": 0.71,
+        "note": "Thursday 24 Dec US half-day close · no US trading on Christmas Day; Wall Street reopens Monday 28 Dec (NZ Tuesday morning)"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187.15",
+        "change_pct": 0.63,
+        "note": "Thursday 24 Dec US half-day close · up 158.19 points"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,539.15",
+        "change_pct": 0.86,
+        "note": "Thursday 24 Dec US half-day close · up 432.69 points, second straight winning week"
+      },
+      {
+        "name": "ASX 200",
+        "value": "9,026.9",
+        "change_pct": 0.65,
+        "note": "Thursday 24 Dec close (early finish) · first close above 9,000 since 10 Dec; reopens Tuesday 29 Dec"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.5384",
+        "change_pct": 0.13,
+        "note": "Christmas Eve trading (investingLive) · edged up as the US dollar slipped; still near its lowest since March 2009"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "NZX 50 heads into the break at a record, on track for its best month since May 2025",
+        "summary": "The NZX 50 rose 0.1% to 14,513 in Thursday's shortened session after touching an intraday record of 14,542, leaving it up 4.1% for December and 7.1% for the year. Eroad jumped 18% to $1 after rejecting an unsolicited bid from Constellation Software of $1.05 to $1.10 a share as too low.",
+        "why": "Only three trading days are left in 2026 (29-31 Dec), so this is a live example of a 'Santa rally' on the NZ market to watch for your finance papers.",
+        "source": {
+          "name": "The Bottom Line",
+          "url": "https://www.thebottomline.co.nz/nzx-50-gains-for-sixth-day-as-santa-rally-continues/"
+        }
+      },
+      {
+        "headline": "Trump will sign the chip export bill by 1 January; Nvidia ends the week flat",
+        "summary": "Nvidia closed Christmas Eve at US$141.83, up 0.72%, finishing the four-day week up just 0.43% after a 4.6% fall on Tuesday and a 4.4% rebound on Wednesday. Trump has said he won't veto the Export Controls Modernization Act and must act on it by 1 January, while China has threatened 'resolute countermeasures'.",
+        "why": "Tech-trade tension between the US and China can hit risk appetite and the Kiwi dollar, and China is NZ's biggest trading partner.",
+        "source": {
+          "name": "FinanceFeeds",
+          "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Coalition talks restart today after the Christmas pause",
+      "summary": "Negotiators from National, ACT, NZ First and Opportunity are due back at the table today, 27 December, with no deal yet after working through almost 600 policy commitments. 1News reported National was not far from agreements with ACT and Opportunity, while talks with NZ First were further behind and portfolio discussions had not formally begun.",
+      "why": "Until a government forms, tax, business and transport settings for 2027 stay uncertain, which matters when planning the business for the new year.",
+      "source": {
+        "name": "1News",
+        "url": "https://www.1news.co.nz/2026/12/24/no-govt-by-xmas-luxon-seymour-say-important-difficult-issues-remain/"
+      }
+    },
+    {
+      "headline": "Smaller parties want to see each other's deals before signing",
+      "summary": "The Post reports that both ACT and Opportunity want to see copies of the other parties' agreements with National before committing, with National drafting a separate deal with each party. NZ First had not said whether it would need the same, and Parliament must open by 14 January.",
+      "why": "This 'final hurdle' could add time even once draft deals are done, so expect the government's policy direction to become clear in January rather than straight away.",
+      "source": {
+        "name": "The Post",
+        "url": "https://www.thepost.co.nz/politics/361139849/final-hurdle-turning-government-negotiations-agreements"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "Russia strikes Kyiv an hour after the Christmas truce ends",
+      "summary": "Russia attacked Ukraine's capital with missiles and drones shortly after the 48-hour Christmas ceasefire ended on Friday night, killing one person, injuring 13 and cutting power, water and heat to parts of Kyiv. Two more holiday pauses are planned, for New Year and Orthodox Christmas.",
+      "why": "Whether the holiday truces hold feeds into global energy markets, and oil prices flow through to NZ fuel costs and inflation.",
+      "source": {
+        "name": "Yahoo News (Reuters)",
+        "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-26th-110015694.html"
+      }
+    },
+    {
+      "headline": "Congo's Ebola outbreak passes 7,000 deaths",
+      "summary": "The Ebola outbreak in the Democratic Republic of Congo has killed more than 7,000 people, government data showed on Saturday, as the disease outpaces efforts to contain it. The Bundibugyo-strain outbreak, declared in May, is already the largest in Congo's history.",
+      "why": "A spreading outbreak is a humanitarian crisis first, and also a risk to watch for regional trade and global health budgets.",
+      "source": {
+        "name": "Yahoo News (Reuters)",
+        "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-26th-110015694.html"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on Wed 9 Dec · next decision 10 February 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to Sept quarter · Dec quarter figure due 27 Jan"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "Sept quarter · highest in about 11 years"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.93/L",
+        "note": "Gaspy national average via NZ Fuel Watch (21 Dec) · MBIE week to 13 Dec $2.95, first time below $3"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Christmas dinner up only 2-3% this year, but the trip there costs more",
+        "summary": "Infometrics estimates a traditional Christmas roast for about 10 people costs around $284, roughly $9 more than last year, a much smaller rise than 2025's 12-18% jump. Potatoes are up 33% and onions have more than doubled, while butter, dried fruit and Christmas cake are cheaper.",
+        "why": "Slowing food inflation is good news ahead of the December-quarter CPI on 27 January, which helps decide whether the RBNZ hikes again in February.",
+        "source": {
+          "name": "Infometrics",
+          "url": "https://economics.infometrics.co.nz/article/2026-12-christmas-2026-just-desserts-but-the-trimmings-are-taking-a-bigger-bite"
+        }
+      },
+      {
+        "headline": "Petrol slips below $3 a litre, about 67c off October's record",
+        "summary": "Gaspy data published on 21 December put regular 91 at about $2.93 a litre and diesel at $2.65, with petrol down about 21c over four weeks. Stats NZ says petrol is still up 29.8% since supply disruptions began in February, and the RBNZ expects refined petrol prices to stay broadly near current levels into 2027.",
+        "why": "Lower fuel trims the running cost of the work vehicle, but don't budget for big further falls next year, especially with the Kiwi this weak.",
+        "source": {
+          "name": "The NZ Today",
+          "url": "https://thenztoday.co.nz/new-zealand-1334/"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google's call-only ads stop running in February 2027",
+      "summary": "Google is phasing out call-only ads, which stop serving in February 2027, and new Dynamic Search Ads can't be created from January. The replacement is a standard search ad with call assets, which shows your phone number alongside other ways to get in touch.",
+      "why": "If Coastal Clear runs or plans Google ads that push people to ring you, set up search ads with call assets now and test how fast you respond to calls and form leads.",
+      "source": {
+        "name": "Seafoam Media",
+        "url": "https://www.seafoammedia.com/thinking/brief/december-2026-marketing-news-trends-insights/"
+      }
+    },
+    {
+      "headline": "Meta's AI helper for small businesses now reviews ad results and has reached Australia",
+      "summary": "Meta's Muse for Small Business can now show which ads are working and suggest where to move budget, asking before it spends anything, and it can link a business's Instagram, Facebook Page and ad account in one step. It reached Australia in the 7-10 December rollout.",
+      "why": "If it lands in NZ, it could make running small Facebook and Instagram campaigns for the business quicker, but check its suggestions against your real cost per booked job.",
+      "source": {
+        "name": "AdsUploader",
+        "url": "https://adsuploader.com/blog/meta-ads-updates"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today is the pick of the week for outdoor window and gutter work: mostly dry and partly sunny. Showers and breezy westerlies are likely Monday to Thursday, with Wednesday the wettest, so keep that week flexible. New Year's Day looks the next good window. Today's figures from AccuWeather; Monday onward from WeatherWatch.",
+    "days": [
+      {
+        "day": "Sun",
+        "high": 24,
+        "low": 18,
+        "rain": 4
+      },
+      {
+        "day": "Mon",
+        "high": 25,
+        "low": 19,
+        "rain": 40
+      },
+      {
+        "day": "Tue",
+        "high": 24,
+        "low": 19,
+        "rain": 50
+      },
+      {
+        "day": "Wed",
+        "high": 24,
+        "low": 19,
+        "rain": 60
+      },
+      {
+        "day": "Thu",
+        "high": 25,
+        "low": 19,
+        "rain": 40
+      },
+      {
+        "day": "Fri",
+        "high": 26,
+        "low": 20,
+        "rain": 20
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$141.83",
+      "direction": "up",
+      "note": "Thursday 24 Dec half-day close, up 0.72%; flat for the week (+0.43%) as Trump says he'll sign the chip export bill"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$70.80",
+      "direction": "flat",
+      "note": "Thursday 24 Dec, up 5c (0.07%) per Trading Economics (indicative); NZX reopens Tuesday"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.8c",
+      "direction": "up",
+      "note": "Christmas Eve (0.5384), up 0.13% as the US dollar slipped; still near its lowest since March 2009"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.93/L",
+      "direction": "down",
+      "note": "Gaspy average (21 Dec), down about 21c over four weeks"
+    }
+  ],
+  "term": {
+    "term": "Unsolicited bid",
+    "definition": "An offer to buy a company that the buyer makes without being invited by the company's board. The board can reject it, negotiate a higher price, or recommend it to shareholders.",
+    "example": "On Christmas Eve, Eroad rejected an unsolicited, non-binding offer of $1.05 to $1.10 a share from Constellation Software as too low, yet its shares still jumped 18% to $1 because investors now see a possible buyer."
+  }
+}
