@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-28",
+  "edition": "Monday 28 December 2026",
+  "updated": "6:45am NZDT",
+  "summary": [
+    "Israel killed Hezbollah's military chief, Bilal Abu Issa, in a strike near Beirut, then hit eastern Lebanon in the heaviest attacks since this year's US-brokered ceasefire.",
+    "Coalition talks between National, ACT, NZ First and Opportunity are back on after Christmas with no deal yet, and NZ First has ruled newly elected MP Michael Laws out of any ministerial role.",
+    "It's the Boxing Day public holiday, so the NZX and ASX stay shut until Tuesday; Wall Street reopens tonight with Trump's 1 January deadline on the chip export bill hanging over Nvidia."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,513.00",
+        "change_pct": 0.13,
+        "note": "Thursday 24 Dec half-day close · fifth straight record close, up 7.3% over the year. Closed today; reopens Tuesday 29 Dec, half day on 31 Dec"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,430.93",
+        "change_pct": 0.71,
+        "note": "Thursday 24 Dec US half-day close · up 1.78% for the Christmas week. Wall Street reopens Monday 28 Dec (NZ Tuesday morning)"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187.15",
+        "change_pct": 0.63,
+        "note": "Thursday 24 Dec US half-day close · up 1.20% for the week despite a slide in chip stocks"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,539.15",
+        "change_pct": 0.86,
+        "note": "Thursday 24 Dec US half-day close · up 432.69 points, up 1.95% for the week"
+      },
+      {
+        "name": "ASX 200",
+        "value": "9,026.9",
+        "change_pct": 0.65,
+        "note": "Thursday 24 Dec close (early finish) · sixth straight gain, up 2.71% for the week; reopens Tuesday 29 Dec"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.5399",
+        "change_pct": 0.16,
+        "note": "Thin holiday trading, 26 Dec (Yahoo Finance) · still down about 7.5% on a year ago"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "NZX 50 sits at a record with only three trading days left in 2026",
+        "summary": "The NZX 50 closed Christmas Eve at 14,513, its fifth record close in a row, and is up about 7.3% over the past year. The market is shut today for the Boxing Day holiday, reopens Tuesday and has a half-day session on 31 December.",
+        "why": "A record close into a quiet, low-volume week is a good real-world case study for your finance papers on how thin holiday trading can exaggerate moves.",
+        "source": {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/new-zealand/stock-market"
+        }
+      },
+      {
+        "headline": "Nvidia faces the chip export bill deadline after a 38% quarterly slide",
+        "summary": "Nvidia closed Christmas Eve at US$141.83 and was down about 38% for the December quarter as of 23 December, after S&P Global cut its credit rating and Congress passed tighter AI chip export rules. Trump says he will sign the bill and must act by 1 January, making it the key event as US markets reopen.",
+        "why": "US-China tech tension can knock risk appetite and the Kiwi dollar, which feeds into what you pay for imported gear and fuel.",
+        "source": {
+          "name": "Kalkine",
+          "url": "https://kalkine.com/news/general-news/what-does-nvidia-nasdaqnvda-face-next-with-a-383-fourth-quarter-drop-and-an-export-bill-pending"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Coalition talks back on after the Christmas break, still no deal",
+      "summary": "Negotiators from National, ACT, NZ First and Opportunity were due back from 27 December after working through almost 600 policy commitments before Christmas. Talks between National and NZ First were reported to be further behind than those with ACT and Opportunity.",
+      "why": "Until a government forms, tax, transport and small-business settings for 2027 stay unclear, so keep big business decisions flexible for now.",
+      "source": {
+        "name": "Newswire",
+        "url": "https://newswire.co.nz/2026/12/no-coalition-deal-before-christmas-luxon-new-zealand-government-talks-resume/"
+      }
+    },
+    {
+      "headline": "NZ First rules Michael Laws out of becoming a minister",
+      "summary": "Winston Peters said on Christmas Eve that newly elected NZ First MP Michael Laws won't be eligible for a ministerial role, after Laws' October radio comments about Opportunity candidate Kayla Kingdon-Bebb. Laws, who has apologised, stays an MP and called the episode a lesson learned.",
+      "why": "It settles one point of friction between two of the four parties trying to agree a government, which affects how soon policy certainty arrives.",
+      "source": {
+        "name": "1News",
+        "url": "https://www.1news.co.nz/2026/12/24/michael-laws-barred-from-ministerial-role-for-inappropriate-comments/"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "Israel kills Hezbollah's military chief near Beirut",
+      "summary": "Israel killed Hezbollah chief of staff Bilal Abu Issa in a strike south of Beirut late on Saturday, the first major attack on Lebanon under new Prime Minister Gadi Eisenkot. It followed up with strikes in the eastern Bekaa Valley, the most significant since a US-brokered ceasefire in June.",
+      "why": "Renewed Middle East escalation can push oil prices up, which flows through to NZ petrol prices and inflation.",
+      "source": {
+        "name": "NBC News",
+        "url": "https://nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570"
+      }
+    },
+    {
+      "headline": "Serbia votes for a new president after its student movement won parliament",
+      "summary": "Serbians voted on Sunday in an early presidential election, called after Aleksandar Vucic resigned in September, with a student movement expected to win again. The vote comes as authorities investigate deadly blasts at an explosives factory.",
+      "why": "It's a live example of how a protest movement can turn into a governing force, useful context for understanding political risk in markets.",
+      "source": {
+        "name": "ABC News (AP)",
+        "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on 9 Dec · RBNZ has signalled more hikes could follow in 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to September quarter · latest official figure"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "September quarter"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.92/L",
+        "note": "Gaspy national average (26 Dec) · down 8.3c over 28 days"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Westpac: growth to pick up in 2027, but costs are squeezing margins",
+        "summary": "Westpac forecasts economic growth lifting from 2.6% over the past year to 2.8% in 2027, with farming regions like Southland, Otago and Canterbury doing best. Almost every business it spoke to reported strong cost pressure, especially fuel, wages, insurance and rates, while price-conscious shoppers kept retail and hospitality tough.",
+        "why": "Household-facing services like window cleaning feel this squeeze too, so review your pricing for 2027 before costs eat further into each job's margin.",
+        "source": {
+          "name": "Westpac IQ",
+          "url": "https://www.westpaciq.com.au/economics/2026/12/nz-regional-roundup-december-2026"
+        }
+      },
+      {
+        "headline": "Kiwibank sees a stronger 2027, with relief for households taking longer",
+        "summary": "Kiwibank economists expect a stronger economy in 2027, with inflation easing and wages starting to outpace prices. But they expect interest rates to climb further, unemployment to stay elevated and house prices to dip mildly before growth returns in 2028.",
+        "why": "Higher rates and tight household budgets mean customers may delay non-essential jobs, so repeat bookings and good-value packages matter more next year.",
+        "source": {
+          "name": "Scoop Auckland",
+          "url": "https://auckland.scoop.co.nz/2026/12/kiwi-economy-set-for-stronger-2027-but-households-face-ongoing-pressure/"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Consumer NZ ranks which retailers' sale labels you can trust",
+      "summary": "Consumer NZ tracked 13 products at five big retailers for 12 weeks and ranked Briscoes most trustworthy because prices regularly went back to full price between promotions, while Noel Leeming came last. The Commerce Commission says discounts must be taken off the usual selling price under the Fair Trading Act.",
+      "why": "If Coastal Clear runs a 'summer special', show a genuine usual price and a real saving: honest promos build trust and keep you clear of the Fair Trading Act.",
+      "source": {
+        "name": "NZ Times",
+        "url": "https://nztimes.nz/boxing-day-sales-nz/"
+      }
+    },
+    {
+      "headline": "Plan 2027 marketing around the customers who come back",
+      "summary": "A Forbes piece republished on Christmas Eve argues brands should build next year's budgets around retention, citing a CMO Survey where nearly 60% of growth spending went to selling more to existing customers. It also urges marketers to test whether ads actually cause sales instead of trusting last-click reports.",
+      "why": "For a window and gutter business, turning one-off jobs into regular 3- or 6-monthly cleans is usually cheaper than chasing new leads, so a rebooking reminder system is worth setting up.",
+      "source": {
+        "name": "Yahoo Finance (Forbes)",
+        "url": "https://finance.yahoo.com/media-advertising/articles/2027-marketing-budget-customers-stay-014224329.html"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today is workable for outdoor window and gutter jobs: mainly dry with only isolated showers, though westerlies will be fairly breezy. Tuesday and Wednesday look the wettest days, so keep those for quotes and admin. New Year's Day (Friday) is the next good window before rain returns Saturday afternoon. Figures from WeatherWatch.",
+    "days": [
+      {
+        "day": "Mon",
+        "high": 25,
+        "low": 18,
+        "rain": 40
+      },
+      {
+        "day": "Tue",
+        "high": 24,
+        "low": 19,
+        "rain": 60
+      },
+      {
+        "day": "Wed",
+        "high": 25,
+        "low": 19,
+        "rain": 70
+      },
+      {
+        "day": "Thu",
+        "high": 26,
+        "low": 20,
+        "rain": 50
+      },
+      {
+        "day": "Fri",
+        "high": 26,
+        "low": 20,
+        "rain": 20
+      },
+      {
+        "day": "Sat",
+        "high": 26,
+        "low": 19,
+        "rain": 50
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$141.83",
+      "direction": "up",
+      "note": "Thursday 24 Dec half-day close; up 0.43% for the week but about 38% down for the quarter. Chip bill decision due by 1 Jan"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$70.80",
+      "direction": "flat",
+      "note": "Thursday 24 Dec close, up 5c (0.07%); NZX shut today, reopens Tuesday"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "54.0c",
+      "direction": "up",
+      "note": "0.5399 in thin holiday trading on 26 Dec, up 0.16%; still about 7.5% weaker than a year ago"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.92/L",
+      "direction": "down",
+      "note": "Gaspy average (26 Dec), down 8.3c over 28 days"
+    }
+  ],
+  "term": {
+    "term": "Customer lifetime value (CLV)",
+    "definition": "The total profit a business expects to earn from one customer over the whole time they keep buying, not just from their first purchase. It tells you how much it's worth spending to win and keep a customer.",
+    "example": "If a homeowner pays $250 for a window clean twice a year and stays for four years, their CLV in revenue is about $2,000, which is why the retention-first budgeting argument published on Christmas Eve says repeat customers deserve more marketing spend."
+  }
+}
