@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-29",
+  "edition": "Tuesday 29 December 2026",
+  "updated": "6:45am NZDT",
+  "summary": [
+    "The US carried out airstrikes on a Cuban naval shipyard and drone site in Havana, the biggest US military action against Cuba since the Bay of Pigs, drawing condemnation from China, Russia, Mexico and France.",
+    "Trump says he won't sign the AI chip export bill but will let it become law, likely on 1 January; Nvidia and other chip stocks fell and Wall Street opened the year's last week lower.",
+    "The NZX and ASX reopen today after a four-day break, while coalition talks between National, ACT, NZ First and Opportunity carry on with Parliament required to meet by 14 January."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,513.00",
+        "change_pct": 0.13,
+        "note": "Thursday 24 Dec half-day close · fifth straight record, up 7.3% over the year. Reopens today; half day on 31 Dec"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,430.93",
+        "change_pct": 0.71,
+        "note": "Thursday 24 Dec US close · Monday 28 Dec session still trading at time of writing, down about 0.5% midday"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,187.15",
+        "change_pct": 0.63,
+        "note": "Thursday 24 Dec US close · down about 0.8% in Monday trading as chip stocks slid"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,539.15",
+        "change_pct": 0.86,
+        "note": "Thursday 24 Dec US close · down about 0.3% in Monday trading"
+      },
+      {
+        "name": "ASX 200",
+        "value": "9,026.9",
+        "change_pct": 0.6,
+        "note": "Thursday 24 Dec close (early finish) · shut for Christmas and Boxing Day holidays; normal trading resumes today"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.5374",
+        "change_pct": -0.44,
+        "note": "XE mid-market, Monday 28 Dec evening NZT, vs 0.5398 on 25 Dec · down about 7.8% on a year ago as the US dollar firmed"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Chip stocks fall as Trump lets AI export curbs on China become law",
+        "summary": "Trump said on Sunday he won't sign the Export Controls Modernization Act, which bars licences for Nvidia's top Blackwell chips to China, but will let it become law automatically without his signature. Nvidia slid about 3% before Monday's open, with AMD, Intel and TSMC also lower.",
+        "why": "Nvidia is on your watchlist and is a big weight in global index funds, so a policy shock like this shows how quickly one law can move a portfolio.",
+        "source": {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        }
+      },
+      {
+        "headline": "Wall Street starts the year's final week lower after US strikes on Cuba",
+        "summary": "US shares slipped on Monday as investors weighed the Havana strikes and the chip curbs, ending the calm that carried markets into Christmas. By late morning in New York the Dow was down about 0.3%, the S&P 500 0.5% and the Nasdaq 0.8%.",
+        "why": "The NZX reopens today at a record high, so watch whether this risk-off mood from Wall Street flows into local shares and the Kiwi dollar.",
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Coalition talks resume with Parliament due to meet by 14 January",
+      "summary": "National is back negotiating with ACT, NZ First and Opportunity after the Christmas pause, having worked through nearly 600 policy commitments without a final deal. National needs Opportunity's seven seats to govern, and while Parliament must convene by 14 January there is no deadline for forming a government.",
+      "why": "Until a deal lands, tax, transport and small-business settings for 2027 stay unclear, so keep big spending decisions for Coastal Clear flexible.",
+      "source": {
+        "name": "News Minimalist (Reuters)",
+        "url": "https://www.newsminimalist.com/articles/new-zealand-coalition-talks-to-resume-after-christmas-luxon-says-b341ebd5"
+      }
+    },
+    {
+      "headline": "Foreign policy and aid spending loom as 2027 tests for the next government",
+      "summary": "A Newsroom look-ahead says tariffs, aid cuts and Pacific Islands Forum diplomacy will test New Zealand in 2027, noting National proposed saving $431 million over four years on aid and administration while protecting Pacific assistance. Separately, Massey academic Damien Rogers called for an independent review of NZ's intelligence agencies and Five Eyes membership.",
+      "why": "Trade and tariff policy shapes import costs and export demand, which is useful context for your finance papers and for business costs.",
+      "source": {
+        "name": "The Democracy Project",
+        "url": "https://www.democracyproject.org.nz/p/news-briefing-28-december-2026"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "US launches airstrikes on Havana in major escalation with Cuba",
+      "summary": "President Trump said US forces struck a Cuban naval shipyard and a facility he said was building attack drones and missiles, after months of threats against the island's government. China, Russia, Mexico and France condemned the attack, while Colombia backed it and Caribbean nations offered to mediate.",
+      "why": "A new conflict zone adds to the geopolitical risk already lifting oil prices, which feeds into what you pay at the pump.",
+      "source": {
+        "name": "WHAV (AP)",
+        "url": "https://whav.net/2026/12/28/dec-28-national-world-news-summary/"
+      }
+    },
+    {
+      "headline": "Finland briefs Ukraine after shooting down a Russian cruise missile",
+      "summary": "Finland shared details of its investigation with Ukraine on Monday into the Russian cruise missile it shot down in Finnish airspace last week, the first reported downing of its kind there. Russia's foreign minister separately said Moscow won't agree to a permanent ceasefire with Ukraine.",
+      "why": "Rising tension on NATO's border keeps global markets nervous, which tends to weaken risk-sensitive currencies like the Kiwi dollar.",
+      "source": {
+        "name": "Yahoo News (Reuters)",
+        "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-28th-110015211.html"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on 9 Dec · RBNZ has signalled more hikes could follow in 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to September quarter · latest official figure"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "September quarter"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.93/L",
+        "note": "Gaspy national average (28 Dec) · down 6.2c over 28 days"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "New World and Pak'nSave online shopping still down after cyber attack",
+        "summary": "Foodstuffs' New World, Pak'nSave and Four Square websites were still offline on Monday after malicious activity was detected on Christmas Eve, and the co-op is now checking whether a small number of customer invoices were accessed. Stores remain open, but there is no return date for online orders.",
+        "why": "It's a reminder to back up your customer list and use strong passwords and two-factor sign-in on your booking, email and accounting tools.",
+        "source": {
+          "name": "Newswire",
+          "url": "https://newswire.co.nz/2026/12/foodstuffs-customer-invoices-new-world-paknsave-websites-offline/"
+        }
+      },
+      {
+        "headline": "Pump prices keep easing, with diesel falling fastest",
+        "summary": "Gaspy's national averages on 28 December put 91 at about $2.93 a litre, down 6.2 cents over 28 days, and diesel at $2.62, down 13.9 cents. The cheapest 91 was around $2.63 at several Wellington stations.",
+        "why": "Cheaper fuel trims the running cost of every quote and job, but oil is volatile right now, so it's a good week to fill up the work vehicle.",
+        "source": {
+          "name": "Gaspy",
+          "url": "https://www.gaspy.nz/stats.html"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "'Slopaganda' and 'human' named 2026 words of the year",
+      "summary": "Oxford University Press picked 'slopaganda' as its 2026 word of the year while Cambridge Dictionary chose 'human', reflecting a backlash against low-quality AI content. Marketing analysts say consumers now reward brands that make clear a real person made the work.",
+      "why": "Real photos of you and your brother on the job and genuine before-and-after shots will stand out more than polished AI images in your ads and posts.",
+      "source": {
+        "name": "The Agile Brand Guide",
+        "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-28-2026/"
+      }
+    },
+    {
+      "headline": "Meta's Muse for Small Business now reviews your ad results",
+      "summary": "Meta's Muse assistant for small businesses can now connect your Instagram, Facebook Page and ad accounts in one step, flag which ads are working and suggest where to move budget. It asks for approval before anything is published or money is spent, and has expanded to more markets including Australia.",
+      "why": "If you run Facebook or Instagram ads for Coastal Clear, a free tool that spots which ads bring in quotes could stop you wasting summer budget.",
+      "source": {
+        "name": "AdsUploader",
+        "url": "https://adsuploader.com/blog/meta-ads-updates"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "A showery few days for outdoor work: today's showers build late morning and afternoon, so get any jobs done early. Wednesday and Thursday also bring a few showers. New Year's Day (Friday) is the best bet, partly cloudy and warm at 28°, before showers return Saturday and Sunday. Temperatures from MetService; rain chances estimated from MetService forecasts and rainfall probabilities.",
+    "days": [
+      {
+        "day": "Tue",
+        "high": 24,
+        "low": 18,
+        "rain": 70
+      },
+      {
+        "day": "Wed",
+        "high": 25,
+        "low": 19,
+        "rain": 60
+      },
+      {
+        "day": "Thu",
+        "high": 26,
+        "low": 20,
+        "rain": 80
+      },
+      {
+        "day": "Fri",
+        "high": 28,
+        "low": 20,
+        "rain": 40
+      },
+      {
+        "day": "Sat",
+        "high": 27,
+        "low": 18,
+        "rain": 60
+      },
+      {
+        "day": "Sun",
+        "high": 24,
+        "low": 18,
+        "rain": 60
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$141.83",
+      "direction": "down",
+      "note": "Thursday 24 Dec close; fell about 3% to around US$137.92 before Monday's open after Trump said the chip bill will become law unsigned"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$70.80",
+      "direction": "flat",
+      "note": "Thursday 24 Dec close, up 5c (0.07%); NZX reopens today"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.7c",
+      "direction": "down",
+      "note": "0.5374 on Monday evening NZT, down from 0.5398 on 25 Dec as the US dollar firmed on geopolitical worries"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.93/L",
+      "direction": "down",
+      "note": "Gaspy average (28 Dec), down 6.2c over 28 days"
+    }
+  ],
+  "term": {
+    "term": "Risk-off",
+    "definition": "A market mood where investors get nervous and sell riskier assets like shares and commodity currencies, moving money into safer places such as the US dollar, government bonds or gold. The opposite, when investors feel confident and buy risk, is called risk-on.",
+    "example": "After the US strikes on Cuba and the chip export news, US shares fell, the US dollar firmed and the Kiwi dollar slipped to about 53.7 US cents: a textbook risk-off day."
+  }
+}
