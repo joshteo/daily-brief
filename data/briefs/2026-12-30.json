@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-30",
+  "edition": "Wednesday 30 December 2026",
+  "updated": "6:40am NZDT",
+  "summary": [
+    "Cuba has cut diplomatic ties with the US after Monday's strikes on Havana, the UN Security Council is holding emergency talks, and Winston Peters says New Zealand is concerned and has warned Kiwis against travelling to Cuba.",
+    "The NZX 50 shrugged off the turmoil to close at a fresh record of 14,586.47, its seventh straight rise, while the ASX 200 also climbed for a seventh session.",
+    "Wall Street edged lower again as the US 10-year Treasury yield sat above 5%, and Foodstuffs says New World and Pak'nSave online shopping won't be back until January at the earliest."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,586.47",
+        "change_pct": 0.51,
+        "note": "Tuesday 29 Dec close · new record high and seventh straight gain. Half-day session on 31 Dec"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,418.97",
+        "change_pct": -0.16,
+        "note": "Monday 28 Dec US close · Tuesday session still trading at time of writing, down about 0.3% late morning"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "25,090.63",
+        "change_pct": -0.38,
+        "note": "Monday 28 Dec US close · down about 0.2–0.3% in Tuesday trading as chip stocks and Alphabet slipped"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,481.92",
+        "change_pct": -0.11,
+        "note": "Monday 28 Dec US close · hovering near flat in Tuesday trading"
+      },
+      {
+        "name": "ASX 200",
+        "value": "9,078.0",
+        "change_pct": 0.57,
+        "note": "Tuesday 29 Dec close · seventh straight gain, led by banks, utilities and rare earths miners"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.537",
+        "change_pct": null,
+        "note": "interest.co.nz, Tuesday 29 Dec morning (53.7 US cents) · little changed from 0.5374 on Monday; down about 7.8% on a year ago"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "NZ shares hit a record high despite the US strike on Cuba",
+        "summary": "The S&P/NZX 50 gained 0.51% on Tuesday to close at a record 14,586.47, its seventh rise in a row, as Asian markets also brushed off the Havana strikes. The 'Santa rally' that began before Christmas carried on in the first session back from the break.",
+        "why": "If you hold a KiwiSaver or NZ index fund, it's sitting near its highest-ever value going into 2027, a good moment to check your fund type and fees rather than chase the run.",
+        "source": {
+          "name": "Finimize",
+          "url": "https://finimize.com/content/new-zealand-shares-close-at-a-record-high"
+        }
+      },
+      {
+        "headline": "Wall Street slips as US bond yields stay above 5%",
+        "summary": "US shares edged lower again on Tuesday as investors weighed President Trump's next move on Cuba, with the S&P 500 and Nasdaq both down about 0.3% by late morning. The 10-year Treasury yield sat around 5.04%, which weighs on what investors will pay for growth stocks.",
+        "why": "High US yields keep the US dollar strong and the Kiwi weak, which is why imported gear like ladders, poles and cleaning solutions keeps costing you more.",
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Coalition talks restart at staff level after Christmas break",
+      "summary": "Negotiations between National, ACT, NZ First and Opportunity have resumed among party staff, with the caretaker government still in place 52 days after the 7 November election. A spokesperson for Christopher Luxon declined to say when he would be back in Wellington, pointing to his Christmas Eve statement that the parties had worked through almost 600 policy commitments.",
+      "why": "No deal yet means 2027 tax, transport and small-business settings are still unknown, so keep Coastal Clear's big spending plans flexible for now.",
+      "source": {
+        "name": "News Minimalist (NZ Herald)",
+        "url": "https://www.newsminimalist.com/articles/coalition-talks-resume-for-new-zealands-next-government-f5cfb8d2"
+      }
+    },
+    {
+      "headline": "Peters says NZ is 'concerned' by US strikes and warns against travel to Cuba",
+      "summary": "Caretaker Foreign Minister Winston Peters said on Tuesday that New Zealand was concerned about the risk of further escalation, urged restraint and dialogue, and said all parties should follow international law including the UN Charter. Kiwis are now being advised not to travel to Cuba, and an international relations expert told 1News the next government faces a 'fork in the road' on relations with the US.",
+      "why": "How the next government handles the US relationship can affect trade, tariffs and the Kiwi dollar, which is handy context for your finance papers.",
+      "source": {
+        "name": "Otago Daily Times",
+        "url": "https://www.odt.co.nz/news/national/peters-expresses-concern-over-us-strikes-on-cuba-warns-against-travel-mdv7w1hs"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "Cuba cuts diplomatic ties with the US as UN calls emergency talks",
+      "summary": "Cuba suspended diplomatic relations with Washington after the US strikes on the Port of Havana, and the UN Security Council is meeting in emergency session as condemnation grows from the UK, France and others. Cuban authorities said the attack damaged a military facility and injured one person, while Trump has warned further strikes are possible.",
+      "why": "A widening US-Cuba standoff adds to the global risk that tends to push the Kiwi dollar down and keep fuel prices jumpy.",
+      "source": {
+        "name": "Democracy Now!",
+        "url": "https://www.democracynow.org/2026/12/29/headlines"
+      }
+    },
+    {
+      "headline": "Russian strikes kill civilians in Ukraine and black out parts of Kyiv",
+      "summary": "Overnight Russian strikes killed at least four people in Ukraine and triggered a blackout in Kyiv, while both sides are reported to be preparing a prisoner swap. Separately, Slovak PM Robert Fico met Vladimir Putin in Moscow and criticised EU sanctions.",
+      "why": "With no ceasefire in sight, energy and grain markets stay sensitive, which feeds into what you pay for fuel and groceries.",
+      "source": {
+        "name": "Euronews",
+        "url": "https://www.euronews.com/video/2026/12/29/latest-news-bulletin-december-29th-2026-midday"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on 9 Dec · RBNZ has signalled more hikes could follow in 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to September quarter · latest official figure"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "September quarter"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.94/L",
+        "note": "Gaspy national average (29 Dec) · down 4.2c over 28 days"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Foodstuffs says online shopping won't return until January",
+        "summary": "Foodstuffs has apologised as the New World, Pak'nSave and Four Square online shopping blackout entered its sixth day after a Christmas Eve cyber attack, and warned services won't be restored until January at the earliest. Stores remain open and stocked, and the company says it fended off the attack.",
+        "why": "A week offline at peak season shows what a cyber incident costs, so turn on two-factor sign-in and keep an offline copy of your customer and booking list.",
+        "source": {
+          "name": "Newstalk ZB",
+          "url": "https://www.newstalkzb.co.nz/news/national/foodstuffs-cyber-attack-new-world-pak-nsave-online-shopping-blackout-enters-sixth-day/"
+        }
+      },
+      {
+        "headline": "Diesel keeps sliding while 91 holds just under $3",
+        "summary": "Gaspy's national averages on 29 December put 91 at about $2.94 a litre, down 4.2 cents over 28 days, and diesel at $2.62, down 12.7 cents. The cheapest 91 was around $2.62 at a handful of Wellington-region stations.",
+        "why": "Fuel is a direct cost on every job you drive to, so the steady easing helps your margins over the busy summer run.",
+        "source": {
+          "name": "Gaspy",
+          "url": "https://www.gaspy.nz/stats.html"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Small businesses plan bigger 2027 ad budgets, with TikTok use doubling",
+      "summary": "LocaliQ's 2027 small business survey found 53% of owners plan to raise marketing budgets next year and only 7% expect to cut, with paid social now the most-used tactic. TikTok use among small businesses more than doubled year on year, while SEO use dropped from 53% to 30%, though most who still do SEO are happy with the results.",
+      "why": "If competitors are piling into paid social, cheap local search wins like a strong website and Google profile could be a less crowded way for Coastal Clear to get quotes.",
+      "source": {
+        "name": "WordStream",
+        "url": "https://www.wordstream.com/blog/2027-marketing-planning"
+      }
+    },
+    {
+      "headline": "Google Business Profile can now change your listing from calls and edits",
+      "summary": "A Q4 roundup of Google Business Profile changes says Google is adding 'Collected info', which confirms and updates business details from calls or chats, and that public suggested edits can go live after four days if you don't respond. Google also simplified suspension appeals in November and has banned practices such as review quotas for staff.",
+      "why": "Check your Coastal Clear Google profile regularly so a stranger's edit doesn't change your hours, phone number or service area right in the middle of summer.",
+      "source": {
+        "name": "izylocal",
+        "url": "https://www.izylocal.com/en-us/blog/google-business-profile-updates"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today is the trickiest: showers, more frequent in the morning and possibly heavy in the east from the afternoon, so keep jobs short and flexible. New Year's Eve (Thursday) looks mainly fine once early showers clear, and New Year's Day is warm at 28°, making Thursday afternoon to Saturday the best window for window and gutter work. Monday looks partly cloudy and cooler. Temperatures from MetService; rain chances estimated from MetService forecast wording.",
+    "days": [
+      {
+        "day": "Wed",
+        "high": 25,
+        "low": 19,
+        "rain": 70
+      },
+      {
+        "day": "Thu",
+        "high": 26,
+        "low": 20,
+        "rain": 30
+      },
+      {
+        "day": "Fri",
+        "high": 28,
+        "low": 20,
+        "rain": 30
+      },
+      {
+        "day": "Sat",
+        "high": 27,
+        "low": 18,
+        "rain": 40
+      },
+      {
+        "day": "Sun",
+        "high": 24,
+        "low": 18,
+        "rain": 50
+      },
+      {
+        "day": "Mon",
+        "high": 23,
+        "low": 16,
+        "rain": 20
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$141.85",
+      "direction": "flat",
+      "note": "Monday 28 Dec close, up 2c; recovered from a 3% early drop on the chip export bill, but chip stocks were lower again in Tuesday trading"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$72.30",
+      "direction": "up",
+      "note": "Tuesday 29 Dec close, up $1.50 (2.1%) as the NZX hit a record"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.7c",
+      "direction": "flat",
+      "note": "Steady at 53.7 US cents on Tuesday; held down by US Treasury yields above 5%"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.94/L",
+      "direction": "down",
+      "note": "Gaspy average (29 Dec), down 4.2c over 28 days"
+    }
+  ],
+  "term": {
+    "term": "Bond yield",
+    "definition": "The annual return an investor earns for lending money to a government or company by buying its bonds, shown as a percentage. When yields rise, borrowing gets more expensive across the economy and safe bonds look more attractive compared with shares.",
+    "example": "The US 10-year Treasury yield is sitting around 5%, so investors can earn about 5% a year from 'safe' US government debt, which makes them less willing to pay high prices for growth stocks like Nvidia."
+  }
+}
