@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-31",
+  "edition": "Thursday 31 December 2026",
+  "updated": "6:45am NZDT",
+  "summary": [
+    "The NZX 50 closed at another record of 14,674.83 on Wednesday, its eighth straight gain, leaving NZ shares up more than 8% for 2026 with just today's half-day session to go.",
+    "The UN Security Council's emergency meeting saw the US largely isolated as members criticised its strikes on Havana, while Trump says Marco Rubio is now holding daily talks with Cuban figures.",
+    "Wall Street is sliding again ahead of the US Federal Reserve's meeting minutes, due about 8am NZT today, with markets betting heavily on another US rate hike in January."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,674.83",
+        "change_pct": 0.61,
+        "note": "Wednesday 30 Dec close · record high and eighth straight gain; up 5.1% this month. Half-day session today (closes 12:45pm)"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,393.40",
+        "change_pct": -0.34,
+        "note": "Tuesday 29 Dec US close · down about 0.5% in Wednesday trading at time of writing"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,936.33",
+        "change_pct": -0.61,
+        "note": "Tuesday 29 Dec US close · Alphabet and chip stocks weighed; down about 0.7% in Wednesday trading"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,455.94",
+        "change_pct": -0.05,
+        "note": "Tuesday 29 Dec US close · down about 0.6% in Wednesday trading"
+      },
+      {
+        "name": "ASX 200",
+        "value": "9,075.8",
+        "change_pct": -0.02,
+        "note": "Wednesday 30 Dec close · ends a seven-session winning run as property trusts went ex-distribution"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.537",
+        "change_pct": null,
+        "note": "Macrotrends, 30 Dec (0.5369) · little changed on the week; down about 7.3% on a year ago"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "NZ shares notch an eighth straight record as retailers bounce back",
+        "summary": "The S&P/NZX 50 rose 0.61% on Wednesday to a record 14,674.83, helped by a rebound in Hallenstein Glasson and Briscoe Group and an all-time high for Scales Corp. The index is up 5.1% in December and more than 8% for the year, ahead of Australia's ASX 200 at about 3.9%.",
+        "why": "If your KiwiSaver is in a growth or NZ share fund, 2026 is ending strongly, but a record run is a reason to check your fund settings, not to chase returns.",
+        "source": {
+          "name": "News Minimalist (NZ Herald)",
+          "url": "https://www.newsminimalist.com/articles/nzx-50-closes-at-record-1467483-as-retailers-rebound-scales-corp-hits-all-time-high-2ac109b2"
+        }
+      },
+      {
+        "headline": "Wall Street's Santa rally fades as bond yields climb",
+        "summary": "US shares closed lower on Tuesday, with the Nasdaq down 0.61% as Alphabet slipped after a Gemini code theft and chip stocks fell, while the 10-year Treasury yield rose to about 5.1%. Stocks kept falling on Wednesday, with the S&P 500 down about 0.5%, as investors waited for the Fed's December minutes.",
+        "why": "Rising US yields keep the US dollar strong and the Kiwi weak, which pushes up the cost of anything Coastal Clear imports, from water-fed poles to cleaning chemicals.",
+        "source": {
+          "name": "Zacks",
+          "url": "https://www.zacks.com/stock/news/3052476/stock-market-news-for-dec-30-2026"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Coalition talks continue at staff level, leaders yet to meet again",
+      "summary": "National and ACT staff are working through a draft agreement, but formal leader-to-leader talks between Christopher Luxon and David Seymour have not resumed since Christmas. Luxon's office said there was no update, and NZ First and Opportunity also gave none, with the caretaker government still in place 53 days after the election.",
+      "why": "Until a deal lands, 2027 settings for tax, transport and small business stay uncertain, so keep big Coastal Clear purchases flexible for a few more weeks.",
+      "source": {
+        "name": "Newstalk ZB",
+        "url": "https://www.newstalkzb.co.nz/news/politics/coalition-negotiations-to-form-next-government-resume-between-staff/"
+      }
+    },
+    {
+      "headline": "Opportunity drops two public servants from its negotiating team",
+      "summary": "A Public Service Commission integrity briefing obtained by the NZ Herald under the Official Information Act covered public servants advising Opportunity's coalition negotiators. Commissioner Sir Brian Roche was satisfied any conflicts were properly managed, and Opportunity has since removed the two advisers from its team.",
+      "why": "It's a live example of how public-sector neutrality rules work during government formation, handy background for any business and government papers at AUT.",
+      "source": {
+        "name": "The Democracy Project (NZ Herald)",
+        "url": "https://www.democracyproject.org.nz/p/news-briefing-30-december-2026"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "US largely isolated at the UN over its strikes on Havana",
+      "summary": "At an emergency Security Council meeting requested by Cuba, Russia and China, most members criticised the US strikes on the Port of Havana, and the UK said it had seen no evidence that justified them. The US ambassador defended the action, and Trump later said Marco Rubio was holding daily talks with Cuban figures while warning US patience was not unlimited.",
+      "why": "A drawn-out US-Cuba standoff keeps global markets jumpy, which tends to weigh on the Kiwi dollar and fuel prices.",
+      "source": {
+        "name": "Democracy Now!",
+        "url": "https://www.democracynow.org/2026/12/30/headlines"
+      }
+    },
+    {
+      "headline": "Taiwan rejects Trump's description of the island as part of China",
+      "summary": "Taiwan's foreign ministry called Trump's comments 'erroneous' after he referred to the island as part of China in a post opposing a bill restricting China's access to advanced AI chips. China's foreign ministry responded by restating that it sees Taiwan as part of China.",
+      "why": "Taiwan makes most of the world's advanced chips, so tension here moves stocks like Nvidia and the price of tech gear you buy for the business.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on 9 Dec · next decision 10 Feb 2027; RBNZ says more hikes are likely"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to September quarter · latest official figure"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "September quarter"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.94/L",
+        "note": "Gaspy national average via NZ Fuel Watch (29 Dec) · down 4.3c over 28 days"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Fed minutes due as markets bet on a January US rate hike",
+        "summary": "The US Federal Reserve publishes minutes of its 8-9 December meeting at 2pm US Eastern time, about 8am NZT today, after a unanimous hike to 4.00-4.25%. Markets price around an 83% chance of another rise at the 26-27 January meeting, and most Fed officials projected two or three more hikes in 2027.",
+        "why": "More US hikes would likely keep the Kiwi near 53-54 US cents, so imported equipment and fuel stay pricier for Coastal Clear into 2027.",
+        "source": {
+          "name": "investingLive",
+          "url": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/"
+        }
+      },
+      {
+        "headline": "Government adds 120 places to its small-business AI advice scheme",
+        "summary": "Minister Cameron Brewer has added 120 more places to MBIE's AI advisory scheme ahead of its February evaluation, The Post reports. So far 128 businesses have completed an AI plan and 46 have sought funding to put one into practice, with about $365,000 paid out.",
+        "why": "If Coastal Clear qualifies, subsidised advice on using AI for quoting, scheduling or marketing could be a cheap way to save time in the busy season.",
+        "source": {
+          "name": "The Democracy Project (The Post)",
+          "url": "https://www.democracyproject.org.nz/p/news-briefing-30-december-2026"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Gemini can now pause Google Ads campaigns and change budgets from a chat",
+      "summary": "A Google Ads help page says the Gemini app can pause or resume campaigns and adjust daily budgets in eligible accounts, after you confirm each change. Changes show in the account's change history, and only users with Standard or Admin access can make edits.",
+      "why": "If you run Google Ads for Coastal Clear, you could pause ads on rainy days or lift the budget on fine ones straight from your phone, but check who has edit access first.",
+      "source": {
+        "name": "Search Engine Journal",
+        "url": "https://searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887"
+      }
+    },
+    {
+      "headline": "Cyber attacks could make 2027 the year Kiwis shop offline, expert says",
+      "summary": "University of Auckland marketing professor Mike Lee says the run of attacks taking supermarket websites offline may make shoppers doubt online services in general, with 2027 becoming 'the year of the offline contingency plan'. He says businesses should prepare by boosting in-store staff and stock and removing physical bottlenecks.",
+      "why": "Trust is the product for a home-service business, so make sure customers can always reach you by phone or text if your website or booking form goes down.",
+      "source": {
+        "name": "1News",
+        "url": "https://www.1news.co.nz/2026/12/29/cyber-attacks-why-2027-could-be-the-year-kiwis-shop-offline/"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "New Year's Eve (today) has showers in the afternoon but should clear in the evening, and New Year's Day is warm at 26° with light morning showers, so both suit short jobs between showers. Saturday is the one to avoid, with rain turning heavy in the evening. Sunday to Tuesday look mostly dry and cooler, the best window for gutter and window work. Temperatures from Yr; rain chances estimated from forecast rainfall amounts.",
+    "days": [
+      {
+        "day": "Thu",
+        "high": 24,
+        "low": 19,
+        "rain": 50
+      },
+      {
+        "day": "Fri",
+        "high": 26,
+        "low": 20,
+        "rain": 50
+      },
+      {
+        "day": "Sat",
+        "high": 26,
+        "low": 20,
+        "rain": 80
+      },
+      {
+        "day": "Sun",
+        "high": 23,
+        "low": 17,
+        "rain": 20
+      },
+      {
+        "day": "Mon",
+        "high": 22,
+        "low": 17,
+        "rain": 20
+      },
+      {
+        "day": "Tue",
+        "high": 24,
+        "low": 17,
+        "rain": 10
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$140.11",
+      "direction": "down",
+      "note": "Tuesday 29 Dec close, down 1.23% as chip stocks slid ahead of the China export curbs; down about 25% for 2026"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$72.30",
+      "direction": "up",
+      "note": "Tuesday 29 Dec close, up 2.1% (latest confirmed close; Wednesday's figure not yet available)"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.7c",
+      "direction": "flat",
+      "note": "About 53.7 US cents on 30 Dec; held down by expectations of more US rate hikes"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.94/L",
+      "direction": "down",
+      "note": "Gaspy average via NZ Fuel Watch (29 Dec), down 4.3c over 28 days"
+    }
+  ],
+  "term": {
+    "term": "Hawkish",
+    "definition": "Describes a central bank, or one of its officials, that leans towards higher interest rates to fight inflation, even if it slows the economy. The opposite is 'dovish', which leans towards lower rates to support growth and jobs.",
+    "example": "The Fed has raised rates twice in 2026 and most officials expect more hikes in 2027, so markets see it as hawkish; the RBNZ's December hike and signal of more to come is hawkish too."
+  }
+}
