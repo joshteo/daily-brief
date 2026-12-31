@@ -1,0 +1,247 @@
+{
+  "date": "2027-01-01",
+  "edition": "Friday 1 January 2027",
+  "updated": "6:30am NZDT",
+  "summary": [
+    "The NZX 50 slipped 0.59% to 14,587.77 in Thursday's half-day session, ending an eight-day winning run but still finishing 2026 up about 7.7%, its fourth straight yearly gain.",
+    "Oil jumped around 6% on reports that Trump is weighing fresh major strikes on Iran, with Brent heading for its biggest annual rise since 2021, while Reuters reports US intelligence does not back his claim about Cuban missiles.",
+    "Wall Street fell for a third day after Fed minutes showed almost all officials expect more rate hikes, and the Kiwi slid towards its 18-year low near 53 US cents."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,587.77",
+        "change_pct": -0.59,
+        "note": "Thursday 31 Dec close (half-day session) · ends an eight-day winning streak; up about 7.7% for 2026. NZX shut today, reopens Tue 5 Jan"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,331.44",
+        "change_pct": -0.84,
+        "note": "Wednesday 30 Dec US close · all 11 sectors fell; down about 0.9% in Thursday's final 2026 session at time of writing"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,729.82",
+        "change_pct": -0.83,
+        "note": "Wednesday 30 Dec US close · down about 1.1% in Thursday trading as chip stocks slide again"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,962.50",
+        "change_pct": -0.98,
+        "note": "Wednesday 30 Dec US close · back below 50,000; 27 of 30 members fell"
+      },
+      {
+        "name": "ASX 200",
+        "value": "8,994.5",
+        "change_pct": -0.90,
+        "note": "Thursday 31 Dec close (shortened session) · banks and property trusts fell on US rate signals; copper miners jumped"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.533",
+        "change_pct": null,
+        "note": "FXStreet, 31 Dec European session (about 0.5330) · fourth straight daily fall, near the 18-year low of 0.5305 hit on 17 Dec"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "NZ shares dip on the last day but log a fourth straight yearly gain",
+        "summary": "The S&P/NZX 50 fell 0.6% to 14,587.77 in Thursday's shortened session, snapping an eight-day run of gains after a third straight fall on Wall Street. The index still rose about 7.7% in 2026, led by double-digit gains for heavyweights Fisher & Paykel Healthcare, Infratil, Mercury and Auckland Airport.",
+        "why": "A broad-based 7-8% year is a useful benchmark for checking how your KiwiSaver or any share fund actually performed in 2026.",
+        "source": {
+          "name": "The Bottom Line",
+          "url": "https://www.thebottomline.co.nz/nzx-50-gains-in-2026-as-pacific-edge-surges-in-benchmark-return/"
+        }
+      },
+      {
+        "headline": "Wall Street slides as Fed minutes point to more rate hikes",
+        "summary": "US shares fell for a third straight day on Wednesday, with the Dow down 1% to 49,962.5 and every S&P 500 sector in the red, as investors digested December Fed minutes that reinforced expectations of more hikes in 2027. Losses deepened on Thursday as oil prices spiked, though the S&P 500 is still on track for a full-year gain of around 6%.",
+        "why": "Weak US shares and higher US rates tend to push money into the US dollar, which keeps the Kiwi low and makes imported gear dearer for Coastal Clear.",
+        "source": {
+          "name": "Nasdaq (Zacks)",
+          "url": "https://www.nasdaq.com/articles/stock-market-news-dec-31-2026"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "2026 ends with no new government, but Luxon back in talks",
+      "summary": "Fifty-four days after the election there is still no government, with National telling Stuff that talks are continuing at leader-to-leader level and between negotiating teams, and Christopher Luxon understood to have spoken with Opportunity leader Qiulae Wong this week. NZ First and ACT sources say their leaders have not had leader-to-leader meetings since Christmas, and the caretaker government remains in place.",
+      "why": "Until a coalition deal is signed, policy settings for tax, fuel excise and small business in 2027 remain unknown, so it's worth keeping big business commitments flexible.",
+      "source": {
+        "name": "The Democracy Project (Stuff)",
+        "url": "https://www.democracyproject.org.nz/p/news-briefing-31-december-2026"
+      }
+    },
+    {
+      "headline": "Seven new knights and dames named in the 2027 New Year Honours",
+      "summary": "The New Year Honours list names seven new knights and dames, including former Speaker Adrian Rurawhe, cricketer Kane Williamson, Traci Houpapa, Dr Angela Jury, Professor Jacqueline Rowarth, Christopher Liddell and John Palmer. The honours are made by the King on the advice of the New Zealand government, with recipients across business, community, sport and public service.",
+      "why": "Several Auckland business leaders are on the list, a handy reminder of who is shaping NZ industry if you're networking or researching for AUT assignments.",
+      "source": {
+        "name": "Otago Daily Times",
+        "url": "https://www.odt.co.nz/news/national/2027-new-year-honours-seven-new-zealanders-named-knights-and-dames-cphm3yjv"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "US intelligence doesn't back Trump's Cuba missile claim, sources say",
+      "summary": "Three people familiar with the findings told Reuters that US intelligence assessments do not support Trump's statement that Cuba is developing missiles able to reach the United States. Trump cited a covert weapons programme as the reason for Monday's strikes on military sites in Havana, and photos released by the administration did not show any missiles.",
+      "why": "Doubts over the strikes' rationale could prolong the US-Cuba standoff, keeping markets nervous and the Kiwi dollar under pressure.",
+      "source": {
+        "name": "U.S. News (Reuters)",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-31/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say"
+      }
+    },
+    {
+      "headline": "Trump weighs resuming major strikes on Iran, reports say",
+      "summary": "The New York Times and Axios reported that Trump is seriously considering new air strikes on Iranian targets, though no final decision has been made and he has pulled back from similar moves several times this year. The reports come as efforts to end the 10-month conflict have stalled and attacks on shipping in the Strait of Hormuz continue.",
+      "why": "Any escalation near the Strait of Hormuz flows quickly into what you pay at the pump for the work van.",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on 9 Dec · next decision 10 Feb 2027; RBNZ says more hikes are likely"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to September quarter · RBNZ expects 4.3% for the December quarter"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "September quarter"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.88/L",
+        "note": "Gaspy national average via NZ Fuel Watch (31 Dec) · down 5.8c over 28 days, before this week's oil jump"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Oil jumps about 6% as Trump weighs new Iran strikes",
+        "summary": "Brent crude rose more than 5% to around US$89 a barrel and US crude to about US$81 on Thursday after reports Trump is considering fresh strikes on Iran, with Houthi attacks on Saudi Arabia adding to supply worries. Both benchmarks are heading for their biggest annual gain since 2021, with Brent up about 45% in 2026.",
+        "why": "If crude stays near these levels, the recent fall in NZ pump prices could reverse within weeks, so it may pay to fill up the van early.",
+        "source": {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        }
+      },
+      {
+        "headline": "Fed minutes: almost all officials see more US rate hikes ahead",
+        "summary": "Minutes of the Fed's 8-9 December meeting show the quarter-point hike to 4.00-4.25% was unanimous and that almost all officials think further increases will likely be needed, with most saying progress on inflation has stalled. A few officials said a move bigger than 0.25 could be appropriate if inflation doesn't improve, with the next decision on 26-27 January.",
+        "why": "More US hikes keep pressure on the NZ dollar and on our own interest rates, which feeds into loan costs for any equipment Coastal Clear finances.",
+        "source": {
+          "name": "The Deep Dive",
+          "url": "https://thedeepdive.ca/federal-reserve-minutes-signal-more-rate-hikes-as-inflation-progress-stalls/"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google steers new advertisers from Smart campaigns to Performance Max",
+      "summary": "Google has updated its Smart campaigns help pages to say the format has been upgraded to Performance Max, pointing anyone creating a new campaign to Performance Max instead. Existing Smart campaigns can still be run and managed, and no forced migration date has been announced.",
+      "why": "If you start new Google Ads for Coastal Clear, expect a fuller setup: good photos, clear conversion tracking for calls and quote forms, and a landing page that turns clicks into bookings.",
+      "source": {
+        "name": "Search Engine Land",
+        "url": "https://searchengineland.com/google-ads-replaces-smart-campaigns-with-performance-max-for-new-campaigns-504952"
+      }
+    },
+    {
+      "headline": "2026 was the year brands turned to entertainment over ads",
+      "summary": "Digiday says brands chased attention in 2026 with podcasts, micro-series and films as traditional ads lost punch and AI changed how people discover products. Examples include a six-part Toyota micro-series and a creator-led microdrama written by Goodwipes' in-house social team.",
+      "why": "A cheap version works for a local service business too: a short series of before-and-after clips or 'day on the job' videos can build trust better than a one-off ad.",
+      "source": {
+        "name": "Digiday",
+        "url": "https://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "New Year's Day is warm at 27° with cloudy periods and the chance of a shower, so short jobs are doable. Saturday is the one to skip, with rain from the afternoon and a 90% chance of a soaking. Sunday's showers clear to fine in the afternoon, Monday has only the chance of a shower, and Tuesday looks fine, the best day of the week for gutters and windows. Wednesday brings a few showers again. Forecasts from MetService; Friday figures from nearby Auckland suburbs.",
+    "days": [
+      {
+        "day": "Fri",
+        "high": 27,
+        "low": 19,
+        "rain": 60
+      },
+      {
+        "day": "Sat",
+        "high": 27,
+        "low": 19,
+        "rain": 90
+      },
+      {
+        "day": "Sun",
+        "high": 24,
+        "low": 17,
+        "rain": 50
+      },
+      {
+        "day": "Mon",
+        "high": 23,
+        "low": 17,
+        "rain": 50
+      },
+      {
+        "day": "Tue",
+        "high": 25,
+        "low": 16,
+        "rain": 10
+      },
+      {
+        "day": "Wed",
+        "high": 25,
+        "low": 16,
+        "rain": 50
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$136.67",
+      "direction": "down",
+      "note": "Wednesday 30 Dec close, down 2.46% as chip stocks retreated after the Fed minutes; still about 25% down for 2026"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$72.30",
+      "direction": "up",
+      "note": "Tuesday 29 Dec close, up 2.1% (latest confirmed close; final-week figures not yet available)"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.3c",
+      "direction": "down",
+      "note": "About 53.3 US cents on 31 Dec, a fourth straight fall as oil and rate-hike worries hit risk appetite"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.88/L",
+      "direction": "down",
+      "note": "Gaspy average via NZ Fuel Watch (31 Dec), down 5.8c over 28 days, but the oil spike may push it back up"
+    }
+  ],
+  "term": {
+    "term": "Geopolitical risk premium",
+    "definition": "The extra amount traders add to the price of an asset, such as oil, because of the chance that a war or political crisis could disrupt supply. It can appear or vanish quickly on headlines, even before anything physical changes.",
+    "example": "Oil jumped about 6% on Thursday just on reports that Trump is weighing new strikes on Iran, with no new supply actually lost, which is the risk premium being priced back in."
+  }
+}
