@@ -1,0 +1,247 @@
+{
+  "date": "2027-01-02",
+  "edition": "Saturday 2 January 2027",
+  "updated": "6:15am NZDT",
+  "summary": [
+    "Wall Street ended 2026 with a fourth straight daily fall, the S&P 500 dropping 0.9% to 7,265.61 but still finishing the year up 6.1%, its weakest annual gain since 2022.",
+    "Oil surged about 6% on the last trading day of 2026 as Trump weighed new strikes on Iran, capping Brent's biggest yearly rise since 2021, though he later said nothing was imminent.",
+    "Coalition talks between National, ACT, NZ First and Opportunity are back under way after Christmas, with Parliament required to meet by 14 January and the 1996 record of 59 days of talks about to be passed."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,587.77",
+        "change_pct": -0.59,
+        "note": "Thursday 31 Dec close (half-day session) · up about 7.7% for 2026. NZX closed for the holidays, reopens Tue 5 Jan"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,265.61",
+        "change_pct": -0.9,
+        "note": "Thursday 31 Dec US close · fourth loss in a row and fourth losing month; up 6.1% for 2026. US markets shut Fri 1 Jan"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,493.17",
+        "change_pct": -0.96,
+        "note": "Thursday 31 Dec US close · down 2.8% for the holiday week; up about 5.4% for 2026"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,520.78",
+        "change_pct": -0.88,
+        "note": "Thursday 31 Dec US close · fell 441.73 points; up 3% for 2026"
+      },
+      {
+        "name": "ASX 200",
+        "value": "8,994.5",
+        "change_pct": -0.9,
+        "note": "Thursday 31 Dec close (shortened session) · up 3.22% for 2026, its smallest yearly gain since 2014"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.532",
+        "change_pct": null,
+        "note": "Mid-market rate on 1 Jan (about 0.5318-0.5324, Xe/Pexx) · thin holiday trade, still near the 18-year low of 0.5305 from 17 Dec"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Wall Street closes out 2026 with a fourth straight loss",
+        "summary": "The S&P 500 fell 0.9% to 7,265.61 on Thursday, with the Dow and Nasdaq down by similar amounts, as oil and bond yields jumped on reports of possible new US strikes on Iran. The index still gained 6.1% for the year, its weakest rise since 2022, and December was its fourth losing month in a row, the longest such run since 2011.",
+        "why": "US shares set the tone for the NZX when it reopens on Tuesday, and a shaky start to 2027 would show up in KiwiSaver balances.",
+        "source": {
+          "name": "Yahoo Finance (AP)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+        }
+      },
+      {
+        "headline": "Australian shares post their smallest yearly gain since 2014",
+        "summary": "The S&P/ASX 200 ended the holiday-shortened final session down 0.9% at 8,994.5, with banks and property trusts falling on US rate worries. Reuters said the Iran war, sticky inflation and aggressive rate hikes by the Reserve Bank of Australia held the benchmark to a roughly 3% rise for 2026, though it was still its fourth straight annual gain.",
+        "why": "Australia is NZ's biggest trading partner and a big slice of most KiwiSaver funds, so a weak ASX year drags on local returns too.",
+        "source": {
+          "name": "U.S. News (Reuters)",
+          "url": "https://money.usnews.com/investing/news/articles/2026-12-30/australian-shares-set-for-smallest-annual-gain-since-2014-as-inflation-rate-hikes-bite"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Coalition talks resume after Christmas, mostly at staff level",
+      "summary": "National, ACT, NZ First and Opportunity are gradually returning to negotiations after the Christmas break, with discussions so far mainly between staff, after the parties missed their hoped-for Christmas deadline. Christopher Luxon had said he would resume work on 27 December, but his office declined to give the NZ Herald a specific update, and the caretaker government remains in place.",
+      "why": "Until a deal is signed, 2027 policy on tax, fuel excise and small business stays unclear, so it pays to keep big business decisions flexible for a few more weeks.",
+      "source": {
+        "name": "The NZ Today",
+        "url": "https://thenztoday.co.nz/new-zealand-1387/"
+      }
+    },
+    {
+      "headline": "Parliament must sit by 14 January, with the talks near a 30-year record",
+      "summary": "Under the Constitution Act, the new Parliament must meet no later than 14 January, though there is no legal deadline for a government to be formed. Negotiations are about to pass the longest talks of the MMP era, 59 days in 1996; National, ACT and NZ First hold 65 of 130 seats, one short of a majority, so Opportunity's votes are needed.",
+      "why": "How MMP coalition-building works, and how long it can take, is a handy real-world case for AUT business and economics papers.",
+      "source": {
+        "name": "RNZ",
+        "url": "https://www.rnz.co.nz/news/politics_election-2026/2821557/explainer-how-long-can-coalition-talks-last-for-new-zealand-s-next-government"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "Iran denies US claim it sent weapons to Cuba",
+      "summary": "Iran's foreign ministry spokesman rejected as false a White House statement that Tehran supplied Cuba with attack drones and military advisers, the claim the US has cited to justify its strikes on Havana. The White House also said Cuba had become a base for foreign adversaries, while Cuba denies it poses any threat.",
+      "why": "The US-Cuba-Iran standoff is a big reason markets are jumpy and oil is elevated, which flows into the Kiwi dollar and fuel costs for the van.",
+      "source": {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/"
+      }
+    },
+    {
+      "headline": "Trump says no Iran strike is imminent as blasts are reported in the south",
+      "summary": "Trump told reporters on Thursday that nothing was imminent against Iran, though he said it was misbehaving, and both Iran and US Central Command denied any military action after Iranians reported unexplained explosions on Friday. Iran also said two oil tankers hit sea mines in the Strait of Hormuz.",
+      "why": "Any disruption to Hormuz shipping can lift global oil prices within days, and NZ imports all of its refined fuel.",
+      "source": {
+        "name": "Around Prague",
+        "url": "https://aroundprague.cz/en/news/world/iran-news-today-january-1-2027-tehran-and-u-s-deny-new-strikes-iran-calls"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on 9 Dec · next decision 10 Feb 2027; Kiwibank sees 3.25-3.5% in 2027, Westpac a 4% peak"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to September quarter · December quarter figure due in January"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "September quarter"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.88/L",
+        "note": "Last Gaspy national average via NZ Fuel Watch (31 Dec), before the year-end oil jump · MBIE monitoring resumes 13 Jan"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Economists expect a better 2027, but not a boom",
+        "summary": "Economists surveyed by RNZ expect the economy to improve over the next 12 months, with the Reserve Bank forecasting GDP growth of about 0.5% a quarter, though the September quarter came in weaker than it expected. Westpac's Kelly Eckhold was more upbeat, while Simplicity's Shamubeel Eaqub warned households may keep holding back on spending, and more rate hikes are possible to tame inflation.",
+        "why": "A slow recovery means homeowners may keep treating window and gutter cleaning as a 'nice to have', so sharp pricing and repeat-customer deals still matter.",
+        "source": {
+          "name": "RNZ",
+          "url": "https://www.rnz.co.nz/news/business/3377595/is-2027-the-year-the-economy-gets-better"
+        }
+      },
+      {
+        "headline": "Oil ends 2026 with its biggest yearly gain in five years",
+        "summary": "Brent crude jumped around 6% on the final trading day of 2026 on reports of possible new US strikes on Iran and Houthi attacks on Saudi energy sites, leaving it up more than 40% for the year. Forecasters, however, expect a supply glut and lower prices through 2027 as Gulf flows recover.",
+        "why": "If the 2027 glut forecasts are right, pump prices should ease over the year, but expect some short-term bumps after the year-end spike.",
+        "source": {
+          "name": "Eastern Herald",
+          "url": "https://easternherald.com/2026/12/31/oil-ends-2026-with-its-biggest-annual-gain-in-five-years-as-traders-brace-for-a-2027-glut/"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google Ads: call-only ads stop serving in February",
+      "summary": "As part of Google's shift of Search to AI Max, advertisers can no longer create new Dynamic Search Ads from January 2027, and leftover DSA campaigns will be upgraded automatically in February. Call-only ads also stop serving in February, with nothing replacing them automatically.",
+      "why": "If Coastal Clear runs call-only ads, rebuild them this month as responsive search ads with a phone-number call asset so the phone keeps ringing.",
+      "source": {
+        "name": "Alternate Co",
+        "url": "https://alternateco.com/blog/google-ads-2027-changes"
+      }
+    },
+    {
+      "headline": "Brands ditch 'new year, new me' for broken-resolution realism",
+      "summary": "New Year 2027 campaigns from brands such as Apple, Planet Fitness and Trident lean into the reality that most resolutions fail, focusing on relatable behaviour rather than big promises. Some, like Apple's seven-day Activity Challenge, stretch the conversation over weeks to stay relevant beyond 1 January.",
+      "why": "A low-pressure 'tick one job off your summer list' message, such as a gutter clean before autumn, fits this mood better than a hard January sales pitch.",
+      "source": {
+        "name": "Open Magazine",
+        "url": "https://openthemagazine.com/branding-marketing-and-advertising/new-year-2027-forget-new-year-new-me-brands-have-a-better-pitch"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "Today is the one to skip: cloudy with rain from the afternoon (MetService puts the chance of 1mm+ at 90%). Sunday may start with a shower but clears, so afternoon jobs should be fine. Monday and Tuesday look dry and settled, the best days for gutters and windows. Wednesday is hot at 28° with a chance of some rain, and Thursday turns showery. Figures from Yr (Auckland and Birkenhead); rain chances estimated from forecast rainfall.",
+    "days": [
+      {
+        "day": "Sat",
+        "high": 26,
+        "low": 20,
+        "rain": 90
+      },
+      {
+        "day": "Sun",
+        "high": 24,
+        "low": 18,
+        "rain": 50
+      },
+      {
+        "day": "Mon",
+        "high": 23,
+        "low": 17,
+        "rain": 10
+      },
+      {
+        "day": "Tue",
+        "high": 25,
+        "low": 16,
+        "rain": 5
+      },
+      {
+        "day": "Wed",
+        "high": 28,
+        "low": 15,
+        "rain": 40
+      },
+      {
+        "day": "Thu",
+        "high": 25,
+        "low": 18,
+        "rain": 70
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$134.85",
+      "direction": "down",
+      "note": "Thursday 31 Dec close, down 1.33% amid a Singapore chip-diversion probe; finished 2026 down about 27.7%"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$73.10",
+      "direction": "down",
+      "note": "Thursday 31 Dec close, down 0.35% in the half-day session; just below its 52-week high of $75"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.2c",
+      "direction": "flat",
+      "note": "About 53.2 US cents on New Year's Day in thin trade, little changed and still near December's 18-year low"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.88/L",
+      "direction": "flat",
+      "note": "Last Gaspy average (31 Dec); no newer national figure over the holidays, and oil's year-end jump could push it back up"
+    }
+  ],
+  "term": {
+    "term": "Bear market",
+    "definition": "A fall of 20% or more from an asset's or index's recent high, usually alongside gloomy investor sentiment. The opposite, a rise of 20% or more from a low, is called a bull market.",
+    "example": "Nvidia closed 2026 at US$134.85, about 44% below its 52-week high of US$243.37, so the stock is deep in a bear market even though the wider S&P 500 still rose 6% for the year."
+  }
+}
