@@ -1,0 +1,247 @@
+{
+  "date": "2027-01-03",
+  "edition": "Sunday 3 January 2027",
+  "updated": "6:20am NZDT",
+  "summary": [
+    "The US and Israel resumed major strikes on Iran on Saturday, with Trump saying operations will continue until 'total victory', and Iran hit back at targets across the Gulf; the caretaker government has urged restraint and told New Zealanders not to travel to the Middle East.",
+    "Oil, which jumped 7.1% to US$90.33 a barrel on the last trading day of 2026, is expected to open sharply higher on Monday, with analysts saying US$100 Brent is possible if energy sites are hit. NZ 91 petrol currently averages about $2.95 a litre.",
+    "Coalition talks are grinding on, with National and Opportunity negotiating teams back at work after Christmas, while the NZX stays shut until Tuesday 5 January."
+  ],
+  "markets": {
+    "indices": [
+      {
+        "name": "NZX 50",
+        "value": "14,587.77",
+        "change_pct": -0.59,
+        "note": "Thursday 31 Dec close (half-day session) · up 7.7% for 2026. NZX closed Fri 1 and Mon 4 Jan, reopens Tue 5 Jan"
+      },
+      {
+        "name": "S&P 500",
+        "value": "7,265.61",
+        "change_pct": -0.9,
+        "note": "Thursday 31 Dec US close, still the latest (US shut Fri 1 Jan) · down 2.22% for the week; up 6.1% for 2026. Next session Mon 4 Jan US time"
+      },
+      {
+        "name": "Nasdaq",
+        "value": "24,493.17",
+        "change_pct": -0.96,
+        "note": "Thursday 31 Dec US close · down 2.76% for the holiday week"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,520.78",
+        "change_pct": -0.88,
+        "note": "Thursday 31 Dec US close · down 2.02% for the week, ending the year below 50,000"
+      },
+      {
+        "name": "ASX 200",
+        "value": "8,994.5",
+        "change_pct": -0.9,
+        "note": "Thursday 31 Dec close (shortened session) · ASX reopens Mon 4 Jan"
+      },
+      {
+        "name": "NZD/USD",
+        "value": "0.532",
+        "change_pct": null,
+        "note": "About 0.5319-0.5324 on 1-2 Jan (Yahoo Finance, Forbes) · weekend and holiday trade; the Iran strikes came after forex markets closed"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Oil braced for a jump when trading reopens after new Iran strikes",
+        "summary": "Brent crude rose 7.1% to US$90.33 a barrel on Thursday on reports of possible US strikes, and analysts told CNBC it could climb a further US$5 when markets reopen, or reach US$100 quickly if Gulf energy infrastructure is damaged. Oil futures resume trading on Sunday evening US time, which is Monday in New Zealand.",
+        "why": "A higher oil price flows into pump prices within weeks, so it's worth filling the van early this week and keeping an eye on fuel costs in your job pricing.",
+        "source": {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
+        }
+      },
+      {
+        "headline": "Wall Street's losing week wiped out its Christmas gains",
+        "summary": "The S&P 500 fell 2.22% over the holiday week, the Nasdaq 2.76% and the Dow 2.02%, as the US 10-year Treasury yield climbed to about 5.2%. That was before the weekend strikes on Iran, so US trading on Monday will be the first real test of how markets take the escalation.",
+        "why": "Rising bond yields and a war-driven sell-off would likely weigh on growth-heavy KiwiSaver funds when the NZX reopens on Tuesday.",
+        "source": {
+          "name": "Marketcalls",
+          "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-2-january-2027.html"
+        }
+      }
+    ]
+  },
+  "nz_politics": [
+    {
+      "headline": "Caretaker government urges restraint and warns Kiwis off Middle East travel",
+      "summary": "Caretaker Prime Minister Christopher Luxon called for de-escalation and diplomacy after the new strikes, saying the conflict would not be resolved by military action, and acting Foreign Minister Winston Peters said New Zealand was deeply troubled by actions that risk raising tensions. The government now advises against travel to the Middle East and has told New Zealanders in Iran who cannot leave safely to shelter in place and register with SafeTravel.",
+      "why": "Any summer travel through Gulf hubs like Dubai or Doha is likely to be disrupted, and the official advice can affect travel insurance cover.",
+      "source": {
+        "name": "RNZ",
+        "url": "https://www.rnz.co.nz/news/emergencies/3404459/new-zealanders-unable-to-leave-iran-urged-to-shelter-in-place"
+      }
+    },
+    {
+      "headline": "National and Opportunity back in talks as the coalition wait goes on",
+      "summary": "Stuff reports that Christopher Luxon and Opportunity leader Qiulae Wong have spoken since Christmas and their negotiating teams have resumed talks, while sources say ACT and NZ First leaders have had no leader-to-leader meetings since the break. Parliament must meet by 14 January and can sit while negotiations continue.",
+      "why": "Without a signed deal, next year's policy on tax, fuel and small business is still unsettled, so it makes sense to keep big spending decisions flexible.",
+      "source": {
+        "name": "Centrist (via Stuff)",
+        "url": "https://centrist.nz/luxon-and-wong-back-in-talks-but-nz-first-and-act-still-on-the-sidelines-1798681967342"
+      }
+    }
+  ],
+  "world": [
+    {
+      "headline": "US and Israel relaunch strikes on Iran, vowing 'total victory'",
+      "summary": "The US and Israel launched a new wave of strikes across Iran on Saturday, reportedly targeting senior leaders and nuclear sites, marking a return to major operations in the 10-month-old war. Trump said the campaign would continue until Iran could never get a nuclear weapon, while Iranian retaliation around the Gulf targeted US embassies and bases, and drone debris killed at least 16 people in Gulf states.",
+      "why": "This is the single biggest driver of oil prices, the Kiwi dollar and share markets heading into the first full trading week of 2027.",
+      "source": {
+        "name": "Boston Globe (AP)",
+        "url": "https://www.bostonglobe.com/2027/01/02/world/us-israel-strike-iran-targeting-leaders-mother-of-all-bombs/"
+      }
+    },
+    {
+      "headline": "EU's ban on Russian LNG takes full effect",
+      "summary": "From 1 January 2027 the European Union has stopped imports of Russian liquefied natural gas, including shipments under long-term contracts, with a ban on Russian pipeline gas to follow from 30 September. The US and Qatar are expected to fill much of the gap, though Iranian attacks in the Gulf add risk to Qatari supply.",
+      "why": "Europe competing harder for gas from the same suppliers as Asia can keep global energy prices high, which feeds into NZ's imported inflation.",
+      "source": {
+        "name": "Eunews",
+        "url": "https://www.eunews.it/en/2026/12/30/eu-to-halt-russian-lng-imports-from-1-january-as-last-contract-with-moscow-ends/"
+      }
+    }
+  ],
+  "economy": {
+    "stats": [
+      {
+        "label": "Official Cash Rate",
+        "value": "3.00%",
+        "note": "Raised 0.25 on 9 Dec · next decision 10 Feb 2027"
+      },
+      {
+        "label": "Inflation (CPI)",
+        "value": "3.7%",
+        "note": "Year to September quarter · December quarter figure due in January"
+      },
+      {
+        "label": "Unemployment",
+        "value": "5.7%",
+        "note": "September quarter"
+      },
+      {
+        "label": "Petrol 91",
+        "value": "$2.95/L",
+        "note": "Gaspy national average $2.945 (2 Jan, 8pm), up 1.4c over 28 days · before any effect from the new Iran strikes"
+      }
+    ],
+    "stories": [
+      {
+        "headline": "Last time Hormuz shut, NZ diesel nearly doubled",
+        "summary": "B2B News notes that when the Strait of Hormuz nearly closed last March and April, NZ diesel rose 97% to $3.68 a litre and petrol averaged $3.40, because most of our fuel comes from Asian refineries that run on Gulf oil. With no price data yet on this round, it urges businesses to stress-test margins, use fuel adjustment clauses and be careful with fixed-price quotes for the coming quarter.",
+        "why": "If you're quoting summer gutter or window jobs weeks ahead, consider a short validity period or a fuel clause so a price spike doesn't eat your margin.",
+        "source": {
+          "name": "B2B News",
+          "url": "https://b2bnews.co.nz/news/iran-strikes-hormuz-sent-nz-diesel-up-97-percent-in-2026/"
+        }
+      },
+      {
+        "headline": "Tobacco and online gambling taxes rise with the new year",
+        "summary": "The annual tobacco excise increase of 3.71% took effect on New Year's Day, making cigarettes and tobacco dearer, and dairy owners want sellers of illegal cigarettes prosecuted. Separately, the tax on online gambling operators taking bets from New Zealanders rose from 12% to 16% on 1 January, with extra money going to sports clubs and community groups.",
+        "why": "Excise changes like these feed straight into the CPI, a good real-world example of how government pricing decisions show up in inflation figures for your finance papers.",
+        "source": {
+          "name": "Newswire",
+          "url": "https://newswire.co.nz/"
+        }
+      }
+    ]
+  },
+  "marketing": [
+    {
+      "headline": "Google is moving Local Services Ads into Google Ads this year",
+      "summary": "Google says Local Services Ads are being moved into the main Google Ads platform as a special Performance Max campaign that keeps pay-per-lead pricing, and non-US accounts and the remaining business categories switch over in 2027. Business name, address and hours will come from your Google Business Profile, and advisers say old LSA reports don't carry across.",
+      "why": "If Coastal Clear uses or plans to use 'Google Verified' ads, tidy up the Google Business Profile now and export any old lead reports before the switch.",
+      "source": {
+        "name": "Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/17213585?hl=en"
+      }
+    },
+    {
+      "headline": "AI answers are crowding the map pack in local search",
+      "summary": "A 2027 local SEO outlook for service businesses says Google's AI Overviews now appear above or instead of the map pack on most high-intent local searches in one agency's study of 480 searches. It also flags Google calling businesses on behalf of customers and AI-written review replies being tested.",
+      "why": "Clear service pages, plenty of recent reviews and a fully filled-in Business Profile give Google's AI more reason to mention Coastal Clear when someone searches 'gutter cleaning near me'.",
+      "source": {
+        "name": "Digital Vikingz",
+        "url": "https://digitalvikingz.com/blog/local-seo-trends-2027"
+      }
+    }
+  ],
+  "weather": {
+    "location": "Auckland",
+    "note": "A thunderstorm watch runs until 6am today, then Sunday turns partly cloudy with cooler south-westerlies and maybe a leftover shower, so late-morning and afternoon jobs should be OK. Monday and Tuesday are the pick of the week: mostly dry with a mix of sun and cloud, though breezy south-westerlies make ladder work on exposed sites a bit trickier. Wednesday brings showers and Thursday the chance of thunderstorms, so keep those for indoor admin or quotes. Friday looks mostly fine again. Temperatures from MetService; rain chances from WeatherWatch.",
+    "days": [
+      {
+        "day": "Sun",
+        "high": 24,
+        "low": 18,
+        "rain": 40
+      },
+      {
+        "day": "Mon",
+        "high": 23,
+        "low": 17,
+        "rain": 10
+      },
+      {
+        "day": "Tue",
+        "high": 25,
+        "low": 16,
+        "rain": 10
+      },
+      {
+        "day": "Wed",
+        "high": 27,
+        "low": 18,
+        "rain": 50
+      },
+      {
+        "day": "Thu",
+        "high": 27,
+        "low": 18,
+        "rain": 60
+      },
+      {
+        "day": "Fri",
+        "high": 27,
+        "low": 18,
+        "rain": 20
+      }
+    ]
+  },
+  "watchlist": [
+    {
+      "name": "Nvidia",
+      "value": "US$134.85",
+      "direction": "down",
+      "note": "Thursday 31 Dec close, still the latest; down about 28% for 2026 after falling from US$136.67 on 30 Dec"
+    },
+    {
+      "name": "Mainfreight",
+      "value": "$73.10",
+      "direction": "down",
+      "note": "Thursday 31 Dec close, down 0.35%; 52-week range $53.11-$75. NZX reopens Tue 5 Jan"
+    },
+    {
+      "name": "NZD/USD",
+      "value": "53.2c",
+      "direction": "flat",
+      "note": "About 53.2 US cents in thin holiday trade; Monday will show how it reacts to the Iran strikes"
+    },
+    {
+      "name": "Petrol 91",
+      "value": "$2.95/L",
+      "direction": "up",
+      "note": "Gaspy national average $2.945, up 1.4c over 28 days; analysts expect oil to open higher on Monday"
+    }
+  ],
+  "term": {
+    "term": "Supply shock",
+    "definition": "A sudden, unexpected change in the supply of a key good, such as oil, that moves its price sharply. A negative supply shock cuts supply, pushing prices up and often slowing the wider economy at the same time.",
+    "example": "When the Strait of Hormuz nearly closed in early 2026, NZ diesel almost doubled in eight weeks. Analysts are warning that this weekend's strikes on Iran could cause another oil supply shock if Gulf energy sites or shipping are hit."
+  }
+}
